@@ -3,122 +3,213 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"</title>
+    <title>Bài 2: Quảng cáo tour du lịch "Hành trình Trung Hoa"</title>
     <style>
+        /* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+        :root {
+            --mau-nen-trang: #F5F3EE;
+            --mau-vang-sang: #C9A227;
+            --mau-vang-dam: #A8861B;
+            --mau-chu: #FFFFFF;
+            --mau-vien-anh: rgba(255, 255, 255, 0.88);
+            --bong-khung: 0 14px 34px rgba(90, 66, 10, 0.28);
+            --bong-khung-hover: 0 18px 42px rgba(90, 66, 10, 0.36);
+        }
+
+        /* Reset mặc định trình duyệt để bố cục nhất quán */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
+        /* Dùng Flexbox trên body để căn giữa khung quảng cáo trên màn hình */
         body {
-            font-family: "Segoe UI", "Tahoma", Arial, sans-serif;
-            background: linear-gradient(180deg, #f5f0e6 0%, #e9e2d0 100%);
+            font-family: "Times New Roman", Cambria, serif;
+            background-color: var(--mau-nen-trang);
             min-height: 100vh;
-            padding: 40px 16px;
             display: flex;
             justify-content: center;
-            align-items: flex-start;
+            align-items: center;
+            padding: 32px 16px;
+        }
+
+        /* Thẻ main bao nội dung chính của trang */
+        main.trang-tour {
+            width: 100%;
+            display: flex;
+            justify-content: center;
         }
 
         /* Khung quảng cáo: nền vàng mù tạt chuyển sắc, chữ trắng */
-        article.banner {
-            max-width: 820px;
-            width: 100%;
-            background: linear-gradient(160deg, #C9A227, #A8861B);
-            color: #FFFFFF;
-            padding: 28px 36px;
-            border-radius: 10px;
-            box-shadow: 0 14px 34px rgba(90, 66, 10, 0.35);
+        article.khung-quang-cao {
+            width: 860px;
+            max-width: 100%;
+            background: linear-gradient(160deg, var(--mau-vang-sang), var(--mau-vang-dam));
+            color: var(--mau-chu);
+            padding: 32px 40px 38px;
+            box-shadow: var(--bong-khung);
+            transition: box-shadow 0.3s ease;
+            animation: hienLen 0.6s ease-out both;
         }
 
-        /* Tiêu đề căn giữa, chữ đổ bóng */
-        article.banner h1 {
+        article.khung-quang-cao:hover {
+            box-shadow: var(--bong-khung-hover);
+        }
+
+        /* Phần đầu chứa tiêu đề trích dẫn căn giữa, đổ bóng chữ */
+        article.khung-quang-cao header {
+            margin-bottom: 24px;
+        }
+
+        article.khung-quang-cao h1 {
             text-align: center;
-            font-size: 26px;
-            color: #FFFFFF;
-            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
-            margin-bottom: 22px;
-            letter-spacing: 0.5px;
+            font-size: 30px;
+            font-weight: bold;
+            color: var(--mau-chu);
+            text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.45);
+            letter-spacing: 0.4px;
         }
 
-        /* Đoạn văn căn đều hai lề */
-        article.banner p {
-            text-align: justify;
-            font-size: 15px;
-            line-height: 1.7;
-            margin-bottom: 14px;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
-        }
-
-        article.banner p:last-of-type {
-            margin-bottom: 0;
-        }
-
-        /* Ảnh Vạn Lý Trường Thành nổi bên phải */
-        img.anh-noi {
-            float: right;
-            width: 260px;
-            margin: 0 0 14px 14px;
-            border: 3px solid rgba(255, 255, 255, 0.85);
-            border-radius: 4px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Clear float để chân trang không bị dính vào ảnh */
-        article.banner::after {
+        /* Khu vực nội dung chính chứa ảnh chèn nổi và 3 đoạn giới thiệu */
+        section.noi-dung-tour::after {
             content: "";
             display: block;
             clear: both;
         }
 
-        article.banner footer {
-            margin-top: 20px;
-            padding-top: 14px;
-            border-top: 1px solid rgba(255, 255, 255, 0.35);
-            text-align: center;
-            font-size: 13px;
-            font-style: italic;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+        /* Ảnh Vạn Lý Trường Thành chèn nổi bên phải (float), viền trắng mờ */
+        figure.khung-anh {
+            float: right;
+            width: 280px;
+            margin: 2px 0 14px 24px;
+            border: 3px solid var(--mau-vien-anh);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
         }
 
-        /* Thích ứng màn hình nhỏ */
+        figure.khung-anh:hover {
+            border-color: #FFFFFF;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.36);
+        }
+
+        figure.khung-anh img {
+            display: block;
+            width: 100%;
+            height: auto;
+            transition: transform 0.35s ease;
+        }
+
+        figure.khung-anh:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Các đoạn văn chữ trắng, căn đều hai bên (justify) */
+        section.noi-dung-tour p {
+            color: var(--mau-chu);
+            text-align: justify;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 16px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+        }
+
+        section.noi-dung-tour p:last-of-type {
+            margin-bottom: 0;
+        }
+
+        /* Hiệu ứng xuất hiện mượt mà khi tải trang */
+        @keyframes hienLen {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive cho màn hình máy tính bảng */
+        @media (max-width: 720px) {
+            article.khung-quang-cao {
+                padding: 26px 24px 30px;
+            }
+
+            article.khung-quang-cao h1 {
+                font-size: 25px;
+            }
+
+            figure.khung-anh {
+                width: 220px;
+                margin: 2px 0 12px 18px;
+            }
+
+            section.noi-dung-tour p {
+                font-size: 16.5px;
+            }
+        }
+
+        /* Responsive cho màn hình điện thoại: bỏ float, đưa ảnh lên trên căn giữa */
         @media (max-width: 600px) {
             body {
-                padding: 16px 8px;
+                padding: 20px 12px;
             }
 
-            article.banner {
-                padding: 20px 18px;
+            article.khung-quang-cao {
+                padding: 22px 18px 26px;
             }
 
-            article.banner h1 {
+            article.khung-quang-cao h1 {
                 font-size: 21px;
+                margin-bottom: 18px;
             }
 
-            img.anh-noi {
+            figure.khung-anh {
                 float: none;
-                display: block;
                 width: 100%;
                 max-width: 320px;
-                margin: 0 auto 14px auto;
+                margin: 0 auto 18px;
+            }
+
+            section.noi-dung-tour p {
+                font-size: 16px;
+                line-height: 1.65;
+            }
+        }
+
+        /* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+        @media (prefers-reduced-motion: reduce) {
+            article.khung-quang-cao,
+            figure.khung-anh,
+            figure.khung-anh img {
+                animation: none;
+                transition: none;
             }
         }
     </style>
 </head>
 <body>
-    <article class="banner">
-        <h1>“Bắt đảo Trường Thành phí hảo hán”…</h1>
+    <main class="trang-tour">
+        <article class="khung-quang-cao" aria-labelledby="tieu-de-tour">
+            <header>
+                <h1 id="tieu-de-tour">“Bất đáo Trường Thành phi hảo hán”...</h1>
+            </header>
 
-        <img class="anh-noi" src="Anh/Bai02/greatwall.jpg" alt="Vạn Lý Trường Thành">
+            <section class="noi-dung-tour" aria-label="Giới thiệu hành trình khám phá Trung Hoa">
+                <figure class="khung-anh">
+                    <img src="Anh/Bai02/greatwall.jpg" alt="Vạn Lý Trường Thành trong ánh nắng chiều">
+                </figure>
 
-        <p>Công ty du lịch Hoàn Mỹ giới thiệu hành trình khám phá Trung Hoa: chinh phục Vạn Lý Trường Thành, ghé Tháp Tam Lăng, tham quan Cung Điện Mùa Hè – nơi Từ Hy Thái Hậu cho “đào hồ, đắp núi, xây chùa”.</p>
+                <p>Công ty du lịch Hoàn Mỹ giới thiệu hành trình khám phá Trung Hoa: chinh phục Vạn Lý Trường Thành, ghé Thập Tam Lăng, tham quan Cung Điện Mùa Hè – nơi Từ Hy Thái Hậu cho “đào hồ, đắp núi, xây chùa”.</p>
 
-        <p>Du khách còn được dạo quảng trường Thiên An Môn, chiêm ngưỡng Cố Cung, thưởng thức vịt quay Bắc Kinh. Tiếp đó là Thượng Hải với vườn Dự Viên và khu lầu Vạn Quốc bên bến sông Hoàng Phố.</p>
+                <p>Du khách còn được dạo quảng trường Thiên An Môn, chiêm ngưỡng Cố Cung, thưởng thức vịt quay Bắc Kinh. Tiếp đó là Thượng Hải với vườn Dự Viên và khu lầu Vạn Quốc bên bến sông Hoàng Phố.</p>
 
-        <p>Hành trình khép lại ở Hàng Châu – nơi có sự tích “cầu gãy mà không gãy” gắn với chuyện Lương Sơn Bá – Chúc Anh Đài, cùng thiên đường mua sắm ngọc trai quý hiếm.</p>
-
-        <footer>Đăng ký ngay hôm nay – Công ty du lịch Hoàn Mỹ đồng hành cùng bạn trên khắp nẻo đường Trung Hoa!</footer>
-    </article>
+                <p>Hành trình khép lại ở Hàng Châu – nơi có sự tích “cầu gãy mà không gãy” gắn với chuyện Lương Sơn Bá – Chúc Anh Đài, cùng thiên đường mua sắm ngọc trai quý hiếm.</p>
+            </section>
+        </article>
+    </main>
 </body>
 </html>
