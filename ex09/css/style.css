@@ -1,0 +1,254 @@
+/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+:root {
+    --mau-xanh-sang: #1565C0;
+    --mau-xanh-dam: #0d3f7a;
+    --mau-chip-nen: #e3f0ff;
+    --mau-chip-hover: #cde3ff;
+    --mau-trang: #FFFFFF;
+    --mau-nen-trang: #F0F4F8;
+    --mau-chu: #263238;
+    --mau-ke-ngang: #E4ECF5;
+    --bong-khung: 0 14px 36px rgba(13, 63, 122, 0.16);
+    --bong-khung-hover: 0 18px 44px rgba(13, 63, 122, 0.22);
+}
+
+/* Reset mặc định trình duyệt để bố cục nhất quán */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Dùng Flexbox trên body để căn giữa thẻ hồ sơ trên màn hình */
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-chu);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+/* Thẻ main bao nội dung chính của trang */
+main.trang-cv {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Thẻ hồ sơ: nền #FFFFFF, bóng đổ, bố cục CSS Grid 2 cột (280px + 1fr) */
+article.the-ho-so {
+    width: 880px;
+    max-width: 100%;
+    background-color: var(--mau-trang);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--bong-khung);
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    transition: box-shadow 0.3s ease;
+    animation: hienLen 0.6s ease-out both;
+}
+
+article.the-ho-so:hover {
+    box-shadow: var(--bong-khung-hover);
+}
+
+/* Cột trái: nền chuyển sắc #1565C0 -> #0d3f7a, chữ trắng */
+aside.cot-trai {
+    background: linear-gradient(180deg, var(--mau-xanh-sang), var(--mau-xanh-dam));
+    color: var(--mau-trang);
+    padding: 34px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header.dau-ho-so {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Ảnh đại diện hình tròn vẽ bằng CSS: nền trắng, chữ #1565C0, border-radius 50% */
+figure.anh-dai-dien {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background-color: var(--mau-trang);
+    color: var(--mau-xanh-sang);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease;
+}
+
+figure.anh-dai-dien:hover {
+    transform: scale(1.05);
+}
+
+header.dau-ho-so h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+header.dau-ho-so p.chuc-danh {
+    font-size: 13.5px;
+    opacity: 0.9;
+}
+
+/* Danh sách thông tin liên hệ trong thẻ address */
+address.thong-tin-lien-he {
+    width: 100%;
+    font-style: normal;
+}
+
+address.thong-tin-lien-he ul {
+    list-style: none;
+}
+
+address.thong-tin-lien-he li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    line-height: 1.9;
+}
+
+address.thong-tin-lien-he span.bieu-tuong {
+    width: 18px;
+    text-align: center;
+    opacity: 0.92;
+}
+
+address.thong-tin-lien-he a {
+    color: var(--mau-trang);
+    text-decoration: none;
+}
+
+address.thong-tin-lien-he a:hover {
+    text-decoration: underline;
+}
+
+/* Cột phải: nội dung chi tiết CV */
+section.cot-phai {
+    padding: 30px 34px 34px;
+}
+
+section.muc-cv {
+    margin-bottom: 22px;
+}
+
+section.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+/* Tiêu đề các mục: chữ #1565C0, có đường gạch chân */
+section.muc-cv h2 {
+    color: var(--mau-xanh-sang);
+    font-size: 17px;
+    font-weight: bold;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    border-bottom: 1.5px solid var(--mau-ke-ngang);
+}
+
+section.muc-cv p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: var(--mau-chu);
+}
+
+/* Kỹ năng hiển thị dạng chip bo tròn: nền #e3f0ff, chữ #0d3f7a */
+ul.danh-sach-ky-nang {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+ul.danh-sach-ky-nang li {
+    background-color: var(--mau-chip-nen);
+    color: var(--mau-xanh-dam);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 6px 15px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+ul.danh-sach-ky-nang li:hover {
+    background-color: var(--mau-chip-hover);
+    transform: translateY(-2px);
+}
+
+/* Liên kết ngoài màu xanh #1565C0 */
+nav.lien-ket-ngoai {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14.5px;
+}
+
+nav.lien-ket-ngoai a {
+    color: var(--mau-xanh-sang);
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+nav.lien-ket-ngoai a:hover {
+    color: var(--mau-xanh-dam);
+}
+
+/* Hiệu ứng xuất hiện mượt mà khi tải trang */
+@keyframes hienLen {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho máy tính bảng và điện thoại: chuyển Grid 2 cột thành 1 cột dọc */
+@media (max-width: 720px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    article.the-ho-so {
+        grid-template-columns: 1fr;
+    }
+
+    aside.cot-trai {
+        padding: 28px 20px 24px;
+    }
+
+    address.thong-tin-lien-he {
+        max-width: 240px;
+    }
+
+    section.cot-phai {
+        padding: 24px 20px 28px;
+    }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+    article.the-ho-so,
+    figure.anh-dai-dien,
+    ul.danh-sach-ky-nang li {
+        animation: none;
+        transition: none;
+    }
+}
