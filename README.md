@@ -35,7 +35,10 @@
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (8 ảnh minh họa chuyên mục)
-└── ex09/
+├── ex09/
+│   ├── index.html
+│   └── css/style.css
+└── ex10/
     ├── index.html
     └── css/style.css
 ```
@@ -51,6 +54,7 @@
 - **ex07 — Trang khuyến mãi dầu gội Double Rich**: dải tiêu đề đỏ `#C8102E` + dải phụ hồng `#FBE3E8`, bố cục 2 cột có vạch chia dọc `border-right`, ảnh sản phẩm `float: right` góc phải trên, responsive 2 mốc.
 - **ex08 — Trang tin nhiều chuyên mục "Ai? Cái gì? Ở đâu? ..."**: bố cục 2 cột Flexbox, menu dọc `sticky` với liên kết neo cuộn mượt `scroll-behavior: smooth`, 5 chuyên mục, nút *Về đầu trang* căn phải, responsive 2 mốc.
 - **ex09 — Trang hồ sơ cá nhân (CV)**: CSS Grid 2 cột `280px 1fr`, cột trái gradient `#1565C0 → #0d3f7a`, ảnh đại diện tròn vẽ bằng CSS, chip kỹ năng bo tròn `#e3f0ff`, responsive.
+- **ex10 — Trang liên hệ (biểu mẫu HTML)**: biểu mẫu `<form>` với `<fieldset>`, `<label>`, `input`, `select`, `textarea` (`rows="4"`), `checkbox`, 2 nút `submit`/`reset`, CSS Grid 2 cột, focus ring `#0f766e`, responsive.
 
 ## Xem thử
 
