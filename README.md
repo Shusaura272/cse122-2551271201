@@ -10,23 +10,23 @@
 ├── ex02/
 │   ├── index.html
 │   ├── css/style.css
-│   └── Anh/Bai02/greatwall.jpg
+│   └── images/greatwall.jpg
 ├── ex03/
 │   ├── index.html
 │   ├── css/style.css
-│   └── Anh/Bai03/vinh-ha-long.jpg
+│   └── images/ha-long-bay.jpg
 ├── ex04/
 │   ├── index.html
 │   ├── css/style.css
-│   └── Anh/Bai04/da-nang.jpg
+│   └── images/da-nang.jpg
 ├── ex05/
 │   ├── index.html
 │   ├── css/style.css
-│   └── Anh/Bai05/Rose.gif
+│   └── images/rose.gif
 └── ex06/
     ├── index.html
     ├── css/style.css
-    └── Anh/Bai06/Bat.gif
+    └── images/bowl.gif
 ```
 
 ## Danh sách bài tập
