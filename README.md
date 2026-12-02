@@ -38,9 +38,13 @@
 ├── ex09/
 │   ├── index.html
 │   └── css/style.css
-└── ex10/
+├── ex10/
+│   ├── index.html
+│   └── css/style.css
+└── ex11/
     ├── index.html
-    └── css/style.css
+    ├── css/style.css
+    └── images/ (6 ảnh danh thắng Việt Nam)
 ```
 
 ## Danh sách bài tập
@@ -55,6 +59,7 @@
 - **ex08 — Trang tin nhiều chuyên mục "Ai? Cái gì? Ở đâu? ..."**: bố cục 2 cột Flexbox, menu dọc `sticky` với liên kết neo cuộn mượt `scroll-behavior: smooth`, 5 chuyên mục, nút *Về đầu trang* căn phải, responsive 2 mốc.
 - **ex09 — Trang hồ sơ cá nhân (CV)**: CSS Grid 2 cột `280px 1fr`, cột trái gradient `#1565C0 → #0d3f7a`, ảnh đại diện tròn vẽ bằng CSS, chip kỹ năng bo tròn `#e3f0ff`, responsive.
 - **ex10 — Trang liên hệ (biểu mẫu HTML)**: biểu mẫu `<form>` với `<fieldset>`, `<label>`, `input`, `select`, `textarea` (`rows="4"`), `checkbox`, 2 nút `submit`/`reset`, CSS Grid 2 cột, focus ring `#0f766e`, responsive.
+- **ex11 — Thư viện ảnh Việt Nam (`figure` / `figcaption`)**: giao diện tối `#0f172a`, lưới CSS Grid 3 cột `gap: 18px`, 6 danh thắng `object-fit: cover`, responsive 3 → 2 → 1 cột.
 
 ## Xem thử
 

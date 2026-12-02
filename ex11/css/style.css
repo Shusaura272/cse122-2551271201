@@ -1,0 +1,149 @@
+/* Biến CSS tập trung cho giao diện tối (Dark Theme) */
+:root {
+    --mau-nen-trang: #0f172a;
+    --mau-nen-the: #1e293b;
+    --mau-vien-the: rgba(148, 163, 184, 0.16);
+    --mau-vien-hover: rgba(148, 163, 184, 0.42);
+    --mau-chu-chinh: #e2e8f0;
+    --mau-chu-phu: #94a3b8;
+    --mau-chu-thich: #cbd5e1;
+    --bong-the: 0 10px 24px rgba(0, 0, 0, 0.35);
+    --bong-the-hover: 0 16px 34px rgba(0, 0, 0, 0.50);
+}
+
+/* Reset mặc định trình duyệt để bố cục nhất quán */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nền giao diện tối #0f172a, chữ sáng #e2e8f0 */
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-chu-chinh);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Khung bao toàn bộ thư viện ảnh */
+main.trang-thu-vien {
+    width: 1080px;
+    max-width: 100%;
+    animation: hienLen 0.6s ease-out both;
+}
+
+/* Tiêu đề và mô tả đầu trang căn giữa */
+header.dau-trang {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header.dau-trang h1 {
+    color: var(--mau-chu-chinh);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+
+header.dau-trang p {
+    color: var(--mau-chu-phu);
+    font-size: 14.5px;
+}
+
+/* Lưới ảnh 3 cột bằng CSS Grid, khoảng cách 18px */
+section.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Thẻ figure chứa từng ảnh và chú thích: nền #1e293b, bo góc */
+figure.the-anh {
+    background-color: var(--mau-nen-the);
+    border: 1px solid var(--mau-vien-the);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--bong-the);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+figure.the-anh:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--bong-the-hover);
+    border-color: var(--mau-vien-hover);
+}
+
+/* Các ảnh có cùng chiều cao và giữ đúng tỷ lệ bằng object-fit: cover */
+figure.the-anh img {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+figure.the-anh:hover img {
+    transform: scale(1.05);
+}
+
+/* Chú thích ảnh nằm dưới mỗi ảnh: chữ #cbd5e1, cỡ 13px */
+figure.the-anh figcaption {
+    padding: 12px 14px;
+    color: var(--mau-chu-thich);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* Hiệu ứng xuất hiện mượt mà khi tải trang */
+@keyframes hienLen {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho máy tính bảng: lưới 2 cột */
+@media (max-width: 860px) {
+    section.luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive cho điện thoại nhỏ: lưới 1 cột */
+@media (max-width: 540px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    header.dau-trang h1 {
+        font-size: 24px;
+    }
+
+    section.luoi-anh {
+        grid-template-columns: 1fr;
+    }
+
+    figure.the-anh img {
+        height: 210px;
+    }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+    main.trang-thu-vien,
+    figure.the-anh,
+    figure.the-anh img {
+        animation: none;
+        transition: none;
+    }
+}
