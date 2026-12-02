@@ -37,7 +37,7 @@ main.trang-tin {
     margin: 0 auto;
     background-color: var(--mau-trang);
     border-radius: 8px;
-    overflow: hidden;
+    overflow: clip;
     box-shadow: var(--bong-khung);
     animation: hienLen 0.55s ease-out both;
 }
