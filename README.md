@@ -1,55 +1,44 @@
 # cse122-2551271201 — Bài tập HTML5 Cơ bản & Thẻ Ngữ Nghĩa
 
-## Cấu trúc thư mục
+## Cấu trúc thư mục (chuẩn `ex01/` – `ex06/`, tách riêng `css/style.css`)
 
-```
+```text
 .
-├── bai01/
-│   └── index.html
 ├── ex01/
-│   └── index.html
-├── bai02/
 │   ├── index.html
-│   └── Anh/Bai02/greatwall.jpg
+│   └── css/style.css
 ├── ex02/
 │   ├── index.html
+│   ├── css/style.css
 │   └── Anh/Bai02/greatwall.jpg
-├── bai03/
+├── ex03/
 │   ├── index.html
+│   ├── css/style.css
 │   └── Anh/Bai03/vinh-ha-long.jpg
-└── ex03/
+├── ex04/
+│   ├── index.html
+│   ├── css/style.css
+│   └── Anh/Bai04/da-nang.jpg
+├── ex05/
+│   ├── index.html
+│   ├── css/style.css
+│   └── Anh/Bai05/Rose.gif
+└── ex06/
     ├── index.html
-    └── Anh/Bai03/vinh-ha-long.jpg
+    ├── css/style.css
+    └── Anh/Bai06/Bat.gif
 ```
 
-## Bài 01 — Trang thơ "Bốn mùa"
+## Danh sách bài tập
 
-- Biến CSS `:root` — gom toàn bộ màu (`--mau-nen-khung`, `--mau-do`, `--mau-xanh`…) để đồng bộ trang.
-- Flexbox trên `<body>` — căn giữa khối thơ theo cả chiều dọc và ngang.
-- `article.khung-tho` — nền `#FFFDE7`, viền `1px solid #9E9E9E`, rộng 640px, `padding: 24px`, `text-align: center`.
-- `<h1>` in hoa `text-transform: uppercase`, chữ `#D40000` trên dải nền hồng `#FFD9E6`, cỡ 26px, `padding: 6px 0`, `margin: 0 0 20px`.
-- `<br>` ngắt 3 câu thơ mỗi khổ; `font-style: italic`, `line-height: 1.7`.
-- Khổ 1 & 3 `p.kho-xanh` màu `#0033CC`, khổ 2 `p.kho-do` màu `#D40000`.
-- `<hr>` rộng 55% khung, kẻ xanh dương `#0033CC`, `margin: 18px auto`.
-
-## Bài 02 — Quảng cáo tour du lịch "Hành trình Trung Hoa"
-
-- `linear-gradient(160deg, #C9A227, #A8861B)` — nền vàng mù tạt chuyển sắc cho khung quảng cáo.
-- `text-shadow` — chữ tiêu đề đổ bóng nhẹ để nổi bật trên nền vàng.
-- `text-align: justify` — căn đều hai lề cho các đoạn văn.
-- `float: right` — ảnh Vạn Lý Trường Thành nổi bên phải, viền trắng `rgba(255,255,255,0.85)`, `border-radius: 4px`, `margin: 0 0 14px 14px`.
-- `@media (max-width: 600px)` — ảnh chuyển về giữa trang trên màn hình nhỏ.
-
-## Bài 03 — Trang giới thiệu Di sản Vịnh Hạ Long
-
-- `linear-gradient(180deg, #7ec8e3, #0a5c8a)` — dải màu xanh biển chuyển sắc cho toàn trang.
-- `border-radius: 10px` + `rgba(255,255,255,0.95)` — khung bài viết là thẻ trắng bo góc, đổ bóng sâu.
-- Hộp dẫn nhập (Sapo) `#0b3d5c`, chữ trắng in nghiêng, bo góc 6px.
-- `::first-letter` — chữ cái đầu mỗi đoạn thân bài phóng to 3rem, màu `#0b3d5c`, `float: left`, `line-height: 0.85` theo phong cách báo chí (Drop Cap).
-- `float: right` — ảnh Vịnh Hạ Long nổi bên phải, cạnh hai đoạn thân bài.
-- `@media (max-width: 640px)` — ảnh xuống giữa trang trên màn hình nhỏ.
+- **ex01 — Trang thơ "Bốn mùa"**: HTML5 ngữ nghĩa, biến CSS `:root`, Flexbox căn giữa, 3 khổ thơ in nghiêng + `<hr>` ngăn khổ, responsive 2 mốc.
+- **ex02 — Quảng cáo tour du lịch "Hành trình Trung Hoa"**: nền vàng mù tạt gradient `#C9A227 → #A8861B`, `text-shadow`, `float: right` + Clearfix, `text-align: justify`, responsive.
+- **ex03 — Trang giới thiệu Vịnh Hạ Long**: nền xanh biển gradient `#7ec8e3 → #0a5c8a`, khối mở đầu `#0b3d5c`, Drop Cap `::first-letter`, `float: right` bo góc 8px, responsive.
+- **ex04 — Trang giới thiệu thành phố Đà Nẵng**: tiêu đề 2 dòng in hoa `#1565C0`, ảnh toàn cảnh bo góc, Drop Cap màu đỏ `#C62828`, thanh tiêu đề phụ căn phải, nhấn mạnh `<strong>`, responsive.
+- **ex05 — Trang Công ty Hoa tươi Nhân Ái**: bố cục 2 cột Flexbox, danh sách `square` / `circle`, tiêu đề mục nền hồng `#FFC0CB`, dòng bản quyền liên kết `#0000EE`, responsive.
+- **ex06 — Bảng danh sách món ăn "Các món ngon Hà Nội"**: bố cục 2 cột Flexbox, bảng `<thead>`/`<tbody>`, `border-collapse: collapse`, hàng tiêu đề cam `#E65100`, màu nền xen kẽ `:nth-child(even)`, responsive.
 
 ## Xem thử
 
-Mở `index.html` trong từng thư mục `bai01/`, `bai02/`, `bai03/` bằng trình duyệt, hoặc dùng GitHub Pages:
-`https://<username>.github.io/cse122-2551271201/bai01/`
+Mở `index.html` trong từng thư mục `ex01/` – `ex06/` bằng trình duyệt, hoặc qua GitHub Pages:
+`https://shusaura272.github.io/cse122-2551271201/ex01/`

@@ -1,0 +1,206 @@
+/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+:root {
+    --mau-nen-trang: #FAF3E0;
+    --mau-cam: #E65100;
+    --mau-trang: #FFFFFF;
+    --mau-hang-chan: #FDF8EF;
+    --mau-hang-hover: #FFF0D9;
+    --mau-ke-dong: #E0D6C2;
+    --mau-chu: #1A1A1A;
+    --bong-bang: 0 10px 26px rgba(120, 65, 10, 0.14);
+}
+
+/* Reset mặc định trình duyệt để bố cục nhất quán */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nền trang kem ấm nhẹ, dùng Flexbox căn giữa nội dung */
+body {
+    font-family: "Times New Roman", Cambria, serif;
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-chu);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 20px;
+}
+
+/* Thẻ main bao nội dung chính của trang */
+main.trang-mon-ngon {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Khối thực đơn giới thiệu các món ngon Hà Nội */
+article.thuc-don {
+    width: 900px;
+    max-width: 100%;
+    animation: hienLen 0.6s ease-out both;
+}
+
+/* Tiêu đề: màu cam #E65100, in đậm, căn giữa */
+article.thuc-don header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+article.thuc-don h1 {
+    color: var(--mau-cam);
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+}
+
+/* Bố cục 2 cột bằng Flexbox: ảnh minh họa bên trái, bảng bên phải */
+section.bo-cuc-hai-cot {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+/* Cột trái chứa ảnh minh họa bo góc */
+figure.cot-anh {
+    flex: 0 0 230px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+figure.cot-anh img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.35s ease;
+}
+
+figure.cot-anh:hover img {
+    transform: scale(1.04);
+}
+
+/* Cột phải chứa bảng danh sách 8 món ngon */
+section.cot-bang {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Bảng danh sách món ăn: gộp viền, đổ bóng nhẹ */
+table.bang-mon-an {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--mau-trang);
+    box-shadow: var(--bong-bang);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Hàng tiêu đề bảng: nền cam #E65100, chữ trắng */
+table.bang-mon-an thead tr {
+    background-color: var(--mau-cam);
+    color: var(--mau-trang);
+}
+
+table.bang-mon-an th {
+    padding: 12px 16px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Cột STT hẹp và căn giữa */
+table.bang-mon-an th.cot-stt,
+table.bang-mon-an td.cot-stt {
+    width: 86px;
+    text-align: center;
+}
+
+/* Các ô dữ liệu: kẻ dòng dưới màu #E0D6C2 */
+table.bang-mon-an td {
+    padding: 11px 16px;
+    font-size: 18px;
+    border-bottom: 1px solid var(--mau-ke-dong);
+}
+
+/* Tô màu nền xen kẽ cho các hàng chẵn (#FDF8EF) */
+table.bang-mon-an tbody tr:nth-child(even) {
+    background-color: var(--mau-hang-chan);
+}
+
+/* Hiệu ứng nhấn nhẹ khi di chuột qua từng dòng món ăn */
+table.bang-mon-an tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+table.bang-mon-an tbody tr:hover {
+    background-color: var(--mau-hang-hover);
+}
+
+table.bang-mon-an tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hiệu ứng xuất hiện mượt mà khi tải trang */
+@keyframes hienLen {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho máy tính bảng và điện thoại: xếp dọc ảnh trên, bảng dưới */
+@media (max-width: 720px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    article.thuc-don h1 {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    section.bo-cuc-hai-cot {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    figure.cot-anh {
+        flex: 0 0 auto;
+        width: 180px;
+        margin-top: 0;
+    }
+
+    section.cot-bang {
+        width: 100%;
+    }
+
+    table.bang-mon-an th,
+    table.bang-mon-an td {
+        padding: 10px 12px;
+        font-size: 16.5px;
+    }
+
+    table.bang-mon-an th.cot-stt,
+    table.bang-mon-an td.cot-stt {
+        width: 64px;
+    }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+    article.thuc-don,
+    figure.cot-anh img,
+    table.bang-mon-an tbody tr {
+        animation: none;
+        transition: none;
+    }
+}

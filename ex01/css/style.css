@@ -1,0 +1,174 @@
+/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+:root {
+    --mau-nen-trang: #F7F7F2;
+    --mau-nen-khung: #FFFDE7;
+    --mau-vien-khung: #9E9E9E;
+    --mau-nen-tieu-de: #FFD9E6;
+    --mau-do: #D40000;
+    --mau-xanh: #0033CC;
+    --bong-khung: 0 10px 26px rgba(0, 0, 0, 0.10);
+    --bong-khung-hover: 0 14px 34px rgba(0, 0, 0, 0.14);
+}
+
+/* Reset mặc định trình duyệt để bố cục nhất quán */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Dùng Flexbox trên body để căn giữa khung thơ theo cả chiều ngang và chiều dọc */
+body {
+    font-family: "Times New Roman", Cambria, serif;
+    background-color: var(--mau-nen-trang);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+/* Thẻ main bao nội dung chính của trang */
+main.trang-tho {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Khung bài thơ: nền vàng nhạt, viền xám, căn giữa */
+article.khung-tho {
+    width: 720px;
+    max-width: 100%;
+    background-color: var(--mau-nen-khung);
+    border: 1px solid var(--mau-vien-khung);
+    padding: 28px 32px 32px;
+    text-align: center;
+    box-shadow: var(--bong-khung);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    animation: hienLen 0.6s ease-out both;
+}
+
+article.khung-tho:hover {
+    box-shadow: var(--bong-khung-hover);
+}
+
+/* Phần đầu bài thơ chứa tiêu đề BỐN MÙA */
+article.khung-tho header {
+    margin-bottom: 24px;
+}
+
+article.khung-tho h1 {
+    background-color: var(--mau-nen-tieu-de);
+    color: var(--mau-do);
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+}
+
+/* Khu vực chứa 3 khổ thơ */
+section.noi-dung-tho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Định dạng chung cho cả 3 khổ thơ: in nghiêng, giãn dòng dễ đọc */
+p.kho-tho {
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.75;
+    padding: 4px 12px;
+    border-radius: 4px;
+    transition: transform 0.25s ease;
+}
+
+/* Hiệu ứng nhấn nhẹ khi di chuột vào từng khổ thơ */
+p.kho-tho:hover {
+    transform: scale(1.02);
+}
+
+/* Khổ 1 và khổ 3 màu xanh dương */
+p.kho-xanh {
+    color: var(--mau-xanh);
+}
+
+/* Khổ 2 ở giữa màu đỏ */
+p.kho-do {
+    color: var(--mau-do);
+}
+
+/* Đường kẻ ngang ngăn cách giữa các khổ: rộng 55%, màu xanh dương, căn giữa */
+hr.ngan-kho {
+    width: 55%;
+    border: none;
+    border-top: 1px solid var(--mau-xanh);
+    margin: 20px auto;
+}
+
+/* Hiệu ứng xuất hiện mượt mà khi tải trang */
+@keyframes hienLen {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho màn hình máy tính bảng và điện thoại */
+@media (max-width: 680px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    article.khung-tho {
+        padding: 20px 18px 24px;
+    }
+
+    article.khung-tho h1 {
+        font-size: 23px;
+        padding: 6px 12px;
+    }
+
+    p.kho-tho {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    hr.ngan-kho {
+        width: 65%;
+        margin: 16px auto;
+    }
+}
+
+/* Responsive cho điện thoại màn hình nhỏ */
+@media (max-width: 420px) {
+    article.khung-tho {
+        padding: 16px 12px 20px;
+    }
+
+    article.khung-tho h1 {
+        font-size: 20px;
+    }
+
+    p.kho-tho {
+        font-size: 15px;
+    }
+
+    hr.ngan-kho {
+        width: 75%;
+    }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+    article.khung-tho,
+    p.kho-tho {
+        animation: none;
+        transition: none;
+    }
+}
