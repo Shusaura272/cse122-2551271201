@@ -1,0 +1,290 @@
+/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+:root {
+    --mau-xanh: #1668C1;
+    --mau-xanh-dam: #0F4F96;
+    --mau-nen-menu: #F4F7FB;
+    --mau-nen-trang: #EDF1F6;
+    --mau-trang: #FFFFFF;
+    --mau-chu: #2B2B2B;
+    --mau-nhan: #6B7280;
+    --mau-ke-manh: #E6EBF1;
+    --bong-khung: 0 10px 30px rgba(22, 104, 193, 0.10);
+}
+
+/* Cuộn mượt khi bấm liên kết neo chuyên mục và nút Về đầu trang */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Reset mặc định trình duyệt để bố cục nhất quán */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-chu);
+    padding: 28px 16px;
+}
+
+/* Khung chính của trang tin nhiều chuyên mục */
+main.trang-tin {
+    width: 980px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: var(--mau-trang);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--bong-khung);
+    animation: hienLen 0.55s ease-out both;
+}
+
+/* Tiêu đề trang: chữ #1668C1, có gạch chân màu xanh */
+header.dau-trang {
+    padding: 18px 24px 14px;
+    border-bottom: 2px solid var(--mau-xanh);
+}
+
+header.dau-trang h1 {
+    color: var(--mau-xanh);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Bố cục 2 cột bằng Flexbox: menu dọc bên trái, nội dung bên phải */
+section.bo-cuc-hai-cot {
+    display: flex;
+    align-items: stretch;
+}
+
+/* Cột trái: menu dọc các chuyên mục */
+aside.cot-menu {
+    flex: 0 0 205px;
+    background-color: var(--mau-nen-menu);
+    border-right: 1px solid var(--mau-ke-manh);
+    padding: 18px 16px;
+}
+
+nav.menu-chuyen-muc {
+    position: sticky;
+    top: 20px;
+}
+
+nav.menu-chuyen-muc p.nhan-menu {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--mau-nhan);
+    margin-bottom: 10px;
+}
+
+nav.menu-chuyen-muc ul {
+    list-style: none;
+}
+
+nav.menu-chuyen-muc li {
+    margin-bottom: 6px;
+}
+
+nav.menu-chuyen-muc a {
+    display: block;
+    color: var(--mau-xanh);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav.menu-chuyen-muc a:hover {
+    background-color: rgba(22, 104, 193, 0.12);
+    color: var(--mau-xanh-dam);
+}
+
+/* Cột phải: danh sách 5 chuyên mục */
+section.cot-noi-dung {
+    flex: 1;
+    min-width: 0;
+    padding: 18px 24px 24px;
+}
+
+/* Mỗi chuyên mục cách nhau bằng đường kẻ mảnh */
+section.chuyen-muc {
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--mau-ke-manh);
+    scroll-margin-top: 16px;
+}
+
+section.chuyen-muc:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+/* Thanh tiêu đề chuyên mục: nền #1668C1, chữ trắng, bo góc nhẹ */
+h2.thanh-chuyen-muc {
+    background-color: var(--mau-xanh);
+    color: var(--mau-trang);
+    font-size: 15px;
+    font-weight: bold;
+    padding: 7px 14px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+}
+
+/* Mỗi bài tin: bố cục 2 cột (chữ bên trái, ảnh bo góc bên phải) */
+article.bai-tin {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--mau-ke-manh);
+}
+
+article.bai-tin:last-of-type {
+    border-bottom: none;
+}
+
+section.chu-tin {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Tiêu đề bài viết: chữ #1668C1, cỡ nhỏ hơn tiêu đề trang */
+section.chu-tin h3 {
+    color: var(--mau-xanh);
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+section.chu-tin p {
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--mau-chu);
+    text-align: justify;
+}
+
+/* Ảnh minh họa bo góc ở cột phải mỗi bài */
+figure.anh-tin {
+    flex: 0 0 135px;
+    height: 96px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+figure.anh-tin img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+article.bai-tin:hover figure.anh-tin img {
+    transform: scale(1.05);
+}
+
+/* Nút liên kết Về đầu trang: chữ #1668C1, căn phải */
+p.ve-dau-trang {
+    text-align: right;
+    margin-top: 8px;
+}
+
+p.ve-dau-trang a {
+    color: var(--mau-xanh);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+p.ve-dau-trang a:hover {
+    color: var(--mau-xanh-dam);
+    text-decoration: underline;
+}
+
+/* Hiệu ứng xuất hiện mượt mà khi tải trang */
+@keyframes hienLen {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho máy tính bảng: menu dọc chuyển thành thanh ngang phía trên */
+@media (max-width: 760px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    section.bo-cuc-hai-cot {
+        flex-direction: column;
+    }
+
+    aside.cot-menu {
+        flex: none;
+        border-right: none;
+        border-bottom: 1px solid var(--mau-ke-manh);
+        padding: 14px 16px;
+    }
+
+    nav.menu-chuyen-muc {
+        position: static;
+    }
+
+    nav.menu-chuyen-muc ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 10px;
+    }
+
+    nav.menu-chuyen-muc li {
+        margin-bottom: 0;
+    }
+
+    section.cot-noi-dung {
+        padding: 16px;
+    }
+}
+
+/* Responsive cho điện thoại nhỏ: bài tin xếp dọc chữ trên, ảnh dưới */
+@media (max-width: 520px) {
+    header.dau-trang h1 {
+        font-size: 20px;
+    }
+
+    article.bai-tin {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    figure.anh-tin {
+        flex: none;
+        width: 100%;
+        height: 160px;
+    }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    main.trang-tin,
+    figure.anh-tin img {
+        animation: none;
+        transition: none;
+    }
+}

@@ -27,10 +27,14 @@
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/bowl.gif
-└── ex07/
+├── ex07/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/double-rich.jpg
+└── ex08/
     ├── index.html
     ├── css/style.css
-    └── images/double-rich.jpg
+    └── images/ (8 ảnh minh họa chuyên mục)
 ```
 
 ## Danh sách bài tập
@@ -42,6 +46,7 @@
 - **ex05 — Trang Công ty Hoa tươi Nhân Ái**: bố cục 2 cột Flexbox, danh sách `square` / `circle`, tiêu đề mục nền hồng `#FFC0CB`, dòng bản quyền liên kết `#0000EE`, responsive.
 - **ex06 — Bảng danh sách món ăn "Các món ngon Hà Nội"**: bố cục 2 cột Flexbox, bảng `<thead>`/`<tbody>`, `border-collapse: collapse`, hàng tiêu đề cam `#E65100`, màu nền xen kẽ `:nth-child(even)`, responsive.
 - **ex07 — Trang khuyến mãi dầu gội Double Rich**: dải tiêu đề đỏ `#C8102E` + dải phụ hồng `#FBE3E8`, bố cục 2 cột có vạch chia dọc `border-right`, ảnh sản phẩm `float: right` góc phải trên, responsive 2 mốc.
+- **ex08 — Trang tin nhiều chuyên mục "Ai? Cái gì? Ở đâu? ..."**: bố cục 2 cột Flexbox, menu dọc `sticky` với liên kết neo cuộn mượt `scroll-behavior: smooth`, 5 chuyên mục, nút *Về đầu trang* căn phải, responsive 2 mốc.
 
 ## Xem thử
 
