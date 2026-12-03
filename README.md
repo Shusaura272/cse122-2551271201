@@ -22,11 +22,11 @@
 ├── ex05/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/rose.gif
+│   └── images/rose.png
 ├── ex06/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/bowl.gif
+│   └── images/bowl.png
 ├── ex07/
 │   ├── index.html
 │   ├── css/style.css
