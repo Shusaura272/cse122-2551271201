@@ -38,7 +38,7 @@ main.trang-khuyen-mai {
 
 /* Khung tờ rơi khuyến mãi */
 article.to-roi {
-    width: 920px;
+    width: 900px;
     max-width: 100%;
     background-color: var(--mau-trang);
     border-radius: 6px;
@@ -75,25 +75,19 @@ header.dau-trang p.dai-phu {
     letter-spacing: 0.6px;
 }
 
-/* Thân bài bố cục 2 cột bằng Flexbox */
+/* Thân bài bố cục 2 cột bằng CSS Grid khớp đúng vị trí hình minh họa */
 section.than-bai {
-    display: flex;
-    align-items: stretch;
-    padding: 26px 28px 32px;
-    gap: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 24px 28px 30px;
 }
 
-/* Cột trái có vạch phân cách dọc bên phải */
-section.cot-trai {
-    flex: 0 0 44%;
-    padding-right: 28px;
-    border-right: 1px solid var(--mau-vach-chia);
-}
-
-/* Cột phải chứa ảnh góc phải trên và 2 mục thông tin */
+/* Khối trên bên phải: Sản phẩm khuyến mãi, Đối tượng tham gia + ảnh góc phải trên */
 section.cot-phai {
-    flex: 1;
-    min-width: 0;
+    grid-column: 2;
+    border-left: 1px solid var(--mau-vach-chia);
+    padding-left: 24px;
+    padding-bottom: 14px;
 }
 
 /* Clearfix đảm bảo cột phải luôn ôm trọn ảnh float */
@@ -103,14 +97,21 @@ section.cot-phai::after {
     clear: both;
 }
 
+/* Khối dưới bên trái: Cách thức nhận giải */
+section.cot-trai {
+    grid-column: 1;
+    padding-right: 20px;
+    padding-top: 10px;
+}
+
 /* Ảnh 2 chai dầu gội chèn nổi ở góc phải trên (float: right) */
 figure.anh-san-pham {
     float: right;
-    width: 175px;
-    margin: 0 0 12px 16px;
-    border-radius: 6px;
+    width: 155px;
+    margin: 0 0 10px 14px;
+    border-radius: 4px;
     overflow: hidden;
-    box-shadow: 0 6px 16px rgba(200, 16, 46, 0.22);
+    box-shadow: 0 4px 12px rgba(200, 16, 46, 0.18);
 }
 
 figure.anh-san-pham img {
@@ -127,13 +128,13 @@ figure.anh-san-pham:hover img {
 /* Tiêu đề các mục: màu đỏ #C8102E, có ký hiệu □ */
 h2.tieu-de-muc {
     color: var(--mau-do);
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: bold;
     margin-bottom: 8px;
 }
 
 section.cot-phai h2.tieu-de-muc:not(:first-of-type) {
-    margin-top: 16px;
+    margin-top: 14px;
 }
 
 h2.tieu-de-muc span.ky-hieu {
@@ -144,14 +145,13 @@ h2.tieu-de-muc span.ky-hieu {
 /* Danh sách nội dung chữ #333333 */
 ul.danh-sach {
     margin-left: 20px;
-    font-size: 14.5px;
+    font-size: 14px;
     line-height: 1.65;
     color: var(--mau-chu);
 }
 
 ul.danh-sach li {
     margin-bottom: 6px;
-    text-align: justify;
 }
 
 ul.danh-sach li:last-child {
@@ -177,17 +177,23 @@ ul.danh-sach li:last-child {
     }
 
     section.than-bai {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         padding: 22px 20px 26px;
         gap: 20px;
     }
 
-    section.cot-trai {
-        flex: none;
-        padding-right: 0;
+    section.cot-phai {
+        grid-column: 1;
+        border-left: none;
+        padding-left: 0;
         padding-bottom: 20px;
-        border-right: none;
         border-bottom: 1px solid var(--mau-vach-chia);
+    }
+
+    section.cot-trai {
+        grid-column: 1;
+        padding-right: 0;
+        padding-top: 0;
     }
 }
 
@@ -208,7 +214,7 @@ ul.danh-sach li:last-child {
 
     figure.anh-san-pham {
         float: none;
-        width: 190px;
+        width: 150px;
         margin: 0 auto 16px;
     }
 }
