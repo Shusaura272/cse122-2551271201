@@ -173,11 +173,10 @@ section.chu-tin p {
 
 /* Ảnh minh họa bo góc ở cột phải mỗi bài */
 figure.anh-tin {
-    flex: 0 0 135px;
-    height: 96px;
+    flex: 0 0 120px;
+    height: 90px;
     border-radius: 6px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
 }
 
 figure.anh-tin img {
