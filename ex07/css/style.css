@@ -1,27 +1,25 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties */
 :root {
-    --mau-do: #C8102E;
-    --mau-hong-nhat: #FBE3E8;
-    --mau-trang: #FFFFFF;
-    --mau-chu: #333333;
-    --mau-nen-trang: #F3F4F6;
-    --mau-vach-chia: #E2E2E2;
-    --bong-khung: 0 12px 32px rgba(0, 0, 0, 0.12);
-    --bong-khung-hover: 0 16px 40px rgba(200, 16, 46, 0.16);
+    --color-primary: #C8102E;
+    --color-secondary: #FBE3E8;
+    --color-surface: #FFFFFF;
+    --color-text: #333333;
+    --color-page-bg: #F3F4F6;
+    --color-divider: #E2E2E2;
+    --shadow-flyer: 0 12px 32px rgba(0, 0, 0, 0.12);
+    --shadow-flyer-hover: 0 16px 40px rgba(200, 16, 46, 0.16);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Dùng Flexbox trên body để căn giữa tờ rơi khuyến mãi trên màn hình */
 body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    background-color: var(--mau-nen-trang);
-    color: var(--mau-chu);
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -29,33 +27,30 @@ body {
     padding: 32px 16px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-khuyen-mai {
+main.promo-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Khung tờ rơi khuyến mãi */
-article.to-roi {
+article.promo-flyer {
     width: 900px;
     max-width: 100%;
-    background-color: var(--mau-trang);
+    background-color: var(--color-surface);
     border-radius: 6px;
     overflow: hidden;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--shadow-flyer);
     transition: box-shadow 0.3s ease;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-article.to-roi:hover {
-    box-shadow: var(--bong-khung-hover);
+article.promo-flyer:hover {
+    box-shadow: var(--shadow-flyer-hover);
 }
 
-/* Dải tiêu đề chính: nền đỏ #C8102E, chữ trắng, căn giữa */
-header.dau-trang h1 {
-    background-color: var(--mau-do);
-    color: var(--mau-trang);
+header.promo-header h1 {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
     text-align: center;
     font-size: 26px;
     font-weight: bold;
@@ -63,10 +58,9 @@ header.dau-trang h1 {
     letter-spacing: 0.3px;
 }
 
-/* Dải phụ: nền hồng nhạt #FBE3E8, chữ đỏ #C8102E, in đậm, căn giữa */
-header.dau-trang p.dai-phu {
-    background-color: var(--mau-hong-nhat);
-    color: var(--mau-do);
+header.promo-header p.promo-subtitle {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
     text-align: center;
     font-size: 16px;
     font-weight: bold;
@@ -75,91 +69,83 @@ header.dau-trang p.dai-phu {
     letter-spacing: 0.6px;
 }
 
-/* Thân bài bố cục 2 cột bằng CSS Grid khớp đúng vị trí hình minh họa */
-section.than-bai {
+section.promo-body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: 24px 28px 30px;
 }
 
-/* Khối trên bên phải: Sản phẩm khuyến mãi, Đối tượng tham gia + ảnh góc phải trên */
-section.cot-phai {
+div.col-upper-right {
     grid-column: 2;
-    border-left: 1px solid var(--mau-vach-chia);
+    border-left: 1px solid var(--color-divider);
     padding-left: 24px;
     padding-bottom: 14px;
 }
 
-/* Clearfix đảm bảo cột phải luôn ôm trọn ảnh float */
-section.cot-phai::after {
+div.col-upper-right::after {
     content: "";
     display: block;
     clear: both;
 }
 
-/* Khối dưới bên trái: Cách thức nhận giải */
-section.cot-trai {
+div.col-lower-left {
     grid-column: 1;
     padding-right: 20px;
     padding-top: 10px;
 }
 
-/* Ảnh 2 chai dầu gội chèn nổi ở góc phải trên (float: right) */
-figure.anh-san-pham {
+figure.product-photo {
     float: right;
-    width: 155px;
+    width: 145px;
     margin: 0 0 10px 14px;
     border-radius: 4px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(200, 16, 46, 0.18);
 }
 
-figure.anh-san-pham img {
+figure.product-photo img {
     display: block;
     width: 100%;
     height: auto;
     transition: transform 0.35s ease;
 }
 
-figure.anh-san-pham:hover img {
+figure.product-photo:hover img {
     transform: scale(1.04);
 }
 
-/* Tiêu đề các mục: màu đỏ #C8102E, có ký hiệu □ */
-h2.tieu-de-muc {
-    color: var(--mau-do);
+h2.section-heading {
+    color: var(--color-primary);
     font-size: 15.5px;
     font-weight: bold;
     margin-bottom: 8px;
 }
 
-section.cot-phai h2.tieu-de-muc:not(:first-of-type) {
+div.col-upper-right h2.section-heading:not(:first-of-type) {
     margin-top: 14px;
 }
 
-h2.tieu-de-muc span.ky-hieu {
+span.bullet-box {
     font-weight: normal;
     margin-right: 4px;
 }
 
-/* Danh sách nội dung chữ #333333 */
-ul.danh-sach {
+ul.info-list {
     margin-left: 20px;
     font-size: 14px;
     line-height: 1.65;
-    color: var(--mau-chu);
+    color: var(--color-text);
 }
 
-ul.danh-sach li {
+ul.info-list li {
     margin-bottom: 6px;
 }
 
-ul.danh-sach li:last-child {
+ul.info-list li:last-child {
     margin-bottom: 0;
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -170,59 +156,67 @@ ul.danh-sach li:last-child {
     }
 }
 
-/* Responsive cho máy tính bảng: chuyển 2 cột thành 1 cột dọc */
 @media (max-width: 760px) {
-    header.dau-trang h1 {
+    header.promo-header h1 {
         font-size: 22px;
     }
 
-    section.than-bai {
+    section.promo-body {
         grid-template-columns: 1fr;
         padding: 22px 20px 26px;
         gap: 20px;
     }
 
-    section.cot-phai {
+    div.col-upper-right {
         grid-column: 1;
         border-left: none;
         padding-left: 0;
         padding-bottom: 20px;
-        border-bottom: 1px solid var(--mau-vach-chia);
+        border-bottom: 1px solid var(--color-divider);
     }
 
-    section.cot-trai {
+    div.col-lower-left {
         grid-column: 1;
         padding-right: 0;
         padding-top: 0;
     }
 }
 
-/* Responsive cho điện thoại nhỏ: bỏ float, đưa ảnh sản phẩm căn giữa phía trên */
 @media (max-width: 520px) {
     body {
         padding: 18px 10px;
     }
 
-    header.dau-trang h1 {
+    header.promo-header h1 {
         font-size: 19px;
         padding: 12px 14px;
     }
 
-    header.dau-trang p.dai-phu {
+    header.promo-header p.promo-subtitle {
         font-size: 14px;
     }
 
-    figure.anh-san-pham {
+    figure.product-photo {
         float: none;
-        width: 150px;
+        width: 145px;
         margin: 0 auto 16px;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #141216;
+        --color-surface: #1f1b22;
+        --color-text: #f1e9ee;
+        --color-secondary: #4a1824;
+        --color-divider: #3b323f;
+        --color-primary: #f43f5e;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.to-roi,
-    figure.anh-san-pham img {
+    article.promo-flyer,
+    figure.product-photo img {
         animation: none;
         transition: none;
     }
