@@ -1,26 +1,24 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties for consistent theming */
 :root {
-    --mau-nen-trang: #F7F7F2;
-    --mau-nen-khung: #FFFDE7;
-    --mau-vien-khung: #9E9E9E;
-    --mau-nen-tieu-de: #FFD9E6;
-    --mau-do: #D40000;
-    --mau-xanh: #0033CC;
-    --bong-khung: 0 10px 26px rgba(0, 0, 0, 0.10);
-    --bong-khung-hover: 0 14px 34px rgba(0, 0, 0, 0.14);
+    --color-page-bg: #F7F7F2;
+    --color-card-bg: #FFFDE7;
+    --color-card-border: #9E9E9E;
+    --color-title-bg: #FFD9E6;
+    --color-red: #D40000;
+    --color-blue: #0033CC;
+    --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.10);
+    --shadow-card-hover: 0 14px 34px rgba(0, 0, 0, 0.14);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Dùng Flexbox trên body để căn giữa khung thơ theo cả chiều ngang và chiều dọc */
 body {
     font-family: "Times New Roman", Cambria, serif;
-    background-color: var(--mau-nen-trang);
+    background-color: var(--color-page-bg);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -28,38 +26,35 @@ body {
     padding: 32px 16px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-tho {
+main.poem-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Khung bài thơ: nền vàng nhạt, viền xám, căn giữa */
-article.khung-tho {
+article.poem-card {
     width: 720px;
     max-width: 100%;
-    background-color: var(--mau-nen-khung);
-    border: 1px solid var(--mau-vien-khung);
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
     padding: 28px 32px 32px;
     text-align: center;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--shadow-card);
     transition: box-shadow 0.3s ease, transform 0.3s ease;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-article.khung-tho:hover {
-    box-shadow: var(--bong-khung-hover);
+article.poem-card:hover {
+    box-shadow: var(--shadow-card-hover);
 }
 
-/* Phần đầu bài thơ chứa tiêu đề BỐN MÙA */
-article.khung-tho header {
+header.poem-header {
     margin-bottom: 24px;
 }
 
-article.khung-tho h1 {
-    background-color: var(--mau-nen-tieu-de);
-    color: var(--mau-do);
+header.poem-header h1 {
+    background-color: var(--color-title-bg);
+    color: var(--color-red);
     font-size: 28px;
     font-weight: bold;
     text-transform: uppercase;
@@ -67,15 +62,13 @@ article.khung-tho h1 {
     padding: 8px 16px;
 }
 
-/* Khu vực chứa 3 khổ thơ */
-section.noi-dung-tho {
+section.poem-body {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-/* Định dạng chung cho cả 3 khổ thơ: in nghiêng, giãn dòng dễ đọc */
-p.kho-tho {
+p.stanza {
     font-style: italic;
     font-size: 18px;
     line-height: 1.75;
@@ -84,31 +77,26 @@ p.kho-tho {
     transition: transform 0.25s ease;
 }
 
-/* Hiệu ứng nhấn nhẹ khi di chuột vào từng khổ thơ */
-p.kho-tho:hover {
+p.stanza:hover {
     transform: scale(1.02);
 }
 
-/* Khổ 1 và khổ 3 màu xanh dương */
-p.kho-xanh {
-    color: var(--mau-xanh);
+p.stanza--blue {
+    color: var(--color-blue);
 }
 
-/* Khổ 2 ở giữa màu đỏ */
-p.kho-do {
-    color: var(--mau-do);
+p.stanza--red {
+    color: var(--color-red);
 }
 
-/* Đường kẻ ngang ngăn cách giữa các khổ: rộng 55%, màu xanh dương, căn giữa */
-hr.ngan-kho {
+hr.stanza-divider {
     width: 55%;
     border: none;
-    border-top: 1px solid var(--mau-xanh);
+    border-top: 1px solid var(--color-blue);
     margin: 20px auto;
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -119,55 +107,63 @@ hr.ngan-kho {
     }
 }
 
-/* Responsive cho màn hình máy tính bảng và điện thoại */
 @media (max-width: 680px) {
     body {
         padding: 20px 12px;
     }
 
-    article.khung-tho {
+    article.poem-card {
         padding: 20px 18px 24px;
     }
 
-    article.khung-tho h1 {
+    header.poem-header h1 {
         font-size: 23px;
         padding: 6px 12px;
     }
 
-    p.kho-tho {
+    p.stanza {
         font-size: 16px;
         line-height: 1.7;
     }
 
-    hr.ngan-kho {
+    hr.stanza-divider {
         width: 65%;
         margin: 16px auto;
     }
 }
 
-/* Responsive cho điện thoại màn hình nhỏ */
 @media (max-width: 420px) {
-    article.khung-tho {
+    article.poem-card {
         padding: 16px 12px 20px;
     }
 
-    article.khung-tho h1 {
+    header.poem-header h1 {
         font-size: 20px;
     }
 
-    p.kho-tho {
+    p.stanza {
         font-size: 15px;
     }
 
-    hr.ngan-kho {
+    hr.stanza-divider {
         width: 75%;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #12151c;
+        --color-card-bg: #1e2128;
+        --color-card-border: #3a404d;
+        --color-title-bg: #4a1e2d;
+        --color-red: #ff6b6b;
+        --color-blue: #7ab3ff;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.khung-tho,
-    p.kho-tho {
+    article.poem-card,
+    p.stanza {
         animation: none;
         transition: none;
     }
