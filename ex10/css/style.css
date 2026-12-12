@@ -84,28 +84,28 @@ form.contact-form {
     white-space: nowrap;
 }
 
-fieldset.form-grid {
+fieldset.two-col-grid {
     border: none;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 20px;
 }
 
-p.form-field {
+p.form-group {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-p.form-field label {
+p.form-group label {
     color: var(--color-label);
     font-size: 13.5px;
     font-weight: bold;
 }
 
-p.form-field input,
-p.form-field select,
-p.form-field textarea {
+p.form-group input,
+p.form-group select,
+p.form-group textarea {
     width: 100%;
     font-family: inherit;
     font-size: 14.5px;
@@ -117,14 +117,14 @@ p.form-field textarea {
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-p.form-field textarea {
+p.form-group textarea {
     resize: vertical;
     line-height: 1.6;
 }
 
-p.form-field input:focus,
-p.form-field select:focus,
-p.form-field textarea:focus {
+p.form-group input:focus,
+p.form-group select:focus,
+p.form-group textarea:focus {
     outline: none;
     border-color: var(--color-primary);
     box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
@@ -213,7 +213,7 @@ button.btn-secondary:hover {
         padding: 20px 18px 24px;
     }
 
-    fieldset.form-grid {
+    fieldset.two-col-grid {
         grid-template-columns: 1fr;
     }
 
@@ -232,17 +232,24 @@ button.btn-secondary:hover {
         --color-surface: #1e293b;
         --color-text: #f1f5f9;
         --color-label: #cbd5e1;
-        --color-border: #334155;
+        --color-border: #475569;
         --color-secondary-bg: #334155;
         --color-secondary-hover: #475569;
+        --color-primary: #14b8a6;
+        --color-primary-dark: #0d9488;
+    }
+
+    header.form-header,
+    button.btn-primary {
+        background-color: #0f766e;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
     article.contact-card,
-    p.form-field input,
-    p.form-field select,
-    p.form-field textarea,
+    p.form-group input,
+    p.form-group select,
+    p.form-group textarea,
     button.btn {
         animation: none;
         transition: none;
