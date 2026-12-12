@@ -1,25 +1,23 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties */
 :root {
-    --mau-nen-trang: #F5F3EE;
-    --mau-vang-sang: #C9A227;
-    --mau-vang-dam: #A8861B;
-    --mau-chu: #FFFFFF;
-    --mau-vien-anh: rgba(255, 255, 255, 0.88);
-    --bong-khung: 0 14px 34px rgba(90, 66, 10, 0.28);
-    --bong-khung-hover: 0 18px 42px rgba(90, 66, 10, 0.36);
+    --color-page-bg: #F5F3EE;
+    --color-gold-light: #C9A227;
+    --color-gold-dark: #A8861B;
+    --color-text: #FFFFFF;
+    --color-image-border: rgba(255, 255, 255, 0.88);
+    --shadow-banner: 0 14px 34px rgba(90, 66, 10, 0.28);
+    --shadow-banner-hover: 0 18px 42px rgba(90, 66, 10, 0.36);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Dùng Flexbox trên body để căn giữa khung quảng cáo trên màn hình */
 body {
     font-family: "Times New Roman", Cambria, serif;
-    background-color: var(--mau-nen-trang);
+    background-color: var(--color-page-bg);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -27,94 +25,90 @@ body {
     padding: 32px 16px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-tour {
+main.tour-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Khung quảng cáo: nền vàng mù tạt chuyển sắc, chữ trắng */
-article.khung-quang-cao {
+article.tour-banner {
     width: 860px;
     max-width: 100%;
-    background: linear-gradient(160deg, var(--mau-vang-sang), var(--mau-vang-dam));
-    color: var(--mau-chu);
+    background: linear-gradient(160deg, var(--color-gold-light), var(--color-gold-dark));
+    color: var(--color-text);
     padding: 32px 40px 38px;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--shadow-banner);
     transition: box-shadow 0.3s ease;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-article.khung-quang-cao:hover {
-    box-shadow: var(--bong-khung-hover);
+article.tour-banner:hover {
+    box-shadow: var(--shadow-banner-hover);
 }
 
-/* Phần đầu chứa tiêu đề trích dẫn căn giữa, đổ bóng chữ */
-article.khung-quang-cao header {
+header.tour-header {
     margin-bottom: 24px;
 }
 
-article.khung-quang-cao h1 {
+header.tour-header h1 {
     text-align: center;
     font-size: 30px;
     font-weight: bold;
-    color: var(--mau-chu);
-    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.45);
+    color: var(--color-text);
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.50);
     letter-spacing: 0.4px;
 }
 
-/* Khu vực nội dung chính chứa ảnh chèn nổi và 3 đoạn giới thiệu */
-section.noi-dung-tour::after {
+section.tour-content::after {
     content: "";
     display: block;
     clear: both;
 }
 
-/* Ảnh Vạn Lý Trường Thành chèn nổi bên phải (float), viền trắng mờ */
-figure.khung-anh {
+figure.tour-figure {
     float: right;
-    width: 280px;
+    width: 260px;
     margin: 2px 0 14px 24px;
-    border: 3px solid var(--mau-vien-anh);
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
 }
 
-figure.khung-anh:hover {
-    border-color: #FFFFFF;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.36);
-}
-
-figure.khung-anh img {
+figure.tour-figure img {
     display: block;
     width: 100%;
     height: auto;
-    transition: transform 0.35s ease;
+    border: 3px solid var(--color-image-border);
+    border-radius: 4px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+    transition: transform 0.35s ease, border-color 0.3s ease;
 }
 
-figure.khung-anh:hover img {
-    transform: scale(1.03);
+figure.tour-figure:hover img {
+    transform: scale(1.02);
+    border-color: #FFFFFF;
 }
 
-/* Các đoạn văn chữ trắng, căn đều hai bên (justify) */
-section.noi-dung-tour p {
-    color: var(--mau-chu);
+figure.tour-figure figcaption {
+    margin-top: 6px;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--color-text);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+section.tour-content p {
+    color: var(--color-text);
     text-align: justify;
     font-size: 18px;
     line-height: 1.7;
     margin-bottom: 16px;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.32);
 }
 
-section.noi-dung-tour p:last-of-type {
+section.tour-content p:last-of-type {
     margin-bottom: 0;
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -125,59 +119,63 @@ section.noi-dung-tour p:last-of-type {
     }
 }
 
-/* Responsive cho màn hình máy tính bảng */
 @media (max-width: 720px) {
-    article.khung-quang-cao {
+    article.tour-banner {
         padding: 26px 24px 30px;
     }
 
-    article.khung-quang-cao h1 {
+    header.tour-header h1 {
         font-size: 25px;
     }
 
-    figure.khung-anh {
-        width: 220px;
+    figure.tour-figure {
+        width: 210px;
         margin: 2px 0 12px 18px;
     }
 
-    section.noi-dung-tour p {
+    section.tour-content p {
         font-size: 16.5px;
     }
 }
 
-/* Responsive cho màn hình điện thoại: bỏ float, đưa ảnh lên trên căn giữa */
 @media (max-width: 600px) {
     body {
         padding: 20px 12px;
     }
 
-    article.khung-quang-cao {
+    article.tour-banner {
         padding: 22px 18px 26px;
     }
 
-    article.khung-quang-cao h1 {
+    header.tour-header h1 {
         font-size: 21px;
         margin-bottom: 18px;
     }
 
-    figure.khung-anh {
+    figure.tour-figure {
         float: none;
         width: 100%;
-        max-width: 320px;
+        max-width: 280px;
         margin: 0 auto 18px;
     }
 
-    section.noi-dung-tour p {
+    section.tour-content p {
         font-size: 16px;
         line-height: 1.65;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #14120d;
+        --color-gold-light: #9e7e1c;
+        --color-gold-dark: #7a6012;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.khung-quang-cao,
-    figure.khung-anh,
-    figure.khung-anh img {
+    article.tour-banner,
+    figure.tour-figure img {
         animation: none;
         transition: none;
     }
