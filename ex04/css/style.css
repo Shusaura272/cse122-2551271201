@@ -1,26 +1,24 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties */
 :root {
-    --mau-xanh: #1565C0;
-    --mau-do: #C62828;
-    --mau-trang: #FFFFFF;
-    --mau-nen-trang: #F4F6F9;
-    --mau-chu: #1A1A1A;
-    --bong-khung: 0 12px 32px rgba(21, 101, 192, 0.12);
-    --bong-khung-hover: 0 16px 40px rgba(21, 101, 192, 0.18);
+    --color-primary: #1565C0;
+    --color-accent: #C62828;
+    --color-surface: #FFFFFF;
+    --color-page-bg: #F4F6F9;
+    --color-text: #1A1A1A;
+    --shadow-card: 0 12px 32px rgba(21, 101, 192, 0.12);
+    --shadow-card-hover: 0 16px 40px rgba(21, 101, 192, 0.18);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Dùng Flexbox trên body để căn giữa khung bài viết trên màn hình */
 body {
     font-family: "Times New Roman", Cambria, serif;
-    background-color: var(--mau-nen-trang);
-    color: var(--mau-chu);
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -28,37 +26,34 @@ body {
     padding: 32px 16px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-da-nang {
+main.city-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Khung bài viết giới thiệu thành phố Đà Nẵng */
-article.bai-viet {
+article.city-article {
     width: 880px;
     max-width: 100%;
-    background-color: var(--mau-trang);
+    background-color: var(--color-surface);
     padding: 32px 36px 38px;
     border-radius: 10px;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--shadow-card);
     transition: box-shadow 0.3s ease;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-article.bai-viet:hover {
-    box-shadow: var(--bong-khung-hover);
+article.city-article:hover {
+    box-shadow: var(--shadow-card-hover);
 }
 
-/* Tiêu đề 2 dòng: in hoa, màu xanh da trời, căn giữa */
-article.bai-viet header {
+header.city-header {
     text-align: center;
     margin-bottom: 20px;
 }
 
-article.bai-viet h1 {
-    color: var(--mau-xanh);
+header.city-header h1 {
+    color: var(--color-primary);
     font-size: 32px;
     font-weight: bold;
     text-transform: uppercase;
@@ -66,15 +61,14 @@ article.bai-viet h1 {
     letter-spacing: 0.6px;
 }
 
-article.bai-viet h1 span.dong-phu {
+header.city-header span.city-subtitle {
     display: block;
     font-size: 20px;
     letter-spacing: 0.5px;
     margin-top: 2px;
 }
 
-/* Ảnh thành phố dưới tiêu đề: căn giữa, rộng 100%, bo góc */
-figure.anh-thanh-pho {
+figure.city-banner {
     width: 100%;
     margin: 0 auto 22px;
     border-radius: 8px;
@@ -82,7 +76,7 @@ figure.anh-thanh-pho {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
 }
 
-figure.anh-thanh-pho img {
+figure.city-banner img {
     display: block;
     width: 100%;
     max-height: 360px;
@@ -90,45 +84,40 @@ figure.anh-thanh-pho img {
     transition: transform 0.4s ease;
 }
 
-figure.anh-thanh-pho:hover img {
+figure.city-banner:hover img {
     transform: scale(1.02);
 }
 
-/* Hai đoạn văn thân bài căn đều hai bên */
-section.noi-dung p.doan-van {
+p.city-paragraph {
     text-align: justify;
     font-size: 18px;
     line-height: 1.75;
-    color: var(--mau-chu);
+    color: var(--color-text);
 }
 
-/* Chữ cái đầu mỗi đoạn (Drop Cap): màu đỏ, phóng to, in đậm */
-section.noi-dung p.doan-van::first-letter {
+p.city-paragraph::first-letter {
     float: left;
     font-size: 3.4em;
     font-weight: bold;
-    color: var(--mau-do);
+    color: var(--color-accent);
     line-height: 0.8;
     padding: 6px 8px 0 0;
 }
 
-/* Clear float chữ cái đầu trước khi sang khối kế tiếp */
-section.noi-dung p.doan-van::after {
+p.city-paragraph::after {
     content: "";
     display: block;
     clear: both;
 }
 
-/* Tên riêng in đậm nổi bật */
-section.noi-dung strong {
+section.city-content strong {
     font-weight: bold;
-    color: var(--mau-chu);
+    color: var(--color-text);
 }
 
-/* Thanh tiêu đề phụ: nền xanh #1565C0, chữ trắng, căn phải */
-h2.thanh-phu {
-    background-color: var(--mau-xanh);
-    color: var(--mau-trang);
+h2.section-bar {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
     text-align: right;
     font-size: 17px;
     font-weight: normal;
@@ -137,8 +126,7 @@ h2.thanh-phu {
     border-radius: 3px;
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -149,62 +137,69 @@ h2.thanh-phu {
     }
 }
 
-/* Responsive cho màn hình máy tính bảng */
 @media (max-width: 720px) {
-    article.bai-viet {
+    article.city-article {
         padding: 24px 22px 28px;
     }
 
-    article.bai-viet h1 {
+    header.city-header h1 {
         font-size: 27px;
     }
 
-    article.bai-viet h1 span.dong-phu {
+    header.city-header span.city-subtitle {
         font-size: 18px;
     }
 
-    section.noi-dung p.doan-van {
+    p.city-paragraph {
         font-size: 16.5px;
     }
 }
 
-/* Responsive cho màn hình điện thoại nhỏ */
 @media (max-width: 540px) {
     body {
         padding: 18px 10px;
     }
 
-    article.bai-viet {
+    article.city-article {
         padding: 18px 16px 22px;
     }
 
-    article.bai-viet h1 {
+    header.city-header h1 {
         font-size: 23px;
     }
 
-    article.bai-viet h1 span.dong-phu {
+    header.city-header span.city-subtitle {
         font-size: 16px;
     }
 
-    figure.anh-thanh-pho img {
+    figure.city-banner img {
         max-height: 220px;
     }
 
-    section.noi-dung p.doan-van {
+    p.city-paragraph {
         font-size: 15.5px;
         line-height: 1.7;
     }
 
-    h2.thanh-phu {
+    h2.section-bar {
         font-size: 15px;
         padding: 6px 12px;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-text: #e2e8f0;
+        --color-primary: #3b82f6;
+        --color-accent: #f87171;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.bai-viet,
-    figure.anh-thanh-pho img {
+    article.city-article,
+    figure.city-banner img {
         animation: none;
         transition: none;
     }
