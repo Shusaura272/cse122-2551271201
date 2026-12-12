@@ -1,4 +1,4 @@
-/* Centralized CSS custom properties for dark theme */
+/* Centralized CSS custom properties for dark theme gallery */
 :root {
     --color-page-bg: #0f172a;
     --color-card-bg: #1e293b;
@@ -73,7 +73,7 @@ figure.gallery-card:hover {
     border-color: var(--color-card-border-hover);
 }
 
-/* Strictly 170px uniform height with object-fit: cover per specification */
+/* Uniform 170px height with object-fit: cover per specification */
 figure.gallery-card img {
     display: block;
     width: 100%;
