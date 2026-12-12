@@ -1,30 +1,28 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties */
 :root {
-    --mau-chu-dao: #0f766e;
-    --mau-chu-dao-dam: #0d625b;
-    --mau-nut-phu: #e2e8f0;
-    --mau-nut-phu-hover: #cbd5e1;
-    --mau-nhan: #334155;
-    --mau-vien: #cbd5e1;
-    --mau-trang: #FFFFFF;
-    --mau-nen-trang: #F1F5F9;
-    --mau-chu: #0f172a;
-    --bong-khung: 0 14px 36px rgba(15, 23, 42, 0.12);
-    --bong-khung-hover: 0 18px 44px rgba(15, 118, 110, 0.16);
+    --color-primary: #0f766e;
+    --color-primary-dark: #0d625b;
+    --color-secondary-bg: #e2e8f0;
+    --color-secondary-hover: #cbd5e1;
+    --color-label: #334155;
+    --color-border: #cbd5e1;
+    --color-surface: #FFFFFF;
+    --color-page-bg: #F1F5F9;
+    --color-text: #0f172a;
+    --shadow-card: 0 14px 36px rgba(15, 23, 42, 0.12);
+    --shadow-card-hover: 0 18px 44px rgba(15, 118, 110, 0.16);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Dùng Flexbox trên body để căn giữa thẻ biểu mẫu trên màn hình */
 body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    background-color: var(--mau-nen-trang);
-    color: var(--mau-chu);
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -32,57 +30,52 @@ body {
     padding: 32px 16px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-lien-he {
+main.contact-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Thẻ form: nền #FFFFFF, bóng đổ, bo góc 12px */
-article.the-lien-he {
+article.contact-card {
     width: 780px;
     max-width: 100%;
-    background-color: var(--mau-trang);
+    background-color: var(--color-surface);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: var(--bong-khung);
+    box-shadow: var(--shadow-card);
     transition: box-shadow 0.3s ease;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-article.the-lien-he:hover {
-    box-shadow: var(--bong-khung-hover);
+article.contact-card:hover {
+    box-shadow: var(--shadow-card-hover);
 }
 
-/* Tiêu đề form: nền #0f766e, chữ #FFFFFF, kèm mô tả nhỏ */
-header.dau-form {
-    background-color: var(--mau-chu-dao);
-    color: var(--mau-trang);
+header.form-header {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
     padding: 24px 30px;
 }
 
-header.dau-form h1 {
+header.form-header h1 {
     font-size: 24px;
     font-weight: bold;
     margin-bottom: 6px;
 }
 
-header.dau-form p {
+header.form-header p {
     font-size: 14px;
     opacity: 0.92;
 }
 
-/* Thân biểu mẫu */
-form.bieu-mau {
+form.contact-form {
     padding: 26px 30px 30px;
     display: flex;
     flex-direction: column;
     gap: 18px;
 }
 
-/* Ẩn trực quan thẻ legend nhưng vẫn giữ cho trình đọc màn hình */
-.an-truc-quan {
+.sr-only {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -91,84 +84,77 @@ form.bieu-mau {
     white-space: nowrap;
 }
 
-/* 4 ô nhập ngắn xếp thành 2 cột bằng CSS Grid */
-fieldset.luoi-hai-cot {
+fieldset.form-grid {
     border: none;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 20px;
 }
 
-/* Từng nhóm nhãn + ô nhập */
-p.nhom-nhap {
+p.form-field {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-/* Nhãn ô nhập: chữ #334155, in đậm, cỡ nhỏ */
-p.nhom-nhap label {
-    color: var(--mau-nhan);
+p.form-field label {
+    color: var(--color-label);
     font-size: 13.5px;
     font-weight: bold;
 }
 
-/* Ô nhập ngắn, select và textarea: viền #cbd5e1, bo góc nhẹ */
-p.nhom-nhap input,
-p.nhom-nhap select,
-p.nhom-nhap textarea {
+p.form-field input,
+p.form-field select,
+p.form-field textarea {
     width: 100%;
     font-family: inherit;
     font-size: 14.5px;
-    color: var(--mau-chu);
-    background-color: var(--mau-trang);
-    border: 1px solid var(--mau-vien);
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
     border-radius: 6px;
     padding: 10px 12px;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-p.nhom-nhap textarea {
+p.form-field textarea {
     resize: vertical;
     line-height: 1.6;
 }
 
-/* Hiệu ứng nổi bật khi người dùng focus vào ô nhập */
-p.nhom-nhap input:focus,
-p.nhom-nhap select:focus,
-p.nhom-nhap textarea:focus {
+p.form-field input:focus,
+p.form-field select:focus,
+p.form-field textarea:focus {
     outline: none;
-    border-color: var(--mau-chu-dao);
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
 }
 
-/* Checkbox đồng ý nhận email phản hồi */
-label.dong-y {
+label.consent-label {
     display: inline-flex;
     align-items: center;
     gap: 10px;
     font-size: 14px;
-    color: var(--mau-nhan);
+    color: var(--color-label);
     cursor: pointer;
     user-select: none;
 }
 
-label.dong-y input[type="checkbox"] {
+label.consent-label input[type="checkbox"] {
     width: 17px;
     height: 17px;
-    accent-color: var(--mau-chu-dao);
+    accent-color: var(--color-primary);
     cursor: pointer;
 }
 
-/* Nhóm hai nút Gửi liên hệ và Nhập lại */
-section.nhom-nut {
+div.form-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 4px;
 }
 
-button.nut {
+button.btn {
     font-family: inherit;
     font-size: 14.5px;
     font-weight: 600;
@@ -179,30 +165,27 @@ button.nut {
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-/* Nút Gửi liên hệ: nền #0f766e, chữ trắng nổi bật */
-button.nut-gui {
-    background-color: var(--mau-chu-dao);
-    color: var(--mau-trang);
+button.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
 }
 
-button.nut-gui:hover {
-    background-color: var(--mau-chu-dao-dam);
+button.btn-primary:hover {
+    background-color: var(--color-primary-dark);
     transform: translateY(-1px);
 }
 
-/* Nút Nhập lại: nền #e2e8f0 màu nhạt */
-button.nut-nhap-lai {
-    background-color: var(--mau-nut-phu);
-    color: var(--mau-nhan);
+button.btn-secondary {
+    background-color: var(--color-secondary-bg);
+    color: var(--color-label);
 }
 
-button.nut-nhap-lai:hover {
-    background-color: var(--mau-nut-phu-hover);
+button.btn-secondary:hover {
+    background-color: var(--color-secondary-hover);
     transform: translateY(-1px);
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -213,44 +196,54 @@ button.nut-nhap-lai:hover {
     }
 }
 
-/* Responsive cho điện thoại: 2 cột ô nhập chuyển thành 1 cột dọc */
 @media (max-width: 600px) {
     body {
         padding: 18px 10px;
     }
 
-    header.dau-form {
+    header.form-header {
         padding: 20px 18px;
     }
 
-    header.dau-form h1 {
+    header.form-header h1 {
         font-size: 20px;
     }
 
-    form.bieu-mau {
+    form.contact-form {
         padding: 20px 18px 24px;
     }
 
-    fieldset.luoi-hai-cot {
+    fieldset.form-grid {
         grid-template-columns: 1fr;
     }
 
-    section.nhom-nut {
+    div.form-actions {
         flex-direction: column;
     }
 
-    button.nut {
+    button.btn {
         width: 100%;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-text: #f1f5f9;
+        --color-label: #cbd5e1;
+        --color-border: #334155;
+        --color-secondary-bg: #334155;
+        --color-secondary-hover: #475569;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.the-lien-he,
-    p.nhom-nhap input,
-    p.nhom-nhap select,
-    p.nhom-nhap textarea,
-    button.nut {
+    article.contact-card,
+    p.form-field input,
+    p.form-field select,
+    p.form-field textarea,
+    button.btn {
         animation: none;
         transition: none;
     }
