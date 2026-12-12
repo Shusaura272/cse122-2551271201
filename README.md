@@ -1,9 +1,11 @@
-# cse122-2551271201 — Bài tập HTML5 Cơ bản & Thẻ Ngữ Nghĩa
+# cse122-2551271201 — Bài tập HTML5 Cơ bản & CSS3 (CSE122 — TLU)
 
-## Cấu trúc thư mục (chuẩn `ex01/` – `ex06/`, tách riêng `css/style.css`)
+Bộ bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** tại Trường Đại học Thủy lợi (TLU), tuân thủ chuẩn HTML5 ngữ nghĩa, tách riêng CSS (`css/style.css`), tổ chức tài nguyên ảnh trong `images/`, hỗ trợ Responsive và Dark Mode (`prefers-color-scheme: dark`).
+
+## Cấu trúc thư mục
 
 ```text
-.
+cse122-2551271201/
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -22,19 +24,19 @@
 ├── ex05/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/rose.png
+│   └── images/Rose.gif
 ├── ex06/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/bowl.png
+│   └── images/Bat.gif
 ├── ex07/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/double-rich.jpg
+│   └── images/DoubleRich.jpg
 ├── ex08/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/ (8 ảnh minh họa chuyên mục)
+│   └── images/ (7 ảnh chuyên mục)
 ├── ex09/
 │   ├── index.html
 │   └── css/style.css
@@ -44,24 +46,65 @@
 └── ex11/
     ├── index.html
     ├── css/style.css
-    └── images/ (6 ảnh danh thắng Việt Nam)
+    └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 2-son-doong.jpg
+        ├── 3-thac-ban-gioc.jpg
+        ├── 4-fansipan.jpg
+        ├── 5-mekong.jpg
+        └── 6-phong-nha.jpg
 ```
+
+## Installation & Usage (Cài đặt & Chạy thử)
+
+### 1. Clone repository
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+```
+
+### 2. Chạy cục bộ (Local)
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex11/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
+- **Cách 3 (Static server bằng Node.js):**
+  ```bash
+  npx serve .
+  ```
+  Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex11`).
+
+### 3. Xem trực tuyến (GitHub Pages)
+- https://shusaura272.github.io/cse122-2551271201/ex01/ *(thay `ex01` bằng `ex02`–`ex11`)*
 
 ## Danh sách bài tập
 
-- **ex01 — Trang thơ "Bốn mùa"**: HTML5 ngữ nghĩa, biến CSS `:root`, Flexbox căn giữa, 3 khổ thơ in nghiêng + `<hr>` ngăn khổ, responsive 2 mốc.
-- **ex02 — Quảng cáo tour du lịch "Hành trình Trung Hoa"**: nền vàng mù tạt gradient `#C9A227 → #A8861B`, `text-shadow`, `float: right` + Clearfix, `text-align: justify`, responsive.
-- **ex03 — Trang giới thiệu Vịnh Hạ Long**: nền xanh biển gradient `#7ec8e3 → #0a5c8a`, khối mở đầu `#0b3d5c`, Drop Cap `::first-letter`, `float: right` bo góc 8px, responsive.
-- **ex04 — Trang giới thiệu thành phố Đà Nẵng**: tiêu đề 2 dòng in hoa `#1565C0`, ảnh toàn cảnh bo góc, Drop Cap màu đỏ `#C62828`, thanh tiêu đề phụ căn phải, nhấn mạnh `<strong>`, responsive.
-- **ex05 — Trang Công ty Hoa tươi Nhân Ái**: bố cục 2 cột Flexbox, danh sách `square` / `circle`, tiêu đề mục nền hồng `#FFC0CB`, dòng bản quyền liên kết `#0000EE`, responsive.
-- **ex06 — Bảng danh sách món ăn "Các món ngon Hà Nội"**: bố cục 2 cột Flexbox, bảng `<thead>`/`<tbody>`, `border-collapse: collapse`, hàng tiêu đề cam `#E65100`, màu nền xen kẽ `:nth-child(even)`, responsive.
-- **ex07 — Trang khuyến mãi dầu gội Double Rich**: dải tiêu đề đỏ `#C8102E` + dải phụ hồng `#FBE3E8`, bố cục 2 cột có vạch chia dọc `border-right`, ảnh sản phẩm `float: right` góc phải trên, responsive 2 mốc.
-- **ex08 — Trang tin nhiều chuyên mục "Ai? Cái gì? Ở đâu? ..."**: bố cục 2 cột Flexbox, menu dọc `sticky` với liên kết neo cuộn mượt `scroll-behavior: smooth`, 5 chuyên mục, nút *Về đầu trang* căn phải, responsive 2 mốc.
-- **ex09 — Trang hồ sơ cá nhân (CV)**: CSS Grid 2 cột `280px 1fr`, cột trái gradient `#1565C0 → #0d3f7a`, ảnh đại diện tròn vẽ bằng CSS, chip kỹ năng bo tròn `#e3f0ff`, responsive.
-- **ex10 — Trang liên hệ (biểu mẫu HTML)**: biểu mẫu `<form>` với `<fieldset>`, `<label>`, `input`, `select`, `textarea` (`rows="4"`), `checkbox`, 2 nút `submit`/`reset`, CSS Grid 2 cột, focus ring `#0f766e`, responsive.
-- **ex11 — Thư viện ảnh Việt Nam (`figure` / `figcaption`)**: giao diện tối `#0f172a`, lưới CSS Grid 3 cột `gap: 18px`, 6 danh thắng `object-fit: cover`, responsive 3 → 2 → 1 cột.
+| Thư mục | Chủ đề | Kỹ thuật nổi bật |
+|---|---|---|
+| `ex01` | Trang thơ "Bốn mùa" | Semantic HTML5, CSS variables, Flexbox, `<hr>`, responsive, Dark Mode |
+| `ex02` | Quảng cáo tour Trung Hoa | Linear gradient `#C9A227 → #A8861B`, `float: right` + clearfix, `figcaption`, `justify` |
+| `ex03` | Di sản Vịnh Hạ Long | Ocean gradient `#7ec8e3 → #0a5c8a`, lead box `#0b3d5c`, Drop Cap `::first-letter` |
+| `ex04` | Thành phố Đà Nẵng | 2-line uppercase heading `#1565C0`, red Drop Cap `#C62828`, right-aligned bar |
+| `ex05` | Công ty Hoa tươi Nhân Ái | 2-column Flexbox, `list-style: square / circle`, `images/Rose.gif` |
+| `ex06` | Các món ngon Hà Nội | Semantic `<table>` with `<caption>`, STT `60px`, zebra striping, `images/Bat.gif` |
+| `ex07` | Khuyến mãi Double Rich | Red/pink header bands, 2-column Grid with vertical divider, `images/DoubleRich.jpg` |
+| `ex08` | Trang tin "Ai? Cái gì? Ở đâu?" | Sticky sidebar nav, smooth anchor links, 140px `object-fit: cover` thumbnails |
+| `ex09` | Hồ sơ cá nhân (CV Online) | CSS Grid `280px 1fr`, pure CSS circle avatar, rounded skill chips |
+| `ex10` | Trang liên hệ (Form HTML) | `<form>`, `<fieldset>`, `<label>`, `input`/`select`/`textarea`/`checkbox`, focus ring |
+| `ex11` | Thư viện ảnh Việt Nam | Dark theme `#0f172a`, 3-col Grid `gap: 18px`, 170px uniform `figure`/`figcaption` |
 
-## Xem thử
+### Bảng ánh xạ ảnh chuyên mục `ex08`
+| Ảnh trong đề | Tệp trong `ex08/images/` |
+|---|---|
+| `traucau.jpg` | `betel-areca.jpg` |
+| `comtrua.jpg` | `family-meal.jpg` |
+| `Suc_khoe_03.jpg` | `nutrition.jpg` |
+| `nosmoke.jpg` | `no-smoking.jpg` |
+| `Am_thuc.jpg` | `cuisine.jpg` |
+| `nhac_thieu_nhi.jpg` | `kids-music.jpg` |
+| `Nhac_dan_ca.jpg` | `folk-music.jpg` |
 
-Mở `index.html` trong từng thư mục `ex01/` – `ex06/` bằng trình duyệt, hoặc qua GitHub Pages:
-`https://shusaura272.github.io/cse122-2551271201/ex01/`
+## Author & Contact (Tác giả)
+
+- **Họ và tên:** Vũ Minh Phương
+- **Mã sinh viên:** `2551271201`
+- **Môn học:** CSE122 — Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi — TLU)
+- **GitHub:** https://github.com/Shusaura272/cse122-2551271201
