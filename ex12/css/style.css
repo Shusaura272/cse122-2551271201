@@ -165,3 +165,92 @@ p.error-message {
     color: var(--color-red);
     text-align: center;
 }
+
+/* Entrance and sheet refresh animations */
+article.calendar-wrapper {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+section.calendar-sheet.is-updating {
+    animation: sheetFlip 0.35s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sheetFlip {
+    0% {
+        opacity: 0.45;
+        transform: scale(0.97);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Responsive layout for narrow mobile screens */
+@media (max-width: 480px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    article.calendar-wrapper {
+        padding: 16px;
+    }
+
+    form.calendar-form {
+        flex-wrap: wrap;
+        gap: 10px 8px;
+    }
+
+    div.field-group input {
+        width: 68px;
+    }
+
+    button.btn-print {
+        width: 100%;
+        padding: 10px 14px;
+    }
+
+    button.btn-print br {
+        display: none;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-surface: rgba(30, 41, 59, 0.96);
+        --color-sheet-bg: #0f172a;
+        --color-sheet-border: #334155;
+        --color-input-border: #475569;
+        --color-text: #e2e8f0;
+        --color-red: #f87171;
+        --color-blue: #60a5fa;
+        --color-btn-bg: #3b82f6;
+        --color-btn-hover: #2563eb;
+    }
+
+    body {
+        background-color: #0b1120;
+        background-blend-mode: multiply;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    article.calendar-wrapper,
+    section.calendar-sheet.is-updating,
+    button.btn-print {
+        animation: none;
+        transition: none;
+    }
+}
