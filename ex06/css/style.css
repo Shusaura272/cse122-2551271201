@@ -1,27 +1,25 @@
-/* Biến CSS tập trung giúp đồng bộ màu sắc và dễ bảo trì toàn trang */
+/* Centralized CSS custom properties */
 :root {
-    --mau-nen-trang: #FAF3E0;
-    --mau-cam: #E65100;
-    --mau-trang: #FFFFFF;
-    --mau-hang-chan: #FDF8EF;
-    --mau-hang-hover: #FFF0D9;
-    --mau-ke-dong: #E0D6C2;
-    --mau-chu: #1A1A1A;
-    --bong-bang: 0 10px 26px rgba(120, 65, 10, 0.14);
+    --color-page-bg: #FAF3E0;
+    --color-primary: #E65100;
+    --color-surface: #FFFFFF;
+    --color-row-even: #FDF8EF;
+    --color-row-hover: #FFF0D9;
+    --color-border: #E0D6C2;
+    --color-text: #1A1A1A;
+    --shadow-table: 0 10px 26px rgba(120, 65, 10, 0.14);
 }
 
-/* Reset mặc định trình duyệt để bố cục nhất quán */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Nền trang kem ấm nhẹ, dùng Flexbox căn giữa nội dung */
 body {
     font-family: "Times New Roman", Cambria, serif;
-    background-color: var(--mau-nen-trang);
-    color: var(--mau-chu);
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -29,49 +27,53 @@ body {
     padding: 36px 20px;
 }
 
-/* Thẻ main bao nội dung chính của trang */
-main.trang-mon-ngon {
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+main.menu-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-/* Khối thực đơn giới thiệu các món ngon Hà Nội */
-article.thuc-don {
+article.menu-card {
     width: 900px;
     max-width: 100%;
-    animation: hienLen 0.6s ease-out both;
+    animation: fadeInUp 0.6s ease-out both;
 }
 
-/* Tiêu đề: màu cam #E65100, in đậm, căn giữa */
-article.thuc-don header {
+header.menu-header {
     text-align: center;
     margin-bottom: 24px;
 }
 
-article.thuc-don h1 {
-    color: var(--mau-cam);
+header.menu-header h1 {
+    color: var(--color-primary);
     font-size: 34px;
     font-weight: bold;
     letter-spacing: 0.4px;
 }
 
-/* Bố cục 2 cột bằng Flexbox: ảnh minh họa bên trái, bảng bên phải */
-section.bo-cuc-hai-cot {
+section.two-col-layout {
     display: flex;
     align-items: flex-start;
     gap: 32px;
 }
 
-/* Cột trái chứa ảnh minh họa bo góc */
-figure.cot-anh {
-    flex: 0 0 230px;
+figure.photo-col {
+    flex: 0 0 210px;
     border-radius: 12px;
     overflow: hidden;
     margin-top: 12px;
 }
 
-figure.cot-anh img {
+figure.photo-col img {
     display: block;
     width: 100%;
     height: auto;
@@ -79,73 +81,66 @@ figure.cot-anh img {
     transition: transform 0.35s ease;
 }
 
-figure.cot-anh:hover img {
+figure.photo-col:hover img {
     transform: scale(1.04);
 }
 
-/* Cột phải chứa bảng danh sách 8 món ngon */
-section.cot-bang {
+div.table-col {
     flex: 1;
     min-width: 0;
 }
 
-/* Bảng danh sách món ăn: gộp viền, đổ bóng nhẹ */
-table.bang-mon-an {
+table.dish-table {
     width: 100%;
     border-collapse: collapse;
-    background-color: var(--mau-trang);
-    box-shadow: var(--bong-bang);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-table);
     border-radius: 6px;
     overflow: hidden;
 }
 
-/* Hàng tiêu đề bảng: nền cam #E65100, chữ trắng */
-table.bang-mon-an thead tr {
-    background-color: var(--mau-cam);
-    color: var(--mau-trang);
+table.dish-table thead tr {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
 }
 
-table.bang-mon-an th {
+table.dish-table th {
     padding: 12px 16px;
     font-size: 18px;
     font-weight: bold;
     text-align: left;
 }
 
-/* Cột STT hẹp và căn giữa */
-table.bang-mon-an th.cot-stt,
-table.bang-mon-an td.cot-stt {
-    width: 86px;
+/* STT column strictly 60px per specification */
+table.dish-table th.col-no,
+table.dish-table td.col-no {
+    width: 60px;
     text-align: center;
 }
 
-/* Các ô dữ liệu: kẻ dòng dưới màu #E0D6C2 */
-table.bang-mon-an td {
+table.dish-table td {
     padding: 11px 16px;
     font-size: 18px;
-    border-bottom: 1px solid var(--mau-ke-dong);
+    border-bottom: 1px solid var(--color-border);
 }
 
-/* Tô màu nền xen kẽ cho các hàng chẵn (#FDF8EF) */
-table.bang-mon-an tbody tr:nth-child(even) {
-    background-color: var(--mau-hang-chan);
+table.dish-table tbody tr:nth-child(even) {
+    background-color: var(--color-row-even);
 }
 
-/* Hiệu ứng nhấn nhẹ khi di chuột qua từng dòng món ăn */
-table.bang-mon-an tbody tr {
+table.dish-table tbody tr {
     transition: background-color 0.2s ease;
 }
 
-table.bang-mon-an tbody tr:hover {
-    background-color: var(--mau-hang-hover);
+table.dish-table tbody tr:hover {
+    background-color: var(--color-row-hover);
 }
 
-table.bang-mon-an tbody tr:last-child td {
+table.dish-table tbody tr:last-child td {
     border-bottom: none;
 }
 
-/* Hiệu ứng xuất hiện mượt mà khi tải trang */
-@keyframes hienLen {
+@keyframes fadeInUp {
     from {
         opacity: 0;
         transform: translateY(12px);
@@ -156,50 +151,60 @@ table.bang-mon-an tbody tr:last-child td {
     }
 }
 
-/* Responsive cho máy tính bảng và điện thoại: xếp dọc ảnh trên, bảng dưới */
 @media (max-width: 720px) {
     body {
         padding: 24px 12px;
     }
 
-    article.thuc-don h1 {
+    header.menu-header h1 {
         font-size: 27px;
         margin-bottom: 18px;
     }
 
-    section.bo-cuc-hai-cot {
+    section.two-col-layout {
         flex-direction: column;
         align-items: center;
         gap: 20px;
     }
 
-    figure.cot-anh {
+    figure.photo-col {
         flex: 0 0 auto;
-        width: 180px;
+        width: 170px;
         margin-top: 0;
     }
 
-    section.cot-bang {
+    div.table-col {
         width: 100%;
     }
 
-    table.bang-mon-an th,
-    table.bang-mon-an td {
+    table.dish-table th,
+    table.dish-table td {
         padding: 10px 12px;
         font-size: 16.5px;
     }
 
-    table.bang-mon-an th.cot-stt,
-    table.bang-mon-an td.cot-stt {
-        width: 64px;
+    table.dish-table th.col-no,
+    table.dish-table td.col-no {
+        width: 60px;
     }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #1a1510;
+        --color-surface: #26201a;
+        --color-row-even: #302820;
+        --color-row-hover: #3d3124;
+        --color-border: #4a3f33;
+        --color-text: #f5ece0;
+        --color-primary: #f97316;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    article.thuc-don,
-    figure.cot-anh img,
-    table.bang-mon-an tbody tr {
+    article.menu-card,
+    figure.photo-col img,
+    table.dish-table tbody tr {
         animation: none;
         transition: none;
     }
