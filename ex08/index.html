@@ -7,125 +7,121 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="trang-tin" id="dau-trang">
-        <header class="dau-trang">
+    <main class="portal-page" id="top">
+        <header class="portal-header">
             <h1>Ai? Cái gì? Ở đâu? ...</h1>
         </header>
 
-        <section class="bo-cuc-hai-cot" aria-label="Menu chuyên mục và nội dung tin tức">
-            <aside class="cot-menu">
-                <nav class="menu-chuyen-muc" aria-label="Danh sách chuyên mục">
-                    <p class="nhan-menu">Chuyên mục</p>
+        <div class="portal-layout">
+            <aside class="sidebar">
+                <nav class="category-nav" aria-label="Danh sách chuyên mục">
+                    <p class="nav-label">Chuyên mục</p>
                     <ul>
-                        <li><a href="#tinh-yeu">Tình yêu và gia đình</a></li>
-                        <li><a href="#suc-khoe">Sức khỏe</a></li>
-                        <li><a href="#du-lich">Du lịch</a></li>
-                        <li><a href="#am-thuc">Ẩm thực</a></li>
-                        <li><a href="#am-nhac">Âm nhạc</a></li>
+                        <li><a href="#love-family">Tình yêu và gia đình</a></li>
+                        <li><a href="#health">Sức khỏe</a></li>
+                        <li><a href="#cuisine">Du lịch</a></li>
+                        <li><a href="#cuisine">Ẩm thực</a></li>
+                        <li><a href="#music">Âm nhạc</a></li>
                     </ul>
                 </nav>
             </aside>
 
-            <section class="cot-noi-dung" aria-label="Các chuyên mục tin tức">
-                <!-- Chuyên mục 1: Tình yêu và gia đình -->
-                <section class="chuyen-muc" id="tinh-yeu">
-                    <h2 class="thanh-chuyen-muc">Tình yêu và gia đình</h2>
+            <section class="content-col" aria-label="Các chuyên mục tin tức">
+                <section class="category-block" id="love-family">
+                    <h2 class="category-bar">Tình yêu và gia đình</h2>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Trầu cau</h3>
                             <p>Tình yêu là gì? Là ta yêu một người mỗi ngày trong một năm. Mỗi năm trong một đời người...</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/betel-areca.jpg" alt="Đĩa trầu cau truyền thống Việt Nam">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/betel-areca.jpg" alt="Đĩa trầu cau truyền thống Việt Nam" width="90" height="90" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Xây dựng hạnh phúc gia đình qua những bữa cơm hàng ngày</h3>
                             <p>Nói đến hạnh phúc gia đình chúng ta thường mô tả bằng những từ thật đẹp đẽ và được thể hiện qua những giá trị đạo đức đáng trân trọng...</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/family-meal.jpg" alt="Bữa cơm gia đình ấm cúng hàng ngày">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/family-meal.jpg" alt="Bữa cơm gia đình ấm cúng hàng ngày" width="90" height="90" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <p class="ve-dau-trang"><a href="#dau-trang">↑ Về đầu trang</a></p>
+                    <p class="back-to-top"><a href="#top">↑ Về đầu trang</a></p>
                 </section>
 
-                <!-- Chuyên mục 2: Sức khỏe -->
-                <section class="chuyen-muc" id="suc-khoe">
-                    <h2 class="thanh-chuyen-muc">Sức khỏe</h2>
+                <section class="category-block" id="health">
+                    <h2 class="category-bar">Sức khỏe</h2>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>10 lời khuyên trong dinh dưỡng</h3>
                             <p>Cơ thể chúng ta cần nhiều chất dinh dưỡng từ nhiều nguồn lương thực khác nhau...</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/nutrition.jpg" alt="Cà chua và rau xanh tươi tốt cho dinh dưỡng">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/nutrition.jpg" alt="Cà chua và rau xanh tươi tốt cho dinh dưỡng" width="90" height="77" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Làm sao để bỏ thuốc lá?</h3>
                             <p>Sức khoẻ của chính bạn. Không hút thuốc lá tức là giảm thiểu đáng kể rủi ro mắc các loại bệnh ung thư...</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/no-smoking.jpg" alt="Biểu tượng nói không với thuốc lá">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/no-smoking.jpg" alt="Biểu tượng nói không với thuốc lá" width="90" height="90" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <p class="ve-dau-trang"><a href="#dau-trang">↑ Về đầu trang</a></p>
+                    <p class="back-to-top"><a href="#top">↑ Về đầu trang</a></p>
                 </section>
 
-                <!-- Chuyên mục 3: Ẩm thực -->
-                <section class="chuyen-muc" id="am-thuc">
-                    <h2 class="thanh-chuyen-muc">Ẩm thực</h2>
+                <section class="category-block" id="cuisine">
+                    <h2 class="category-bar">Ẩm thực</h2>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Các món ăn dân dã</h3>
                             <p>Các món ăn mới trong tuần · Chuyên mục dạy nấu ăn · Món ngon Hà Nội · Các món ăn dân dã ở miền Tây.</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/cuisine.jpg" alt="Nồi lẩu và các món ăn dân dã Việt Nam">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/cuisine.jpg" alt="Nồi lẩu và các món ăn dân dã Việt Nam" width="120" height="120" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <p class="ve-dau-trang"><a href="#dau-trang">↑ Về đầu trang</a></p>
+                    <p class="back-to-top"><a href="#top">↑ Về đầu trang</a></p>
                 </section>
 
-                <!-- Chuyên mục 5: Âm nhạc -->
-                <section class="chuyen-muc" id="am-nhac">
-                    <h2 class="thanh-chuyen-muc">Âm nhạc</h2>
+                <section class="category-block" id="music">
+                    <h2 class="category-bar">Âm nhạc</h2>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Nhạc thiếu nhi</h3>
                             <p>Nắng sân trường · Mẹ yêu không nào · Ba bà đi bán lợn con.</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/kids-music.jpg" alt="Minh họa nhạc thiếu nhi vui nhộn">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/kids-music.jpg" alt="Minh họa nhạc thiếu nhi vui nhộn" width="118" height="63" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <article class="bai-tin">
-                        <section class="chu-tin">
+                    <article class="news-item">
+                        <div class="news-text">
                             <h3>Dân ca</h3>
                             <p>Bèo dạt mây trôi · Mười thương · Lý cây bông.</p>
-                        </section>
-                        <figure class="anh-tin">
-                            <img src="images/folk-music.jpg" alt="Biểu tượng khóa son âm nhạc dân ca">
+                        </div>
+                        <figure class="news-thumb">
+                            <img src="images/folk-music.jpg" alt="Biểu tượng khóa son âm nhạc dân ca" width="82" height="82" loading="lazy" decoding="async">
                         </figure>
                     </article>
 
-                    <p class="ve-dau-trang"><a href="#dau-trang">↑ Về đầu trang</a></p>
+                    <p class="back-to-top"><a href="#top">↑ Về đầu trang</a></p>
                 </section>
             </section>
-        </section>
+        </div>
     </main>
 </body>
 </html>
