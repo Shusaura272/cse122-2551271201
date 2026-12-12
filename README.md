@@ -1,6 +1,6 @@
-# cse122-2551271201 — Bài tập HTML5 Cơ bản & CSS3 (CSE122 — TLU)
+# cse122-2551271201 — Bài tập HTML5, CSS3 & JavaScript (CSE122 — TLU)
 
-Bộ bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** tại Trường Đại học Thủy lợi (TLU), tuân thủ chuẩn HTML5 ngữ nghĩa, tách riêng CSS (`css/style.css`), tổ chức tài nguyên ảnh trong `images/`, hỗ trợ Responsive và Dark Mode (`prefers-color-scheme: dark`).
+Bộ bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** tại Trường Đại học Thủy lợi (TLU), tuân thủ chuẩn HTML5 ngữ nghĩa, tách riêng CSS (`css/style.css`), JavaScript (`js/script.js`), tổ chức tài nguyên ảnh trong `images/`, hỗ trợ Responsive và Dark Mode (`prefers-color-scheme: dark`).
 
 ## Cấu trúc thư mục
 
@@ -43,16 +43,21 @@ cse122-2551271201/
 ├── ex10/
 │   ├── index.html
 │   └── css/style.css
-└── ex11/
+├── ex11/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
+└── ex12/
     ├── index.html
     ├── css/style.css
-    └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        ├── 3-thac-ban-gioc.jpg
-        ├── 4-fansipan.jpg
-        ├── 5-mekong.jpg
-        └── 6-phong-nha.jpg
+    ├── js/script.js
+    └── images/Nen.gif
 ```
 
 ## Installation & Usage (Cài đặt & Chạy thử)
@@ -64,16 +69,16 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex11/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex12/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js):**
   ```bash
   npx serve .
   ```
-  Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex11`).
+  Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex12`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
-- https://shusaura272.github.io/cse122-2551271201/ex01/ *(thay `ex01` bằng `ex02`–`ex11`)*
+- https://shusaura272.github.io/cse122-2551271201/ex01/ *(thay `ex01` bằng `ex02`–`ex12`)*
 
 ## Danh sách bài tập
 
@@ -90,6 +95,7 @@ cd cse122-2551271201
 | `ex09` | Hồ sơ cá nhân (CV Online) | CSS Grid `280px 1fr`, pure CSS circle avatar, rounded skill chips |
 | `ex10` | Trang liên hệ (Form HTML) | `<form>`, `<fieldset>`, `<label>`, `input`/`select`/`textarea`/`checkbox`, focus ring |
 | `ex11` | Thư viện ảnh Việt Nam | Dark theme `#0f172a`, 3-col Grid `gap: 18px`, 170px uniform `figure`/`figcaption` |
+| `ex12` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()`, date validation, Dark Mode |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
