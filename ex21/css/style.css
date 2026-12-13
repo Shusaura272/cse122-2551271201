@@ -182,3 +182,91 @@ figure.ad-card img {
     width: 100%;
     height: auto;
 }
+
+/* Keyboard focus outline */
+a.menu-link:focus-visible {
+    outline: 3px solid #ffe082;
+    outline-offset: -3px;
+}
+
+/* Responsive mobile layout: collapse 4 Grid Areas into 1 column */
+@media (max-width: 860px) {
+    div.portal-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "ads";
+    }
+
+    header.portal-banner {
+        padding: 12px 16px;
+    }
+
+    h1.banner-title {
+        font-size: 18px;
+    }
+
+    nav.portal-menu {
+        padding: 0;
+    }
+
+    ul.menu-list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    ul.menu-list li {
+        flex: 1 1 50%;
+        border-bottom: 1px solid var(--color-menu-divider);
+        border-right: 1px solid var(--color-menu-divider);
+    }
+
+    a.menu-link:hover,
+    a.menu-link.is-active {
+        padding-left: 16px;
+    }
+
+    main.portal-main {
+        padding: 18px 16px;
+    }
+
+    aside.portal-ads {
+        border-left: none;
+        border-top: 1px solid var(--color-border);
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-surface: #0f172a;
+        --color-text: #e2e8f0;
+        --color-border: #334155;
+        --color-topic-bg: #78350f;
+        --color-topic-text: #fef3c7;
+        --shadow-ad: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    h2.section-heading {
+        color: #f87171;
+    }
+
+    article.exercise-preview {
+        background-color: #1e293b;
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    a.menu-link,
+    figure.ad-card {
+        transition: none;
+    }
+}
