@@ -1,0 +1,170 @@
+/* Centralized CSS custom properties for consistent theming */
+:root {
+    --color-page-bg: #fff7ed;
+    --color-surface: #FFFFFF;
+    --color-card-border: #fed7aa;
+    --color-primary: #c2410c;
+    --color-primary-hover: #9a3412;
+    --color-text: #1f2937;
+    --color-text-muted: #6b7280;
+    --color-input-border: #d1d5db;
+    --color-valid: #16a34a;
+    --color-valid-bg: #ffffff;
+    --color-error: #dc2626;
+    --color-error-bg: #fef2f2;
+    --color-status-bg: #f0fdf4;
+    --color-status-border: #86efac;
+    --shadow-card: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+main.register-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+form.register-card {
+    width: 560px;
+    max-width: 100%;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-card-border);
+    border-radius: 12px;
+    padding: 28px 30px 30px;
+    box-shadow: var(--shadow-card);
+}
+
+header.register-header {
+    margin-bottom: 20px;
+}
+
+header.register-header h1 {
+    color: var(--color-primary);
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+p.register-subtitle {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+div.field-group {
+    margin-bottom: 16px;
+}
+
+div.field-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 6px;
+}
+
+div.field-group input {
+    width: 100%;
+    padding: 11px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-input-border);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.field-group input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.14);
+}
+
+div.field-group input.is-error {
+    border: 2px solid var(--color-error);
+    background-color: var(--color-error-bg);
+}
+
+div.field-group input.is-error:focus {
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.16);
+}
+
+div.field-group input.is-valid {
+    border: 2px solid var(--color-valid);
+    background-color: var(--color-valid-bg);
+}
+
+div.field-group input.is-valid:focus {
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+}
+
+p.field-feedback {
+    min-height: 20px;
+    margin-top: 5px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+p.field-feedback.is-error {
+    color: var(--color-error);
+}
+
+p.field-feedback.is-valid {
+    color: var(--color-valid);
+}
+
+button.btn-submit {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 18px;
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button.btn-submit:hover {
+    background-color: var(--color-primary-hover);
+}
+
+button.btn-submit:active {
+    transform: scale(0.99);
+}
+
+div.form-status {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-align: center;
+}
+
+div.form-status:not(:empty) {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background-color: var(--color-status-bg);
+    border: 1px solid var(--color-status-border);
+    color: var(--color-valid);
+}
