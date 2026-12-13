@@ -101,6 +101,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
+├── ex23/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (1-vinh-ha-long.jpg … 6-phong-nha.jpg)
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -116,13 +120,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex22/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex23/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex22`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex23`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -153,6 +157,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | 13 interactive effects (`filter`, `transform`, SVG `<filter>` Wave), metallic gold `background-clip: text`, `#1c2226` frame, `images/hoahong.gif` | [Xem ex20](https://shusaura272.github.io/cse122-2551271201/ex20/) |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas` (`banner`, `menu`, `main`, `ads`), red gradient menu `#C62828 → #8E0000`, mobile 1-column collapse, Dark Mode | [Xem ex21](https://shusaura272.github.io/cse122-2551271201/ex21/) |
 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | `:root` & `.dark-theme` variables, `64×32px` pill toggle switch, smooth `transition`, `localStorage` + OS `prefers-color-scheme` sync | [Xem ex22](https://shusaura272.github.io/cse122-2551271201/ex22/) |
+| `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | 3-col Grid, `180px` `object-fit: cover`, `overflow: hidden`, `scale(1.12)` hover zoom, bottom `linear-gradient` overlay, Dark Mode | [Xem ex23](https://shusaura272.github.io/cse122-2551271201/ex23/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -187,9 +192,9 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 |---|---|
 | ![Bài 20 Preview](docs/ex20-preview.png) | ![Bài 21 Preview](docs/ex21-preview.jpg) |
 
-| Bài 22 — Chế độ Sáng / Tối |
-|---|
-| ![Bài 22 Preview](docs/ex22-preview.png) |
+| Bài 22 — Chế độ Sáng / Tối | Bài 23 — Thư viện ảnh Hover Zoom |
+|---|---|
+| ![Bài 22 Preview](docs/ex22-preview.png) | ![Bài 23 Preview](docs/ex23-preview.jpg) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
