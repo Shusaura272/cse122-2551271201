@@ -97,6 +97,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif)
+├── ex22/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -112,13 +116,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex21/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex22/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex21`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex22`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -148,6 +152,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | 2-col Grid (`300px 1fr`), dual `text-shadow` gold title `#C9A227`, `2px dashed #E07B00` content box, highlighted places, `images/muine.jpg`, Dark Mode | [Xem ex19](https://shusaura272.github.io/cse122-2551271201/ex19/) |
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | 13 interactive effects (`filter`, `transform`, SVG `<filter>` Wave), metallic gold `background-clip: text`, `#1c2226` frame, `images/hoahong.gif` | [Xem ex20](https://shusaura272.github.io/cse122-2551271201/ex20/) |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas` (`banner`, `menu`, `main`, `ads`), red gradient menu `#C62828 → #8E0000`, mobile 1-column collapse, Dark Mode | [Xem ex21](https://shusaura272.github.io/cse122-2551271201/ex21/) |
+| `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | `:root` & `.dark-theme` variables, `64×32px` pill toggle switch, smooth `transition`, `localStorage` + OS `prefers-color-scheme` sync | [Xem ex22](https://shusaura272.github.io/cse122-2551271201/ex22/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -181,6 +186,10 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | Bài 20 — Phòng thí nghiệm Filter | Bài 21 — Cổng thông tin Grid Areas |
 |---|---|
 | ![Bài 20 Preview](docs/ex20-preview.png) | ![Bài 21 Preview](docs/ex21-preview.jpg) |
+
+| Bài 22 — Chế độ Sáng / Tối |
+|---|
+| ![Bài 22 Preview](docs/ex22-preview.png) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
