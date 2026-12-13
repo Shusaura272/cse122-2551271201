@@ -172,4 +172,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     calendarForm.addEventListener("submit", handleFormSubmit);
     initCalendarApp();
+
+    // Auto-refresh greeting every minute in case the user crosses 12:00 or 18:00
+    const greetingTimerId = window.setInterval(updateGreeting, 60000);
+    window.addEventListener("beforeunload", () => {
+        window.clearInterval(greetingTimerId);
+    });
 });
