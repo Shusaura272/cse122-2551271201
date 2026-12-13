@@ -120,6 +120,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (2-son-doong.jpg, 5-mekong.jpg, 6-phong-nha.jpg)
+├── ex28/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (1-vinh-ha-long.jpg, 2-son-doong.jpg, 3-thac-ban-gioc.jpg)
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -135,13 +139,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex27/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex28/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex27`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex28`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -177,6 +181,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex25` | Trang du lịch với Navbar & Grid (Bootstrap 6) | Bootstrap `6.0.0-alpha.2` (`type="module"`), `lg:navbar-expand` + `<dialog class="drawer">`, `row g-7` + `md:col-4`, `180px` equal-height cards | [Xem ex25](https://shusaura272.github.io/cse122-2551271201/ex25/) |
 | `ex26` | Form đăng ký CLB Lập trình Web (Bootstrap 6) | Bootstrap 6 `.form-field`, `select.form-control`, `.radio`/`.check`, `data-bs-validate`, `btn-solid`, `.alert.theme-success` + JS validation | [Xem ex26](https://shusaura272.github.io/cse122-2551271201/ex26/) |
 | `ex27` | Trang sản phẩm du lịch với Card, Dialog & Accordion | Bootstrap 6 `sm:col-6 lg:col-4`, `175px` `.card-img-top`, `<dialog class="dialog">` (`show.bs.dialog`), `<details name="ac">` Accordion | [Xem ex27](https://shusaura272.github.io/cse122-2551271201/ex27/) |
+| `ex28` | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Bootstrap 6 `.carousel-overlay` (`data-bs-autoplay="true"`), utility caption overlay, `.carousel-overlay-controls`, `.nav-pills` + `.tab-content` | [Xem ex28](https://shusaura272.github.io/cse122-2551271201/ex28/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -222,6 +227,10 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | Bài 26 — Form đăng ký CLB Bootstrap 6 | Bài 27 — Du lịch Card, Dialog & Accordion |
 |---|---|
 | ![Bài 26 Preview](docs/ex26-preview.jpg) | ![Bài 27 Preview](docs/ex27-preview.jpg) |
+
+| Bài 28 — Trình chiếu ảnh Carousel & Tabs |
+|---|
+| ![Bài 28 Preview](docs/ex28-preview.jpg) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
