@@ -124,6 +124,9 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (1-vinh-ha-long.jpg, 2-son-doong.jpg, 3-thac-ban-gioc.jpg)
+├── ex29/
+│   ├── index.html
+│   └── css/style.css
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -139,13 +142,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex28/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex29/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex28`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex29`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -182,6 +185,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex26` | Form đăng ký CLB Lập trình Web (Bootstrap 6) | Bootstrap 6 `.form-field`, `select.form-control`, `.radio`/`.check`, `data-bs-validate`, `btn-solid`, `.alert.theme-success` + JS validation | [Xem ex26](https://shusaura272.github.io/cse122-2551271201/ex26/) |
 | `ex27` | Trang sản phẩm du lịch với Card, Dialog & Accordion | Bootstrap 6 `sm:col-6 lg:col-4`, `175px` `.card-img-top`, `<dialog class="dialog">` (`show.bs.dialog`), `<details name="ac">` Accordion | [Xem ex27](https://shusaura272.github.io/cse122-2551271201/ex27/) |
 | `ex28` | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Bootstrap 6 `.carousel-overlay` (`data-bs-autoplay="true"`), utility caption overlay, `.carousel-overlay-controls`, `.nav-pills` + `.tab-content` | [Xem ex28](https://shusaura272.github.io/cse122-2551271201/ex28/) |
+| `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) | Bootstrap 6 `.table-responsive`, `<thead data-bs-theme="dark">`, `.badge.theme-*`, `.badge-lg`, `.pagination` + interactive ES module switcher | [Xem ex29](https://shusaura272.github.io/cse122-2551271201/ex29/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -228,9 +232,9 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 |---|---|
 | ![Bài 26 Preview](docs/ex26-preview.jpg) | ![Bài 27 Preview](docs/ex27-preview.jpg) |
 
-| Bài 28 — Trình chiếu ảnh Carousel & Tabs |
-|---|
-| ![Bài 28 Preview](docs/ex28-preview.jpg) |
+| Bài 28 — Trình chiếu ảnh Carousel & Tabs | Bài 29 — Bảng dữ liệu sinh viên & Phân trang |
+|---|---|
+| ![Bài 28 Preview](docs/ex28-preview.jpg) | ![Bài 29 Preview](docs/ex29-preview.png) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
