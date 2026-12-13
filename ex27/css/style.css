@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Exercise 27 - Travel Destinations with Bootstrap 6 Card, Dialog & Accordion
+   ========================================================================== */
+
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Keyboard focus accessibility */
+.btn-solid:focus-visible,
+.btn-close:focus-visible,
+.accordion-header:focus-visible {
+  outline: 2px solid #dc3545;
+  outline-offset: 2px;
+}
+
+/* Automatic dark mode support */
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #12151c;
+    color: #e9ecef;
+  }
+
+  .card,
+  .accordion-item,
+  .dialog {
+    background-color: #1c212c;
+    color: #e9ecef;
+    border-color: #2f3747;
+  }
+
+  .card-text.fg-3 {
+    color: #adb5bd;
+  }
+
+  .accordion-body {
+    background-color: #1c212c;
+    color: #dee2e6;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
