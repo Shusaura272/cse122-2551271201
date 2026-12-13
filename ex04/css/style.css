@@ -79,7 +79,7 @@ figure.city-banner {
 figure.city-banner img {
     display: block;
     width: 100%;
-    max-height: 360px;
+    max-height: 280px;
     object-fit: cover;
     transition: transform 0.4s ease;
 }
