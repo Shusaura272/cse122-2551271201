@@ -120,3 +120,81 @@ p.noscript-notice {
     padding: 16px;
     color: var(--color-accent-dark);
 }
+
+/* Entrance animation */
+div.page-shell {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive grid breakpoints (keeping uniform 150px image height per spec) */
+@media (max-width: 820px) {
+    section.wonders-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 18px 20px;
+    }
+
+    p.intro-text {
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 14px 10px;
+    }
+
+    header.page-header {
+        padding: 16px 14px;
+    }
+
+    h1.page-title {
+        font-size: 20px;
+    }
+
+    p.intro-text {
+        font-size: 14px;
+        padding: 12px 16px;
+    }
+
+    section.wonders-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 16px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-header-bg: #1b5e20;
+        --color-header-text: #fde047;
+        --color-accent-dark: #86efac;
+        --color-border: #334155;
+        --color-body-text: #cbd5e1;
+        --shadow-shell: 0 12px 32px rgba(0, 0, 0, 0.45);
+        --shadow-card-hover: 0 12px 26px rgba(0, 0, 0, 0.45);
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    div.page-shell,
+    article.wonder-card,
+    article.wonder-card img {
+        animation: none;
+        transition: none;
+    }
+}
