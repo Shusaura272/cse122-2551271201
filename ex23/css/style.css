@@ -1,0 +1,109 @@
+/* Centralized CSS custom properties for consistent theming */
+:root {
+    --color-page-bg: #f8fafc;
+    --color-heading: #0f172a;
+    --color-subtitle: #64748b;
+    --color-overlay-end: rgba(0, 0, 0, 0.78);
+    --color-overlay-hover: rgba(0, 0, 0, 0.88);
+    --shadow-tile: 0 8px 22px rgba(15, 23, 42, 0.14);
+    --shadow-tile-hover: 0 14px 32px rgba(15, 23, 42, 0.24);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--color-page-bg);
+    color: var(--color-heading);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 20px;
+}
+
+main.gallery-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+div.gallery-container {
+    width: 100%;
+    max-width: 1040px;
+}
+
+header.gallery-header {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+header.gallery-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-heading);
+    margin-bottom: 6px;
+}
+
+p.gallery-subtitle {
+    font-size: 14.5px;
+    color: var(--color-subtitle);
+}
+
+section.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+figure.photo-tile {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-tile);
+    cursor: pointer;
+    transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+figure.photo-tile:hover,
+figure.photo-tile:focus-visible {
+    box-shadow: var(--shadow-tile-hover);
+    transform: translateY(-3px);
+}
+
+figure.photo-tile img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+figure.photo-tile:hover img,
+figure.photo-tile:focus-visible img {
+    transform: scale(1.12);
+}
+
+figcaption.photo-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 30px 14px 12px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    background: linear-gradient(180deg, transparent 0%, var(--color-overlay-end) 100%);
+    transition: background 0.35s ease, padding-bottom 0.35s ease;
+}
+
+figure.photo-tile:hover figcaption.photo-overlay,
+figure.photo-tile:focus-visible figcaption.photo-overlay {
+    background: linear-gradient(180deg, transparent 0%, var(--color-overlay-hover) 100%);
+    padding-bottom: 15px;
+}
