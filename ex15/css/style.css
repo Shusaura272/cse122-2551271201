@@ -1,0 +1,158 @@
+/* Centralized CSS custom properties for consistent theming */
+:root {
+    --color-page-bg: #eef2f6;
+    --color-shell-bg: #111827;
+    --color-screen-bg: #022c22;
+    --color-screen-text: #4ade80;
+    --color-screen-sub: rgba(74, 222, 128, 0.78);
+    --color-key-number-bg: #25313f;
+    --color-key-number-hover: #314154;
+    --color-key-number-text: #e5e7eb;
+    --color-key-op-bg: #0d6efd;
+    --color-key-op-hover: #0b5ed7;
+    --color-key-clear-bg: #dc2626;
+    --color-key-clear-hover: #b91c1c;
+    --color-key-equals-bg: #16a34a;
+    --color-key-equals-hover: #15803d;
+    --shadow-shell: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--color-page-bg);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+main.calculator-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+section.calculator {
+    width: 320px;
+    max-width: 100%;
+    background-color: var(--color-shell-bg);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: var(--shadow-shell);
+}
+
+div.display {
+    background-color: var(--color-screen-bg);
+    color: var(--color-screen-text);
+    font-family: "Consolas", "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 16px 16px 14px;
+    margin-bottom: 16px;
+    min-height: 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+div.expression {
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--color-screen-sub);
+    min-height: 20px;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+div.expression::-webkit-scrollbar {
+    display: none;
+}
+
+output.result {
+    display: block;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-screen-text);
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+output.result::-webkit-scrollbar {
+    display: none;
+}
+
+output.result.is-error {
+    font-size: 20px;
+    color: #fca5a5;
+}
+
+div.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button.key {
+    height: 52px;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease, transform 0.1s ease, filter 0.15s ease;
+}
+
+button.key:active {
+    transform: scale(0.96);
+}
+
+button.key--number {
+    background-color: var(--color-key-number-bg);
+    color: var(--color-key-number-text);
+}
+
+button.key--number:hover {
+    background-color: var(--color-key-number-hover);
+}
+
+button.key--zero {
+    grid-column: span 2;
+}
+
+button.key--operator {
+    background-color: var(--color-key-op-bg);
+}
+
+button.key--operator:hover {
+    background-color: var(--color-key-op-hover);
+}
+
+button.key--clear {
+    background-color: var(--color-key-clear-bg);
+}
+
+button.key--clear:hover {
+    background-color: var(--color-key-clear-hover);
+}
+
+button.key--equals {
+    background-color: var(--color-key-equals-bg);
+}
+
+button.key--equals:hover {
+    background-color: var(--color-key-equals-hover);
+}
