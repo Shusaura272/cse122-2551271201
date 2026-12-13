@@ -177,3 +177,81 @@ a.plan-btn--primary {
 a.plan-btn--primary:hover {
     background-color: var(--color-indigo-hover);
 }
+
+/* Keyboard focus outline and entrance animation */
+a.plan-btn:focus-visible {
+    outline: 3px solid var(--color-indigo);
+    outline-offset: 2px;
+}
+
+div.pricing-container {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive breakpoint (<= 768px): 1 column and remove Pro card translateY */
+@media (max-width: 768px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    header.pricing-header {
+        margin-bottom: 24px;
+    }
+
+    header.pricing-header h1 {
+        font-size: 24px;
+    }
+
+    section.pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    article.plan.hot,
+    article.plan.hot:hover,
+    article.plan:hover {
+        transform: none;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-heading: #f8fafc;
+        --color-text: #cbd5e1;
+        --color-muted: #94a3b8;
+        --color-border: #334155;
+        --color-indigo: #6366f1;
+        --color-indigo-hover: #4f46e5;
+        --color-badge-bg: rgba(99, 102, 241, 0.2);
+        --color-btn-bg: #334155;
+        --color-btn-hover: #475569;
+        --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.35);
+        --shadow-hot: 0 18px 40px rgba(99, 102, 241, 0.28);
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    div.pricing-container,
+    article.plan,
+    a.plan-btn {
+        animation: none;
+        transition: none;
+    }
+}
