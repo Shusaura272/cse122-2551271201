@@ -94,7 +94,7 @@ div.info-col {
 }
 
 h2.section-badge {
-    display: inline-block;
+    display: block;
     background-color: var(--color-badge-bg);
     color: var(--color-text);
     font-size: 19px;
