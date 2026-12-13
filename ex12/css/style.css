@@ -138,6 +138,11 @@ div.field-group input:focus {
     box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.16);
 }
 
+div.field-group input.is-invalid {
+    border-color: var(--color-red);
+    box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.14);
+}
+
 button.btn-print {
     background-color: var(--color-btn-bg);
     color: #FFFFFF;
@@ -155,6 +160,11 @@ button.btn-print {
 button.btn-print:hover {
     background-color: var(--color-btn-hover);
     transform: translateY(-1px);
+}
+
+button.btn-print:focus-visible {
+    outline: 3px solid var(--color-blue);
+    outline-offset: 2px;
 }
 
 p.error-message {
