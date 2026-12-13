@@ -97,6 +97,7 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif)
+├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -159,9 +160,32 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `nhac_thieu_nhi.jpg` | `kids-music.jpg` |
 | `Nhac_dan_ca.jpg` | `folk-music.jpg` |
 
-## Author & Contact (Tác giả)
+## Ảnh chụp giao diện (Screenshots)
+
+| Bài 12 — Lịch tờ bloc | Bài 13 — Đồng hồ LED |
+|---|---|
+| ![Bài 12 Preview](docs/ex12-preview.png) | ![Bài 13 Preview](docs/ex13-preview.png) |
+
+| Bài 14 — 6 Kỳ quan Việt Nam | Bài 15 — Máy tính bỏ túi |
+|---|---|
+| ![Bài 14 Preview](docs/ex14-preview.jpg) | ![Bài 15 Preview](docs/ex15-preview.png) |
+
+| Bài 16 — To-do List | Bài 17 — Form Validation |
+|---|---|
+| ![Bài 16 Preview](docs/ex16-preview.png) | ![Bài 17 Preview](docs/ex17-preview.jpg) |
+
+| Bài 18 — Bông điên điển | Bài 19 — Mũi Né |
+|---|---|
+| ![Bài 18 Preview](docs/ex18-preview.jpg) | ![Bài 19 Preview](docs/ex19-preview.png) |
+
+| Bài 20 — Phòng thí nghiệm Filter | Bài 21 — Cổng thông tin Grid Areas |
+|---|---|
+| ![Bài 20 Preview](docs/ex20-preview.png) | ![Bài 21 Preview](docs/ex21-preview.jpg) |
+
+## Tác giả & Liên hệ (Author & Contact)
 
 - **Họ và tên:** Vũ Minh Phương
 - **Mã sinh viên:** `2551271201`
+- **Email:** 2551271201@e.tlu.edu.vn
 - **Môn học:** CSE122 — Phát triển ứng dụng Web cơ bản (Trường Đại học Thủy lợi — TLU)
 - **GitHub:** https://github.com/Shusaura272/cse122-2551271201
