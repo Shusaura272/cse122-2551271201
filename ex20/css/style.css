@@ -128,3 +128,129 @@ svg.svg-defs {
     height: 0;
     overflow: hidden;
 }
+
+/* 13 CSS3 Filter, Transform & SVG Filter effects */
+img.effect-gray {
+    filter: grayscale(1);
+}
+
+img.effect-xray {
+    filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+img.effect-invert {
+    filter: invert(1);
+}
+
+img.effect-fliph {
+    transform: scaleX(-1);
+}
+
+img.effect-flipv {
+    transform: scaleY(-1);
+}
+
+img.effect-glow {
+    filter: drop-shadow(0 0 10px #facc15) drop-shadow(0 0 22px #f59e0b) brightness(1.1);
+}
+
+img.effect-shadow {
+    filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.75));
+}
+
+img.effect-bold-shadow {
+    filter: drop-shadow(10px 10px 2px rgba(0, 0, 0, 0.92)) drop-shadow(0 0 4px rgba(0, 0, 0, 0.8));
+}
+
+img.effect-drop-shadow {
+    filter: drop-shadow(12px 12px 10px rgba(13, 110, 253, 0.65));
+}
+
+img.effect-blur {
+    filter: blur(4px);
+}
+
+img.effect-wave {
+    filter: url(#wave-filter);
+}
+
+img.effect-mask {
+    filter: contrast(2.2) sepia(0.85) hue-rotate(175deg) saturate(2.4);
+}
+
+img.effect-alpha {
+    filter: opacity(0.38);
+}
+
+/* Keyboard focus accessibility and entrance animation */
+button.effect-btn:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 2px;
+}
+
+section.lab-container {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    figure.preview-frame {
+        padding: 20px 18px;
+    }
+
+    img.preview-image {
+        width: 200px;
+    }
+
+    figcaption.metallic-caption {
+        font-size: 24px;
+    }
+
+    button.effect-btn {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 420px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    img.preview-image {
+        width: 170px;
+    }
+
+    figcaption.metallic-caption {
+        font-size: 21px;
+    }
+}
+
+/* Explicit dark mode color scheme refinement */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0b0f14;
+        --color-frame-bg: #1c2226;
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    section.lab-container,
+    img.preview-image,
+    button.effect-btn {
+        animation: none;
+        transition: none;
+    }
+}
