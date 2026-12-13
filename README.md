@@ -16,7 +16,7 @@ cse122-2551271201/
 ├── ex03/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/ha-long-bay.jpg
+│   └── images/vinh-ha-long.jpg
 ├── ex04/
 │   ├── index.html
 │   ├── css/style.css
@@ -53,11 +53,14 @@ cse122-2551271201/
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
-└── ex12/
-    ├── index.html
-    ├── css/style.css
-    ├── js/script.js
-    └── images/Nen.gif
+├── ex12/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/Nen.gif
+├── .gitignore
+├── package.json
+└── README.md
 ```
 
 ## Installation & Usage (Cài đặt & Chạy thử)
@@ -71,31 +74,31 @@ cd cse122-2551271201
 ### 2. Chạy cục bộ (Local)
 - **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex12/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
-- **Cách 3 (Static server bằng Node.js):**
+- **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
-  npx serve .
+  npm start
   ```
-  Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex12`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex12`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
-- https://shusaura272.github.io/cse122-2551271201/ex01/ *(thay `ex01` bằng `ex02`–`ex12`)*
+Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
 
 ## Danh sách bài tập
 
-| Thư mục | Chủ đề | Kỹ thuật nổi bật |
-|---|---|---|
-| `ex01` | Trang thơ "Bốn mùa" | Semantic HTML5, CSS variables, Flexbox, `<hr>`, responsive, Dark Mode |
-| `ex02` | Quảng cáo tour Trung Hoa | Linear gradient `#C9A227 → #A8861B`, `float: right` + clearfix, `figcaption`, `justify` |
-| `ex03` | Di sản Vịnh Hạ Long | Ocean gradient `#7ec8e3 → #0a5c8a`, lead box `#0b3d5c`, Drop Cap `::first-letter` |
-| `ex04` | Thành phố Đà Nẵng | 2-line uppercase heading `#1565C0`, red Drop Cap `#C62828`, right-aligned bar |
-| `ex05` | Công ty Hoa tươi Nhân Ái | 2-column Flexbox, `list-style: square / circle`, `images/Rose.gif` |
-| `ex06` | Các món ngon Hà Nội | Semantic `<table>` with `<caption>`, STT `60px`, zebra striping, `images/Bat.gif` |
-| `ex07` | Khuyến mãi Double Rich | Red/pink header bands, 2-column Grid with vertical divider, `images/DoubleRich.jpg` |
-| `ex08` | Trang tin "Ai? Cái gì? Ở đâu?" | Sticky sidebar nav, smooth anchor links, 140px `object-fit: cover` thumbnails |
-| `ex09` | Hồ sơ cá nhân (CV Online) | CSS Grid `280px 1fr`, pure CSS circle avatar, rounded skill chips |
-| `ex10` | Trang liên hệ (Form HTML) | `<form>`, `<fieldset>`, `<label>`, `input`/`select`/`textarea`/`checkbox`, focus ring |
-| `ex11` | Thư viện ảnh Việt Nam | Dark theme `#0f172a`, 3-col Grid `gap: 18px`, 170px uniform `figure`/`figcaption` |
-| `ex12` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()`, date validation, Dark Mode |
+| Thư mục | Chủ đề | Kỹ thuật nổi bật | Demo trực tuyến |
+|---|---|---|---|
+| `ex01` | Trang thơ "Bốn mùa" | Semantic HTML5, 640px card, full-bleed header, Flexbox, `<hr>`, responsive, Dark Mode | [Xem ex01](https://shusaura272.github.io/cse122-2551271201/ex01/) |
+| `ex02` | Quảng cáo tour Trung Hoa | Linear gradient `#C9A227 → #A8861B`, `float: right` + clearfix, `figcaption`, `justify` | [Xem ex02](https://shusaura272.github.io/cse122-2551271201/ex02/) |
+| `ex03` | Di sản Vịnh Hạ Long | Ocean gradient `#7ec8e3 → #0a5c8a`, lead box `#0b3d5c`, `3rem` Drop Cap `::first-letter` | [Xem ex03](https://shusaura272.github.io/cse122-2551271201/ex03/) |
+| `ex04` | Thành phố Đà Nẵng | 2-line uppercase heading `#1565C0`, `280px` banner, red Drop Cap `#C62828`, right-aligned bar | [Xem ex04](https://shusaura272.github.io/cse122-2551271201/ex04/) |
+| `ex05` | Công ty Hoa tươi Nhân Ái | 2-column Flexbox, `list-style: square / circle`, full-width badges, `images/Rose.gif` | [Xem ex05](https://shusaura272.github.io/cse122-2551271201/ex05/) |
+| `ex06` | Các món ngon Hà Nội | Semantic `<table>` with `<caption>`, STT `60px`, zebra striping, `images/Bat.gif` | [Xem ex06](https://shusaura272.github.io/cse122-2551271201/ex06/) |
+| `ex07` | Khuyến mãi Double Rich | Red/pink header bands, 2-column Grid with vertical divider, `images/DoubleRich.jpg` | [Xem ex07](https://shusaura272.github.io/cse122-2551271201/ex07/) |
+| `ex08` | Trang tin "Ai? Cái gì? Ở đâu?" | Sticky sidebar nav, smooth anchor links, 140px `object-fit: cover` thumbnails | [Xem ex08](https://shusaura272.github.io/cse122-2551271201/ex08/) |
+| `ex09` | Hồ sơ cá nhân (CV Online) | CSS Grid `280px 1fr`, pure CSS circle avatar, rounded skill chips | [Xem ex09](https://shusaura272.github.io/cse122-2551271201/ex09/) |
+| `ex10` | Trang liên hệ (Form HTML) | `<form>`, `<fieldset>`, `<label>`, `input`/`select`/`textarea`/`checkbox`, focus ring | [Xem ex10](https://shusaura272.github.io/cse122-2551271201/ex10/) |
+| `ex11` | Thư viện ảnh Việt Nam | Dark theme `#0f172a`, 3-col Grid `gap: 18px`, 170px uniform `figure`/`figcaption` | [Xem ex11](https://shusaura272.github.io/cse122-2551271201/ex11/) |
+| `ex12` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`, `event.preventDefault()`, date validation, Dark Mode | [Xem ex12](https://shusaura272.github.io/cse122-2551271201/ex12/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
