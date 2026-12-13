@@ -112,6 +112,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/ (1-vinh-ha-long.jpg, 3-thac-ban-gioc.jpg, 4-fansipan.jpg)
+├── ex26/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -127,13 +131,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex25/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex26/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex25`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex26`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -167,6 +171,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | 3-col Grid, `180px` `object-fit: cover`, `overflow: hidden`, `scale(1.12)` hover zoom, bottom `linear-gradient` overlay, Dark Mode | [Xem ex23](https://shusaura272.github.io/cse122-2551271201/ex23/) |
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Pure CSS 3-col Grid (`repeat(3, 1fr)`), Flexbox `flex: 1` equal-height cards, `.plan.hot` (`#4f46e5`, `translateY(-10px)`), Responsive `≤ 768px`, Dark Mode | [Xem ex24](https://shusaura272.github.io/cse122-2551271201/ex24/) |
 | `ex25` | Trang du lịch với Navbar & Grid (Bootstrap 6) | Bootstrap `6.0.0-alpha.2` (`type="module"`), `lg:navbar-expand` + `<dialog class="drawer">`, `row g-7` + `md:col-4`, `180px` equal-height cards | [Xem ex25](https://shusaura272.github.io/cse122-2551271201/ex25/) |
+| `ex26` | Form đăng ký CLB Lập trình Web (Bootstrap 6) | Bootstrap 6 `.form-field`, `select.form-control`, `.radio`/`.check`, `data-bs-validate`, `btn-solid`, `.alert.theme-success` + JS validation | [Xem ex26](https://shusaura272.github.io/cse122-2551271201/ex26/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -208,6 +213,10 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | Bài 24 — Bảng giá dịch vụ 3 gói | Bài 25 — Trang du lịch Bootstrap 6 |
 |---|---|
 | ![Bài 24 Preview](docs/ex24-preview.jpg) | ![Bài 25 Preview](docs/ex25-preview.jpg) |
+
+| Bài 26 — Form đăng ký CLB Bootstrap 6 |
+|---|
+| ![Bài 26 Preview](docs/ex26-preview.jpg) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
