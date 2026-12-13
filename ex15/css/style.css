@@ -156,3 +156,69 @@ button.key--equals {
 button.key--equals:hover {
     background-color: var(--color-key-equals-hover);
 }
+
+/* Keyboard focus accessibility and entrance animation */
+button.key:focus-visible {
+    outline: 3px solid var(--color-screen-text);
+    outline-offset: 2px;
+}
+
+section.calculator {
+    animation: fadeInUp 0.5s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive adjustments for very narrow mobile screens */
+@media (max-width: 360px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    section.calculator {
+        padding: 14px;
+    }
+
+    div.keypad {
+        gap: 8px;
+    }
+
+    button.key {
+        height: 46px;
+        font-size: 16px;
+    }
+
+    output.result {
+        font-size: 28px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0b1120;
+        --shadow-shell: 0 24px 56px rgba(0, 0, 0, 0.72);
+    }
+
+    section.calculator {
+        border: 1px solid #1f2937;
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    section.calculator,
+    button.key {
+        animation: none;
+        transition: none;
+    }
+}
