@@ -1,0 +1,60 @@
+/* Custom CSS complementing Bootstrap 6 utilities */
+:root {
+    --card-image-height: 180px;
+    --card-hover-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+.card-img-top {
+    height: var(--card-image-height);
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.destination-card {
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.destination-card:hover .card-img-top {
+    transform: scale(1.04);
+}
+
+.nav-link:focus-visible,
+.btn-outline:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: #0f172a;
+        color: #e2e8f0;
+    }
+
+    .hero-banner,
+    .destination-card {
+        background-color: #1e293b;
+        border-color: #334155;
+        color: #f1f5f9;
+    }
+
+    .hero-banner .fg-3,
+    .destination-card .fg-3 {
+        color: #94a3b8;
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .destination-card,
+    .card-img-top {
+        transition: none;
+    }
+}
