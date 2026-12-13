@@ -1,0 +1,179 @@
+/* Centralized CSS custom properties for consistent theming */
+:root {
+    --color-page-bg: #f5f7ff;
+    --color-surface: #ffffff;
+    --color-heading: #0f172a;
+    --color-text: #475569;
+    --color-muted: #64748b;
+    --color-border: #e2e8f0;
+    --color-indigo: #4f46e5;
+    --color-indigo-hover: #4338ca;
+    --color-badge-bg: #eef2ff;
+    --color-btn-bg: #f1f5f9;
+    --color-btn-hover: #e2e8f0;
+    --shadow-card: 0 10px 26px rgba(15, 23, 42, 0.06);
+    --shadow-hot: 0 18px 38px rgba(79, 70, 229, 0.22);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: var(--color-page-bg);
+    color: var(--color-heading);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+main.pricing-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+div.pricing-container {
+    width: 100%;
+    max-width: 980px;
+}
+
+header.pricing-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+header.pricing-header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--color-heading);
+    margin-bottom: 8px;
+}
+
+p.pricing-subtitle {
+    font-size: 14.5px;
+    color: var(--color-muted);
+}
+
+/* 3-column Pricing Grid with equal-height cards */
+section.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+article.plan {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: 28px 24px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+article.plan:hover {
+    transform: translateY(-4px);
+}
+
+/* Highlighted middle Pro plan per specification */
+article.plan.hot {
+    border: 2px solid var(--color-indigo);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hot);
+}
+
+article.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+span.plan-badge {
+    display: inline-block;
+    background-color: var(--color-badge-bg);
+    color: var(--color-indigo);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+h2.plan-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-heading);
+    margin-bottom: 8px;
+}
+
+p.plan-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+strong.price-amount {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--color-heading);
+    line-height: 1.1;
+}
+
+span.price-unit {
+    font-size: 13.5px;
+    color: var(--color-muted);
+}
+
+/* flex: 1 pushes all CTA buttons flush to the bottom */
+ul.plan-features {
+    list-style: none;
+    flex: 1;
+    width: 100%;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+a.plan-btn {
+    display: block;
+    width: 100%;
+    padding: 11px 16px;
+    border-radius: 8px;
+    background-color: var(--color-btn-bg);
+    color: var(--color-heading);
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+a.plan-btn:hover {
+    background-color: var(--color-btn-hover);
+}
+
+a.plan-btn:active {
+    transform: scale(0.98);
+}
+
+a.plan-btn--primary {
+    background-color: var(--color-indigo);
+    color: #ffffff;
+}
+
+a.plan-btn--primary:hover {
+    background-color: var(--color-indigo-hover);
+}
