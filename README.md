@@ -93,6 +93,10 @@ cse122-2551271201/
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/hoahong.gif
+├── ex21/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/ (LogoTT.gif, Nen_banner.jpg, Qcao01.gif, Qcao02.gif)
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -107,13 +111,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex20/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex21/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex20`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex21`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -142,6 +146,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex18` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột | 2-col Grid (`2fr 1fr`), `p:first-of-type::first-letter` (`3rem` Drop Cap), `<aside>` with `columns: 2`, `images/Diendien.jpg`, Dark Mode | [Xem ex18](https://shusaura272.github.io/cse122-2551271201/ex18/) |
 | `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | 2-col Grid (`300px 1fr`), dual `text-shadow` gold title `#C9A227`, `2px dashed #E07B00` content box, highlighted places, `images/muine.jpg`, Dark Mode | [Xem ex19](https://shusaura272.github.io/cse122-2551271201/ex19/) |
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | 13 interactive effects (`filter`, `transform`, SVG `<filter>` Wave), metallic gold `background-clip: text`, `#1c2226` frame, `images/hoahong.gif` | [Xem ex20](https://shusaura272.github.io/cse122-2551271201/ex20/) |
+| `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `grid-template-areas` (`banner`, `menu`, `main`, `ads`), red gradient menu `#C62828 → #8E0000`, mobile 1-column collapse, Dark Mode | [Xem ex21](https://shusaura272.github.io/cse122-2551271201/ex21/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
