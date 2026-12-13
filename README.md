@@ -84,6 +84,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/Diendien.jpg
+├── ex19/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/muine.jpg
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -98,13 +102,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex18/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex19/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex18`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex19`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -131,6 +135,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex16` | Ứng dụng Quản lý việc cần làm (To-do List) | State array CRUD (add/toggle/delete), `DocumentFragment` DOM rendering, live remaining counter, `localStorage` persistence, Dark Mode | [Xem ex16](https://shusaura272.github.io/cse122-2551271201/ex16/) |
 | `ex17` | Kiểm tra dữ liệu biểu mẫu (Form Validation) | Client-side validation (`submit`, `input`, `blur`), RegExp email diagnostics, password match cross-check, green `#16a34a` / red `#dc2626` feedback, Dark Mode | [Xem ex17](https://shusaura272.github.io/cse122-2551271201/ex17/) |
 | `ex18` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột | 2-col Grid (`2fr 1fr`), `p:first-of-type::first-letter` (`3rem` Drop Cap), `<aside>` with `columns: 2`, `images/Diendien.jpg`, Dark Mode | [Xem ex18](https://shusaura272.github.io/cse122-2551271201/ex18/) |
+| `ex19` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | 2-col Grid (`300px 1fr`), dual `text-shadow` gold title `#C9A227`, `2px dashed #E07B00` content box, highlighted places, `images/muine.jpg`, Dark Mode | [Xem ex19](https://shusaura272.github.io/cse122-2551271201/ex19/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
