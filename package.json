@@ -1,0 +1,16 @@
+{
+  "name": "cse122-2551271201",
+  "version": "1.0.0",
+  "description": "CSE122 Web Development Exercises (HTML5, CSS3, JavaScript) - Thuyloi University (TLU)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve -l 3000 ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shusaura272/cse122-2551271201.git"
+  },
+  "author": "Vu Minh Phuong (2551271201)",
+  "license": "MIT"
+}
