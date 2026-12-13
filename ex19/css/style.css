@@ -102,3 +102,78 @@ strong.highlight-place {
     color: var(--color-highlight);
     font-weight: 700;
 }
+
+/* Entrance animation */
+article.landmark-layout {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive layout */
+@media (max-width: 760px) {
+    article.landmark-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px 20px;
+    }
+
+    figure.landmark-media {
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    header.landmark-header h1 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    header.landmark-header h1 {
+        font-size: 24px;
+    }
+
+    section.content-box {
+        padding: 14px 16px;
+    }
+
+    section.content-box p {
+        font-size: 15.5px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #111827;
+        --color-surface: #1e293b;
+        --color-gold: #facc15;
+        --color-dashed-border: #f59e0b;
+        --color-highlight: #f87171;
+        --color-text: #e2e8f0;
+        --shadow-image: 0 12px 30px rgba(0, 0, 0, 0.55);
+        --shadow-title: 1px 1px 0 rgba(0, 0, 0, 0.65), 2px 3px 8px rgba(250, 204, 21, 0.25);
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    article.landmark-layout,
+    figure.landmark-media img {
+        animation: none;
+        transition: none;
+    }
+}
