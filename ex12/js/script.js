@@ -75,12 +75,26 @@ document.addEventListener("DOMContentLoaded", () => {
         return rawWeekday.charAt(0).toUpperCase() + rawWeekday.slice(1);
     }
 
+    const dateInputs = [inputDay, inputMonth, inputYear];
+
+    /**
+     * Toggles invalid visual and ARIA state on all date inputs.
+     * @param {boolean} isInvalid
+     */
+    function setInputsInvalid(isInvalid) {
+        dateInputs.forEach((input) => {
+            input.classList.toggle("is-invalid", isInvalid);
+            input.setAttribute("aria-invalid", String(isInvalid));
+        });
+    }
+
     /**
      * Displays a validation error message below the form.
      * @param {string} message
      */
     function showError(message) {
         errorMessage.textContent = message;
+        setInputsInvalid(true);
     }
 
     /**
@@ -88,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
      */
     function clearError() {
         errorMessage.textContent = "";
+        setInputsInvalid(false);
     }
 
     /**
@@ -152,6 +167,9 @@ document.addEventListener("DOMContentLoaded", () => {
         updateGreeting();
     }
 
+    dateInputs.forEach((input) => {
+        input.addEventListener("input", clearError);
+    });
     calendarForm.addEventListener("submit", handleFormSubmit);
     initCalendarApp();
 });
