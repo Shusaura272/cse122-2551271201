@@ -1,0 +1,86 @@
+/* Centralized CSS custom properties for consistent theming */
+:root {
+    --color-page-bg: #F3F5F8;
+    --color-clock-bg: #000000;
+    --color-card-bg: #FFFFFF;
+    --color-greeting: #C62828;
+    --shadow-clock: 0 14px 36px rgba(0, 0, 0, 0.28);
+    --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+    --radius-frame: 14px;
+    --digit-width: 64px;
+    --digit-height: 84px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Cambria, serif;
+    background-color: var(--color-page-bg);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+main.clock-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+article.clock-container {
+    width: 100%;
+    max-width: 620px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+section.clock-display {
+    width: 100%;
+    background-color: var(--color-clock-bg);
+    border-radius: var(--radius-frame);
+    padding: 28px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    box-shadow: var(--shadow-clock);
+}
+
+section.clock-display img {
+    display: block;
+    width: var(--digit-width);
+    height: var(--digit-height);
+    object-fit: contain;
+    image-rendering: pixelated;
+    user-select: none;
+}
+
+section.clock-display img.clock-colon {
+    width: 44px;
+}
+
+section.greeting-card {
+    width: 86%;
+    max-width: 520px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius-frame);
+    padding: 20px 28px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+}
+
+p.greeting-text {
+    color: var(--color-greeting);
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.25;
+    letter-spacing: 0.4px;
+}
