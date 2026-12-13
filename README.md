@@ -127,6 +127,9 @@ cse122-2551271201/
 ├── ex29/
 │   ├── index.html
 │   └── css/style.css
+├── ex30/
+│   ├── index.html
+│   └── css/style.css
 ├── docs/ (ảnh chụp minh họa giao diện)
 ├── .gitignore
 ├── package.json
@@ -142,13 +145,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex29/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex30/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex29`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex30`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -186,6 +189,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex27` | Trang sản phẩm du lịch với Card, Dialog & Accordion | Bootstrap 6 `sm:col-6 lg:col-4`, `175px` `.card-img-top`, `<dialog class="dialog">` (`show.bs.dialog`), `<details name="ac">` Accordion | [Xem ex27](https://shusaura272.github.io/cse122-2551271201/ex27/) |
 | `ex28` | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Bootstrap 6 `.carousel-overlay` (`data-bs-autoplay="true"`), utility caption overlay, `.carousel-overlay-controls`, `.nav-pills` + `.tab-content` | [Xem ex28](https://shusaura272.github.io/cse122-2551271201/ex28/) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) | Bootstrap 6 `.table-responsive`, `<thead data-bs-theme="dark">`, `.badge.theme-*`, `.badge-lg`, `.pagination` + interactive ES module switcher | [Xem ex29](https://shusaura272.github.io/cse122-2551271201/ex29/) |
+| `ex30` | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) | Bootstrap 6 `.container-fluid > .row.g-0.min-vh-100`, `230px` `.sidebar.bg-inverse`, 4× `md:col-3` KPI cards + `6px` `.progress`, `.list-group-flush` | [Xem ex30](https://shusaura272.github.io/cse122-2551271201/ex30/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
@@ -235,6 +239,10 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | Bài 28 — Trình chiếu ảnh Carousel & Tabs | Bài 29 — Bảng dữ liệu sinh viên & Phân trang |
 |---|---|
 | ![Bài 28 Preview](docs/ex28-preview.jpg) | ![Bài 29 Preview](docs/ex29-preview.png) |
+
+| Bài 30 — Bảng điều khiển quản trị Admin Dashboard |
+|---|
+| ![Bài 30 Preview](docs/ex30-preview.png) |
 
 ## Tác giả & Liên hệ (Author & Contact)
 
