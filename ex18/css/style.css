@@ -134,3 +134,82 @@ ul.flavors-list {
 ul.flavors-list li {
     break-inside: avoid;
 }
+
+/* Entrance animation */
+article.culinary-article {
+    animation: fadeInUp 0.55s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive layout */
+@media (max-width: 720px) {
+    article.culinary-article {
+        padding: 22px 20px 26px;
+    }
+
+    section.article-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    figure.article-figure {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    header.article-header h1 {
+        font-size: 25px;
+    }
+
+    div.article-text p {
+        font-size: 16px;
+    }
+
+    aside.southern-flavors {
+        padding: 16px 18px;
+    }
+
+    ul.flavors-list {
+        columns: 1;
+        font-size: 15.5px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #111827;
+        --color-surface: #1e293b;
+        --color-accent-orange: #fb923c;
+        --color-accent-green: #4ade80;
+        --color-aside-bg: #14291f;
+        --color-text: #e2e8f0;
+        --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+        --shadow-image: 0 6px 18px rgba(0, 0, 0, 0.45);
+    }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    article.culinary-article,
+    figure.article-figure img {
+        animation: none;
+        transition: none;
+    }
+}
