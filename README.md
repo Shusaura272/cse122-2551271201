@@ -72,6 +72,10 @@ cse122-2551271201/
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
+├── ex16/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -86,13 +90,13 @@ cd cse122-2551271201
 ```
 
 ### 2. Chạy cục bộ (Local)
-- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex15/` bằng Chrome, Edge hoặc Firefox.
+- **Cách 1 (Mở trực tiếp):** Mở tệp `index.html` trong từng thư mục `ex01/` – `ex16/` bằng Chrome, Edge hoặc Firefox.
 - **Cách 2 (VS Code Live Server):** Mở thư mục dự án bằng VS Code → chuột phải vào `exXX/index.html` → chọn **Open with Live Server**.
 - **Cách 3 (Static server bằng Node.js / npm):**
   ```bash
   npm start
   ```
-  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex15`).
+  *(hoặc `npx serve .`)* — Sau đó truy cập `http://localhost:3000/ex01/` (đổi `ex01` thành `ex02`…`ex16`).
 
 ### 3. Xem trực tuyến (GitHub Pages)
 Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dưới đây.
@@ -116,6 +120,7 @@ Xem từng bài trực tiếp qua cột **Demo trực tuyến** trong bảng dư
 | `ex13` | Đồng hồ số điện tử thời gian thực | LED 7-segment GIFs (`00.gif`–`09.gif`, `haicham.gif`), `Math.floor(n / 10)` & `n % 10`, `setInterval`, asset preloading, Dark Mode | [Xem ex13](https://shusaura272.github.io/cse122-2551271201/ex13/) |
 | `ex14` | 6 Kỳ quan thiên nhiên Việt Nam | Dynamic DOM card rendering from JS object array (`DocumentFragment`), 3-col CSS Grid, `150px` `object-fit: cover` + green bottom border, Dark Mode | [Xem ex14](https://shusaura272.github.io/cse122-2551271201/ex14/) |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản | 4×5 CSS Grid (`span 2` for `0`), LCD `#022c22`/`#4ade80`, safe recursive-descent math parser (no `eval`), keyboard support, Dark Mode | [Xem ex15](https://shusaura272.github.io/cse122-2551271201/ex15/) |
+| `ex16` | Ứng dụng Quản lý việc cần làm (To-do List) | State array CRUD (add/toggle/delete), `DocumentFragment` DOM rendering, live remaining counter, `localStorage` persistence, Dark Mode | [Xem ex16](https://shusaura272.github.io/cse122-2551271201/ex16/) |
 
 ### Bảng ánh xạ ảnh chuyên mục `ex08`
 | Ảnh trong đề | Tệp trong `ex08/images/` |
