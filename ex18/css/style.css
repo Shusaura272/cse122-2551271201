@@ -213,3 +213,17 @@ article.culinary-article {
         transition: none;
     }
 }
+
+/* Text selection highlight */
+::selection {
+  background-color: #15803d;
+  color: #ffffff;
+}
+
+/* Print stylesheet optimization */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
