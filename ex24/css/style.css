@@ -255,3 +255,17 @@ div.pricing-container {
         transition: none;
     }
 }
+
+/* Text selection highlight */
+::selection {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+/* Print stylesheet optimization */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
