@@ -53,3 +53,17 @@
         animation: none;
     }
 }
+
+/* Text selection highlight */
+::selection {
+  background-color: #198754;
+  color: #ffffff;
+}
+
+/* Print stylesheet optimization */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
