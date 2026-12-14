@@ -254,3 +254,17 @@ section.lab-container {
         transition: none;
     }
 }
+
+/* Text selection highlight */
+::selection {
+  background-color: #1c2226;
+  color: #ffffff;
+}
+
+/* Print stylesheet optimization */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
