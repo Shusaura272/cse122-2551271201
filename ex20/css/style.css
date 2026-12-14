@@ -268,3 +268,11 @@ section.lab-container {
     color: #000000 !important;
   }
 }
+
+/* High-contrast mode support */
+@media (prefers-contrast: more) {
+  a,
+  button {
+    outline-width: 3px;
+  }
+}
