@@ -50,3 +50,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Text selection highlight */
+::selection {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* Print stylesheet optimization */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
