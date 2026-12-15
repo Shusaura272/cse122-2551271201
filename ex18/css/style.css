@@ -228,8 +228,8 @@ article.culinary-article {
 /* Print stylesheet optimization */
 @media print {
   body {
-    background: #ffffff !important;
-    color: #000000 !important;
+    background: #ffffff;
+    color: #000000;
   }
 }
 
