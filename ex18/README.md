@@ -1,16 +1,45 @@
 # Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột
 
-## Mục tiêu & Kỹ thuật chính
-CSS Grid 2 cột (`2fr 1fr`), tiêu đề 2 dòng màu cam `#E65100`, Drop Cap `3rem`, ảnh `images/Diendien.jpg` bo góc `8px`, hộp `<aside>` viền xanh lá với danh sách 7 món chia `columns: 2`, Responsive, Dark Mode và JS tương tác danh sách.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex18/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Bố cục CSS Grid 2 cột (`2fr 1fr`), tiêu đề 2 dòng màu cam `#E65100`.
+- Chữ cái đầu Drop Cap `3rem`, ảnh `images/Diendien.jpg` bo góc `8px`.
+- Hộp `<aside>` viền xanh lá với danh sách 7 món ăn chia 2 cột (`columns: 2`).
+- Responsive mobile, Dark Mode tự động, `prefers-reduced-motion` và JS đánh dấu món ăn.
+
+## Cấu trúc thư mục
+
+```text
+ex18/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex18/` hoặc mở trực tiếp tệp `ex18/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex18/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex18/
 
 ## Ảnh chụp giao diện
+
 ![Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột](../docs/ex18-preview.jpg)
