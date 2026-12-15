@@ -1,5 +1,8 @@
 /* Centralized CSS custom properties for consistent theming */
 :root {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
     --color-page-bg: #fffdf8;
     --color-surface: #FFFFFF;
     --color-gold: #C9A227;
@@ -20,7 +23,7 @@ body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -43,6 +46,7 @@ article.landmark-layout {
     grid-template-columns: 300px 1fr;
     gap: 28px;
     align-items: start;
+    animation: fadeInUp 0.55s ease-out both;
 }
 
 figure.landmark-media {
@@ -103,11 +107,6 @@ strong.highlight-place {
     font-weight: 700;
 }
 
-/* Entrance animation */
-article.landmark-layout {
-    animation: fadeInUp 0.55s ease-out both;
-}
-
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -160,8 +159,8 @@ article.landmark-layout {
     :root {
         --color-page-bg: #111827;
         --color-surface: #1e293b;
-        --color-gold: #facc15;
-        --color-dashed-border: #f59e0b;
+        --color-gold: #C9A227;
+        --color-dashed-border: #E07B00;
         --color-highlight: #f87171;
         --color-text: #e2e8f0;
         --shadow-image: 0 12px 30px rgba(0, 0, 0, 0.55);
@@ -194,15 +193,7 @@ article.landmark-layout {
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
-    outline-width: 3px;
+  article.landmark-layout {
+    border: 2px solid currentColor;
   }
-}
-
-/* Defensive typography and touch responsiveness */
-:root {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
 }
