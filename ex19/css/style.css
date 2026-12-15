@@ -1,8 +1,11 @@
-/* Centralized CSS custom properties for consistent theming */
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+/* Centralized CSS custom properties for consistent theming */
+:root {
     --color-page-bg: #fffdf8;
     --color-surface: #FFFFFF;
     --color-gold: #C9A227;
@@ -26,12 +29,12 @@ body {
     min-height: 100dvh;
     display: flex;
     justify-content: center;
-    align-items: center;
     padding: 36px 20px;
 }
 
 main.landmark-page {
     width: 100%;
+    margin: auto 0;
     display: flex;
     justify-content: center;
 }
@@ -60,7 +63,6 @@ figure.landmark-media img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 8px;
     transition: transform 0.35s ease;
 }
 
@@ -159,8 +161,6 @@ strong.highlight-place {
     :root {
         --color-page-bg: #111827;
         --color-surface: #1e293b;
-        --color-gold: #C9A227;
-        --color-dashed-border: #E07B00;
         --color-highlight: #f87171;
         --color-text: #e2e8f0;
         --shadow-image: 0 12px 30px rgba(0, 0, 0, 0.55);
@@ -193,7 +193,7 @@ strong.highlight-place {
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  article.landmark-layout {
-    border: 2px solid currentColor;
+  section.content-box {
+    border-width: 3px;
   }
 }
