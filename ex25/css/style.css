@@ -87,3 +87,12 @@
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
 }
+
+/* Eliminate 300ms tap delay on mobile touch devices */
+a,
+button,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
