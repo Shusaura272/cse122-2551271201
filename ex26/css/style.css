@@ -70,8 +70,10 @@
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
+  button,
+  input,
+  select,
+  textarea {
     outline-width: 3px;
   }
 }
@@ -84,7 +86,6 @@
 }
 
 /* Eliminate 300ms tap delay on mobile touch devices */
-a,
 button,
 input,
 select,
