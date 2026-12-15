@@ -1,4 +1,3 @@
-/* Light theme custom properties (default) */
 :root {
     --color-bg: #ffffff;
     --color-text: #0f172a;
@@ -9,8 +8,6 @@
     --color-track: #cbd5e1;
     --transition-theme: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
-
-/* Dark theme variable overrides */
 body.dark-theme {
     --color-bg: #0f172a;
     --color-text: #e2e8f0;
@@ -20,13 +17,11 @@ body.dark-theme {
     --color-muted: #94a3b8;
     --color-track: #60a5fa;
 }
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
     background-color: var(--color-bg);
@@ -38,18 +33,15 @@ body {
     padding: 32px 16px;
     transition: var(--transition-theme);
 }
-
 main.theme-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
-
 section.theme-container {
     width: 100%;
     max-width: 780px;
 }
-
 header.top-bar {
     display: flex;
     justify-content: space-between;
@@ -57,15 +49,12 @@ header.top-bar {
     gap: 16px;
     margin-bottom: 22px;
 }
-
 header.top-bar h1 {
     font-size: 26px;
     font-weight: 700;
     color: var(--color-text);
     transition: var(--transition-theme);
 }
-
-/* Pill-shaped toggle switch (64px x 32px per specification) */
 button.toggle-switch {
     position: relative;
     width: 64px;
@@ -77,7 +66,6 @@ button.toggle-switch {
     flex-shrink: 0;
     transition: background-color 0.3s ease;
 }
-
 span.toggle-thumb {
     position: absolute;
     top: 4px;
@@ -89,18 +77,13 @@ span.toggle-thumb {
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
     transition: transform 0.3s ease;
 }
-
-body.dark-theme span.toggle-thumb {
-    transform: translateX(32px);
-}
-
+body.dark-theme span.toggle-thumb { transform: translateX(32px); }
 div.feature-list {
     display: flex;
     flex-direction: column;
     gap: 16px;
     margin-bottom: 18px;
 }
-
 article.feature-card {
     background-color: var(--color-card);
     border: 1px solid var(--color-border);
@@ -108,11 +91,7 @@ article.feature-card {
     padding: 18px 22px;
     transition: var(--transition-theme), transform 0.2s ease;
 }
-
-article.feature-card:hover {
-    transform: translateY(-2px);
-}
-
+article.feature-card:hover { transform: translateY(-2px); }
 article.feature-card h2 {
     color: var(--color-accent);
     font-size: 17px;
@@ -120,39 +99,27 @@ article.feature-card h2 {
     margin-bottom: 6px;
     transition: var(--transition-theme);
 }
-
 article.feature-card p {
     font-size: 14.5px;
     line-height: 1.6;
     color: var(--color-text);
     transition: var(--transition-theme);
 }
-
 article.feature-card code {
     font-family: "Consolas", "Courier New", monospace;
     font-size: 0.94em;
 }
-
-footer.status-bar {
-    padding-top: 2px;
-}
-
+footer.status-bar { padding-top: 2px; }
 p.status-text {
     font-size: 13.5px;
     color: var(--color-muted);
     transition: var(--transition-theme);
 }
-
-/* Keyboard focus outline and entrance animation */
 button.toggle-switch:focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 3px;
 }
-
-section.theme-container {
-    animation: fadeInUp 0.5s ease-out both;
-}
-
+section.theme-container { animation: fadeInUp 0.5s ease-out both; }
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -163,32 +130,16 @@ section.theme-container {
         transform: translateY(0);
     }
 }
-
-/* Responsive layout for narrow mobile screens */
 @media (max-width: 540px) {
     body {
         padding: 20px 12px;
         align-items: flex-start;
     }
-
-    header.top-bar h1 {
-        font-size: 21px;
-    }
-
-    article.feature-card {
-        padding: 15px 16px;
-    }
-
-    article.feature-card h2 {
-        font-size: 16px;
-    }
-
-    article.feature-card p {
-        font-size: 14px;
-    }
+    header.top-bar h1 { font-size: 21px; }
+    article.feature-card { padding: 15px 16px; }
+    article.feature-card h2 { font-size: 16px; }
+    article.feature-card p { font-size: 14px; }
 }
-
-/* Automatic dark fallback if system prefers dark before JS runs */
 @media (prefers-color-scheme: dark) {
     body:not(.light-theme) {
         --color-bg: #0f172a;
@@ -200,57 +151,32 @@ section.theme-container {
         --color-track: #60a5fa;
     }
 }
-
-/* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
-    body,
-    section.theme-container,
-    header.top-bar h1,
-    button.toggle-switch,
-    span.toggle-thumb,
-    article.feature-card,
-    article.feature-card h2,
-    article.feature-card p,
-    p.status-text {
+    body, section.theme-container, header.top-bar h1, button.toggle-switch, span.toggle-thumb, article.feature-card, article.feature-card h2, article.feature-card p, p.status-text {
         animation: none;
         transition: none;
     }
 }
-
-/* Text selection highlight */
 ::selection {
   background-color: #2563eb;
   color: #ffffff;
 }
-
-/* Print stylesheet optimization */
 @media print {
   body {
     background: #ffffff !important;
     color: #000000 !important;
   }
 }
-
-/* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
-    outline-width: 3px;
-  }
+  a, button { outline-width: 3px; }
 }
-
-/* Defensive typography and touch responsiveness */
 :root {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
 }
-
-/* Eliminate 300ms tap delay on mobile touch devices */
 a,
 button,
 input,
 select,
-textarea {
-  touch-action: manipulation;
-}
+textarea { touch-action: manipulation; }
