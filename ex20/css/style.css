@@ -276,3 +276,10 @@ section.lab-container {
     outline-width: 3px;
   }
 }
+
+/* Defensive typography and touch responsiveness */
+:root {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
