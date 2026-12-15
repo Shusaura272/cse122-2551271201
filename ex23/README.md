@@ -1,16 +1,45 @@
 # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 
-## Mục tiêu & Kỹ thuật chính
-CSS Grid 3 cột (`repeat(3, 1fr)`), 6 ảnh danh thắng Việt Nam cao `180px` `object-fit: cover`, `overflow: hidden`, hiệu ứng `transform: scale(1.12)` và lớp phủ gradient đáy khi hover/focus, hỗ trợ điều hướng bàn phím bằng JS.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex23/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Lưới CSS Grid 3 cột (`repeat(3, 1fr)`) hiển thị 6 danh thắng Việt Nam.
+- Ảnh cao đồng đều `180px` với `object-fit: cover` và `overflow: hidden`.
+- Hiệu ứng phóng to `transform: scale(1.12)` kèm lớp phủ gradient đáy khi hover/focus.
+- Responsive (3 → 2 → 1 cột), Dark Mode và JS điều hướng phím mũi tên.
+
+## Cấu trúc thư mục
+
+```text
+ex23/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex23/` hoặc mở trực tiếp tệp `ex23/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex23/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex23/
 
 ## Ảnh chụp giao diện
+
 ![Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](../docs/ex23-preview.jpg)
