@@ -35,12 +35,12 @@ body {
     min-height: 100dvh;
     display: flex;
     justify-content: center;
-    align-items: center;
     padding: 32px 16px;
     transition: var(--transition-theme);
 }
 main.theme-page {
     width: 100%;
+    margin: auto 0;
     display: flex;
     justify-content: center;
 }
