@@ -108,6 +108,7 @@ a.plan-btn {
   background-color: var(--color-btn-bg);
   color: var(--color-heading);
   text-decoration: none;
+  touch-action: manipulation;
   font-size: 14.5px;
   font-weight: 600;
   transition: background-color 0.2s ease, transform 0.15s ease;
@@ -160,4 +161,3 @@ a.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offse
 @media (prefers-contrast: more) {
   a.plan-btn { outline-width: 3px; }
 }
-a.plan-btn { touch-action: manipulation; }
