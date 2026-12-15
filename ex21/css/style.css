@@ -1,4 +1,3 @@
-/* Centralized CSS custom properties for consistent theming */
 :root {
     --color-red-primary: #C62828;
     --color-red-dark: #8E0000;
@@ -11,21 +10,17 @@
     --color-menu-hover: rgba(255, 255, 255, 0.14);
     --shadow-ad: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
     background-color: var(--color-surface);
     color: var(--color-text);
     min-height: 100vh;
 }
-
-/* 4-region portal layout using CSS Grid Areas */
 div.portal-layout {
     display: grid;
     grid-template-columns: 200px 1fr 176px;
@@ -35,14 +30,11 @@ div.portal-layout {
         "menu main ads";
     min-height: 100vh;
 }
-
-/* Region 1: Banner */
 header.portal-banner {
     grid-area: banner;
     background-color: var(--color-red-primary);
     background-image:
-        linear-gradient(90deg, rgba(198, 40, 40, 0.92) 0%, rgba(198, 40, 40, 0.78) 55%, rgba(142, 0, 0, 0.72) 100%),
-        url("../images/Nen_banner.jpg");
+        linear-gradient(90deg, rgba(198, 40, 40, 0.92) 0%, rgba(198, 40, 40, 0.78) 55%, rgba(142, 0, 0, 0.72) 100%), url("../images/Nen_banner.jpg");
     background-size: cover;
     background-position: right center;
     color: #FFFFFF;
@@ -51,7 +43,6 @@ header.portal-banner {
     align-items: center;
     gap: 16px;
 }
-
 img.banner-logo {
     display: block;
     width: 48px;
@@ -61,29 +52,19 @@ img.banner-logo {
     flex-shrink: 0;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
 }
-
 h1.banner-title {
     font-size: 22px;
     font-weight: 700;
     letter-spacing: 0.2px;
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
-
-/* Region 2: Left vertical menu */
 nav.portal-menu {
     grid-area: menu;
     background: linear-gradient(180deg, var(--color-red-primary), var(--color-red-dark));
     padding: 10px 0;
 }
-
-ul.menu-list {
-    list-style: none;
-}
-
-ul.menu-list li {
-    border-bottom: 1px solid var(--color-menu-divider);
-}
-
+ul.menu-list { list-style: none; }
+ul.menu-list li { border-bottom: 1px solid var(--color-menu-divider); }
 a.menu-link {
     display: block;
     padding: 12px 16px;
@@ -93,28 +74,23 @@ a.menu-link {
     line-height: 1.45;
     transition: background-color 0.2s ease, padding-left 0.2s ease;
 }
-
 a.menu-link:hover,
 a.menu-link.is-active {
     background-color: var(--color-menu-hover);
     padding-left: 20px;
 }
-
-/* Region 3: Main content */
 main.portal-main {
     grid-area: main;
     background-color: var(--color-surface);
     padding: 24px 28px;
     min-width: 0;
 }
-
 h2.section-heading {
     color: var(--color-red-primary);
     font-size: 21px;
     font-weight: 700;
     margin-bottom: 14px;
 }
-
 ul.topic-bar {
     list-style: none;
     background-color: var(--color-topic-bg);
@@ -128,31 +104,25 @@ ul.topic-bar {
     font-size: 14px;
     font-weight: 500;
 }
-
 ul.topic-bar li::before {
     content: "• ";
     font-weight: 700;
 }
-
 article.exercise-preview {
     border: 1px solid var(--color-border);
     border-radius: 8px;
     padding: 20px 24px 28px;
     background-color: var(--color-surface);
 }
-
 p.preview-lead {
     font-size: 14.5px;
     margin-bottom: 18px;
 }
-
 div.preview-sample {
     text-align: center;
     font-size: 15px;
     line-height: 1.75;
 }
-
-/* Region 4: Right advertisement sidebar */
 aside.portal-ads {
     grid-area: ads;
     background-color: var(--color-surface);
@@ -163,7 +133,6 @@ aside.portal-ads {
     align-items: center;
     gap: 16px;
 }
-
 figure.ad-card {
     width: 100%;
     max-width: 144px;
@@ -172,24 +141,16 @@ figure.ad-card {
     box-shadow: var(--shadow-ad);
     transition: transform 0.25s ease;
 }
-
-figure.ad-card:hover {
-    transform: translateY(-3px);
-}
-
+figure.ad-card:hover { transform: translateY(-3px); }
 figure.ad-card img {
     display: block;
     width: 100%;
     height: auto;
 }
-
-/* Keyboard focus outline */
 a.menu-link:focus-visible {
     outline: 3px solid #ffe082;
     outline-offset: -3px;
 }
-
-/* Responsive mobile layout: collapse 4 Grid Areas into 1 column */
 @media (max-width: 860px) {
     div.portal-layout {
         grid-template-columns: 1fr;
@@ -200,39 +161,20 @@ a.menu-link:focus-visible {
             "main"
             "ads";
     }
-
-    header.portal-banner {
-        padding: 12px 16px;
-    }
-
-    h1.banner-title {
-        font-size: 18px;
-    }
-
-    nav.portal-menu {
-        padding: 0;
-    }
-
+    header.portal-banner { padding: 12px 16px; }
+    h1.banner-title { font-size: 18px; }
+    nav.portal-menu { padding: 0; }
     ul.menu-list {
         display: flex;
         flex-wrap: wrap;
     }
-
     ul.menu-list li {
         flex: 1 1 50%;
         border-bottom: 1px solid var(--color-menu-divider);
         border-right: 1px solid var(--color-menu-divider);
     }
-
-    a.menu-link:hover,
-    a.menu-link.is-active {
-        padding-left: 16px;
-    }
-
-    main.portal-main {
-        padding: 18px 16px;
-    }
-
+    a.menu-link:hover, a.menu-link.is-active { padding-left: 16px; }
+    main.portal-main { padding: 18px 16px; }
     aside.portal-ads {
         border-left: none;
         border-top: 1px solid var(--color-border);
@@ -242,8 +184,6 @@ a.menu-link:focus-visible {
         padding: 16px;
     }
 }
-
-/* Dark mode support */
 @media (prefers-color-scheme: dark) {
     :root {
         --color-surface: #0f172a;
@@ -253,47 +193,25 @@ a.menu-link:focus-visible {
         --color-topic-text: #fef3c7;
         --shadow-ad: 0 8px 20px rgba(0, 0, 0, 0.45);
     }
-
-    h2.section-heading {
-        color: #f87171;
-    }
-
-    article.exercise-preview {
-        background-color: #1e293b;
-    }
+    h2.section-heading { color: #f87171; }
+    article.exercise-preview { background-color: #1e293b; }
 }
-
-/* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
-    a.menu-link,
-    figure.ad-card {
-        transition: none;
-    }
+    a.menu-link, figure.ad-card { transition: none; }
 }
-
-/* Text selection highlight */
 ::selection {
   background-color: #C62828;
   color: #ffffff;
 }
-
-/* Print stylesheet optimization */
 @media print {
   body {
     background: #ffffff !important;
     color: #000000 !important;
   }
 }
-
-/* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
-    outline-width: 3px;
-  }
+  a, button { outline-width: 3px; }
 }
-
-/* Defensive typography and touch responsiveness */
 :root {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
