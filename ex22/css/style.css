@@ -1,7 +1,10 @@
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+:root {
     --color-bg: #ffffff;
     --color-text: #0f172a;
     --color-card: #f1f5f9;
