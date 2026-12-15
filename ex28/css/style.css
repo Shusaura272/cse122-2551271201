@@ -67,7 +67,6 @@
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
   button {
     outline-width: 3px;
   }
@@ -81,10 +80,6 @@
 }
 
 /* Eliminate 300ms tap delay on mobile touch devices */
-a,
-button,
-input,
-select,
-textarea {
+button {
   touch-action: manipulation;
 }
