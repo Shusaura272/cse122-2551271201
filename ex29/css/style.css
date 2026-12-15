@@ -88,3 +88,10 @@ select,
 textarea {
   touch-action: manipulation;
 }
+
+/* Align numeric columns and KPI figures cleanly */
+td,
+th,
+h3 {
+  font-variant-numeric: tabular-nums;
+}
