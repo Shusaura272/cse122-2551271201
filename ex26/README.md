@@ -1,16 +1,44 @@
 # Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)
 
-## Mục tiêu & Kỹ thuật chính
-Bootstrap `6.0.0-alpha.2`, `.club-card` rộng tối đa `720px`, `.form-field`, `<select class="form-control">`, `.radio` / `.check`, `data-bs-validate`, `btn-solid theme-*`, hộp kết quả `.alert.theme-success` và kiểm tra hợp lệ bằng `js/script.js`.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex26/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Bootstrap `6.0.0-alpha.2`, thẻ `.club-card` rộng tối đa `720px` căn giữa.
+- Dùng `.form-field`, `<select class="form-control">`, `input.radio`, `input.check` và `data-bs-validate`.
+- Nút `btn-solid theme-secondary` / `theme-success` và hộp kết quả `.alert.theme-success`.
+- Xử lý kiểm tra hợp lệ `checkValidity()` và in tóm tắt đăng ký bằng `js/script.js`.
+
+## Cấu trúc thư mục
+
+```text
+ex26/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex26/` hoặc mở trực tiếp tệp `ex26/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex26/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex26/
 
 ## Ảnh chụp giao diện
+
 ![Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)](../docs/ex26-preview.jpg)
