@@ -1,3 +1,9 @@
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
 /* Custom CSS complementing Bootstrap 6 Form components */
 .club-card {
     max-width: 720px;
@@ -80,9 +86,6 @@
 
 /* Defensive typography and touch responsiveness */
 :root {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
 }
 
 /* Eliminate 300ms tap delay on mobile touch devices */
