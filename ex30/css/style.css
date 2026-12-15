@@ -96,16 +96,11 @@
 
 /* Eliminate 300ms tap delay on mobile touch devices */
 a,
-button,
-input,
-select,
-textarea {
+button {
   touch-action: manipulation;
 }
 
 /* Align numeric columns and KPI figures cleanly */
-td,
-th,
 h3 {
   font-variant-numeric: tabular-nums;
 }
