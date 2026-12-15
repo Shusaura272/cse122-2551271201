@@ -67,6 +67,7 @@ button.toggle-switch {
     border-radius: 999px;
     background-color: var(--color-track);
     cursor: pointer;
+    touch-action: manipulation;
     flex-shrink: 0;
     transition: background-color 0.3s ease;
 }
@@ -173,4 +174,3 @@ button.toggle-switch:focus-visible {
 @media (prefers-contrast: more) {
   button.toggle-switch { outline-width: 3px; }
 }
-button.toggle-switch { touch-action: manipulation; }
