@@ -1,3 +1,9 @@
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
 /* ==========================================================================
    Exercise 29 - Student Results Table, Badges & Pagination with Bootstrap 6
    ========================================================================== */
@@ -74,9 +80,6 @@
 
 /* Defensive typography and touch responsiveness */
 :root {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
 }
 
 /* Eliminate 300ms tap delay on mobile touch devices */
