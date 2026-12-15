@@ -1,3 +1,9 @@
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
 /* Centralized CSS custom properties for consistent theming */
 :root {
     --color-page-bg: #fffdf7;
@@ -20,7 +26,7 @@ body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -196,7 +202,6 @@ article.culinary-article {
     :root {
         --color-page-bg: #111827;
         --color-surface: #1e293b;
-        --color-accent-orange: #fb923c;
         --color-accent-green: #4ade80;
         --color-aside-bg: #14291f;
         --color-text: #e2e8f0;
@@ -230,15 +235,11 @@ article.culinary-article {
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
-    outline-width: 3px;
+  aside.cuisine-sidebar {
+    border-width: 3px;
   }
 }
 
 /* Defensive typography and touch responsiveness */
 :root {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
 }
