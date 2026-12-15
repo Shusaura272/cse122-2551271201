@@ -1,5 +1,8 @@
 /* Centralized CSS custom properties for consistent theming */
 :root {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
     --color-page-bg: #f8fafc;
     --color-heading: #0f172a;
     --color-subtitle: #64748b;
@@ -19,7 +22,7 @@ body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
     background-color: var(--color-page-bg);
     color: var(--color-heading);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -35,6 +38,7 @@ main.gallery-page {
 div.gallery-container {
     width: 100%;
     max-width: 1040px;
+    animation: fadeInUp 0.55s ease-out both;
 }
 
 header.gallery-header {
@@ -114,9 +118,6 @@ figure.photo-tile:focus-visible {
     outline-offset: 3px;
 }
 
-div.gallery-container {
-    animation: fadeInUp 0.55s ease-out both;
-}
 
 @keyframes fadeInUp {
     from {
@@ -189,24 +190,12 @@ div.gallery-container {
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
-    outline-width: 3px;
+  figure.photo-tile {
+    outline: 2px solid currentColor;
   }
 }
 
-/* Defensive typography and touch responsiveness */
-:root {
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word;
-}
-
 /* Eliminate 300ms tap delay on mobile touch devices */
-a,
-button,
-input,
-select,
-textarea {
+figure.photo-tile {
   touch-action: manipulation;
 }
