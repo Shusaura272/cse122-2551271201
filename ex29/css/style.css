@@ -67,8 +67,7 @@
 
 /* High-contrast mode support */
 @media (prefers-contrast: more) {
-  a,
-  button {
+  a {
     outline-width: 3px;
   }
 }
@@ -81,17 +80,12 @@
 }
 
 /* Eliminate 300ms tap delay on mobile touch devices */
-a,
-button,
-input,
-select,
-textarea {
+a {
   touch-action: manipulation;
 }
 
 /* Align numeric columns and KPI figures cleanly */
 td,
-th,
-h3 {
+th {
   font-variant-numeric: tabular-nums;
 }
