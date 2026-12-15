@@ -157,7 +157,7 @@ a.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offse
 }
 ::selection { background-color: #4f46e5; color: #ffffff; }
 @media print {
- body { background: #ffffff !important; color: #000000 !important; }
+ body { background: #ffffff; color: #000000; }
 }
 @media (prefers-contrast: more) {
   a.plan-btn { outline-width: 3px; }
