@@ -170,8 +170,8 @@ button.toggle-switch:focus-visible {
 }
 @media print {
   body {
-    background: #ffffff !important;
-    color: #000000 !important;
+    background: #ffffff;
+    color: #000000;
   }
 }
 @media (prefers-contrast: more) {
