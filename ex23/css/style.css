@@ -1,8 +1,11 @@
-/* Centralized CSS custom properties for consistent theming */
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+/* Centralized CSS custom properties for consistent theming */
+:root {
     --color-page-bg: #f8fafc;
     --color-heading: #0f172a;
     --color-subtitle: #64748b;
