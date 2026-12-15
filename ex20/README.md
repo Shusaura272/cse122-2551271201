@@ -1,16 +1,45 @@
 # Bài 20: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter
 
-## Mục tiêu & Kỹ thuật chính
-13 hiệu ứng ảnh CSS3 (`filter`, `transform`) và SVG `<filter id="wave-filter">`, chữ ánh kim `background-clip: text`, khung tối `#1c2226`, ảnh `images/hoahong.gif`, nút trạng thái `.is-active` điều khiển bằng ES6 JavaScript.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex20/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- 13 nút hiệu ứng ảnh CSS3 (`filter`, `transform`, `mask-image`) và SVG `<filter id="wave-filter">`.
+- Chữ nghệ thuật ánh kim `Special For You` bằng `background-clip: text`.
+- Khung tối `#1c2226` bo góc `12px`, nút trạng thái `.is-active` xanh `#0d6efd`.
+- Điều khiển bằng ES6 JavaScript (`addEventListener`, hỗ trợ điều hướng bàn phím).
+
+## Cấu trúc thư mục
+
+```text
+ex20/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex20/` hoặc mở trực tiếp tệp `ex20/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex20/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex20/
 
 ## Ảnh chụp giao diện
+
 ![Bài 20: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter](../docs/ex20-preview.png)
