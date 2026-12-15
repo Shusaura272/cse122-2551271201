@@ -1,4 +1,7 @@
 :root {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
   --color-page-bg: #0d1117;
   --color-frame-bg: #1c2226;
   --color-frame-border: #2a323a;
@@ -15,7 +18,7 @@ body {
   font-family: "Segoe UI", Tahoma, Arial, sans-serif;
   background-color: var(--color-page-bg);
   color: var(--color-btn-text);
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -29,6 +32,7 @@ section.lab-container {
   flex-direction: column;
   align-items: center;
   gap: 24px;
+  animation: fadeInUp 0.55s ease-out both;
 }
 figure.preview-frame {
   width: 100%;
@@ -112,7 +116,6 @@ img.effect-wave { filter: url(#wave-filter); }
 img.effect-mask { filter: contrast(2.2) sepia(0.85) hue-rotate(175deg) saturate(2.4); }
 img.effect-alpha { filter: opacity(0.38); }
 button.effect-btn:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
-section.lab-container { animation: fadeInUp 0.55s ease-out both; }
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
@@ -139,6 +142,5 @@ section.lab-container { animation: fadeInUp 0.55s ease-out both; }
  body { background: #ffffff !important; color: #000000 !important; }
 }
 @media (prefers-contrast: more) {
- a, button { outline-width: 3px; }
+  button.effect-btn { outline-width: 3px; }
 }
-:root { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
