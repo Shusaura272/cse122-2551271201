@@ -1,8 +1,11 @@
-/* Custom CSS complementing Bootstrap 6 utilities */
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+/* Custom CSS complementing Bootstrap 6 utilities */
+:root {
     --card-image-height: 180px;
     --card-hover-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
 }
