@@ -24,10 +24,9 @@ body {
   min-height: 100dvh;
   display: flex;
   justify-content: center;
-  align-items: center;
   padding: 32px 16px;
 }
-main.lab-page { width: 100%; display: flex; justify-content: center; }
+main.lab-page { width: 100%; margin: auto 0; display: flex; justify-content: center; }
 section.lab-container {
   width: 100%;
   max-width: 780px;
@@ -135,7 +134,7 @@ button.effect-btn:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2p
   figcaption.metallic-caption { font-size: 21px; }
 }
 @media (prefers-color-scheme: dark) {
-  :root { --color-page-bg: #0b0f14; --color-frame-bg: #1c2226; }
+  :root { --color-page-bg: #0b0f14; }
 }
 @media (prefers-reduced-motion: reduce) {
   section.lab-container, img.preview-image, button.effect-btn { animation: none; transition: none; }
