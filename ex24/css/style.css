@@ -1,7 +1,10 @@
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+:root {
   --color-page-bg: #f5f7ff;
   --color-surface: #ffffff;
   --color-heading: #0f172a;
@@ -142,7 +145,6 @@ a.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offse
     --color-text: #cbd5e1;
     --color-muted: #94a3b8;
     --color-border: #334155;
-    --color-indigo: #4f46e5;
     --color-indigo-hover: #4f46e5;
     --color-badge-bg: rgba(99, 102, 241, 0.2);
     --color-btn-bg: #334155;
