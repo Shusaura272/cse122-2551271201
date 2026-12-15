@@ -28,12 +28,12 @@ body {
     min-height: 100dvh;
     display: flex;
     justify-content: center;
-    align-items: center;
     padding: 36px 20px;
 }
 
 main.gallery-page {
     width: 100%;
+    margin: auto 0;
     display: flex;
     justify-content: center;
 }
