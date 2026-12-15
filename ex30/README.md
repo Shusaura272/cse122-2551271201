@@ -1,16 +1,44 @@
 # Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
 
-## Mục tiêu & Kỹ thuật chính
-Bootstrap `6.0.0-alpha.2`, bố cục `.container-fluid > .row.g-0.min-vh-100`, Sidebar tối `230px` (`.bg-inverse`), 4 thẻ KPI `md:col-3` kèm thanh `.progress` `6px`, danh sách `.list-group-flush` và JS chuyển mục menu Sidebar.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex30/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Bootstrap `6.0.0-alpha.2`, khung toàn màn hình `.container-fluid > .row.g-0.min-vh-100`.
+- Sidebar cố định `230px` (`.bg-inverse`), menu dọc và khu vực chính `main.col.p-7`.
+- 4 thẻ KPI `md:col-3` kèm thanh tiến độ `.progress` cao `6px` có thuộc tính ARIA.
+- Khối Tiến độ theo chương dùng `.list-group-flush` và JS chuyển mục menu Sidebar.
+
+## Cấu trúc thư mục
+
+```text
+ex30/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex30/` hoặc mở trực tiếp tệp `ex30/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex30/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex30/
 
 ## Ảnh chụp giao diện
+
 ![Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)](../docs/ex30-preview.png)
