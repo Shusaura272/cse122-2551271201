@@ -1,7 +1,10 @@
-:root {
+html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
-  overflow-wrap: break-word; --color-red-primary: #C62828; --color-red-dark: #8E0000; --color-surface: #FFFFFF; --color-text: #1f2937; --color-border: #e5e7eb; --color-topic-bg: #ffe082; --color-topic-text: #1f2937; --color-menu-divider: rgba(255, 255, 255, 0.22); --color-menu-hover: rgba(255, 255, 255, 0.14); --shadow-ad: 0 6px 16px rgba(0, 0, 0, 0.12); }
+  overflow-wrap: break-word;
+}
+
+:root { --color-red-primary: #C62828; --color-red-dark: #8E0000; --color-surface: #FFFFFF; --color-text: #1f2937; --color-border: #e5e7eb; --color-topic-bg: #ffe082; --color-topic-text: #1f2937; --color-menu-divider: rgba(255, 255, 255, 0.22); --color-menu-hover: rgba(255, 255, 255, 0.14); --shadow-ad: 0 6px 16px rgba(0, 0, 0, 0.12); }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background-color: var(--color-surface); color: var(--color-text); min-height: 100dvh; }
 div.portal-layout { display: grid; grid-template-columns: 200px 1fr 176px; grid-template-rows: auto 1fr; grid-template-areas: "banner banner banner" "menu main ads"; min-height: 100dvh; }
