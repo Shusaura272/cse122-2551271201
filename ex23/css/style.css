@@ -70,6 +70,7 @@ figure.photo-tile {
     overflow: hidden;
     box-shadow: var(--shadow-tile);
     cursor: pointer;
+    touch-action: manipulation;
     transition: box-shadow 0.35s ease, transform 0.35s ease;
 }
 
@@ -193,9 +194,4 @@ figure.photo-tile:focus-visible {
   figure.photo-tile {
     outline: 2px solid currentColor;
   }
-}
-
-/* Eliminate 300ms tap delay on mobile touch devices */
-figure.photo-tile {
-  touch-action: manipulation;
 }
