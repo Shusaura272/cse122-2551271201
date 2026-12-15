@@ -1,16 +1,45 @@
 # Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
 
-## Mục tiêu & Kỹ thuật chính
-CSS `grid-template-areas` 4 vùng (`banner`, `menu`, `main`, `ads`), thanh menu gradient đỏ `#C62828 → #8E0000`, 4 ảnh tài nguyên (`LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif`, `Qcao02.gif`), Mobile 1 cột, Dark Mode và JS chuyển trạng thái menu.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex21/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Sử dụng `grid-template-areas` chia 4 vùng chuẩn: `banner`, `menu`, `main`, `ads`.
+- Menu dọc gradient đỏ `#C62828 → #8E0000`, thanh chủ đề nền vàng `#ffe082`.
+- 4 ảnh tài nguyên (`LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif`, `Qcao02.gif`).
+- Responsive thu gọn 1 cột trên mobile, Dark Mode và JS cập nhật mục menu đang chọn.
+
+## Cấu trúc thư mục
+
+```text
+ex21/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex21/` hoặc mở trực tiếp tệp `ex21/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex21/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex21/
 
 ## Ảnh chụp giao diện
+
 ![Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas](../docs/ex21-preview.jpg)
