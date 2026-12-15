@@ -1,16 +1,42 @@
 # Bài 29: Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
 
-## Mục tiêu & Kỹ thuật chính
-Bootstrap `6.0.0-alpha.2`, `.table-responsive`, `<thead data-bs-theme="dark">`, huy hiệu `.badge.theme-success` / `.badge.theme-warning` / `.badge-lg.theme-primary` và thanh `.pagination` tương tác bằng ES Module.
+Bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU).
 
-## Hướng dẫn chạy
-Mở `index.html` trực tiếp bằng trình duyệt hoặc chạy `npm start` ở thư mục gốc rồi truy cập `http://localhost:3000/ex29/`.
+## Mục tiêu & Đặc tả kỹ thuật
+
+- Bootstrap `6.0.0-alpha.2`, bảng dữ liệu `.table-responsive` với `table-striped table-hover`.
+- Đầu bảng tối `<thead data-bs-theme="dark">` và huy hiệu `.badge.theme-success` / `theme-warning`.
+- Huy hiệu học kỳ `.badge.badge-lg.theme-primary` trên thanh tiêu đề.
+- Thanh phân trang `.pagination` tương tác chuyển trạng thái `.active` bằng ES Module.
+
+## Cấu trúc thư mục
+
+```text
+ex29/
+├── index.html
+├── css/
+│   └── style.css
+└── README.md
+```
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/Shusaura272/cse122-2551271201.git
+cd cse122-2551271201
+npm start
+```
+
+Sau đó mở trình duyệt tại `http://localhost:3000/ex29/` hoặc mở trực tiếp tệp `ex29/index.html` bằng VS Code Live Server.
 
 ## Tác giả
+
 - **Họ và tên:** Vũ Minh Phương
 - **MSSV:** `2551271201`
 - **Email:** 2551271201@e.tlu.edu.vn
-- **Demo:** https://shusaura272.github.io/cse122-2551271201/ex29/
+- **Repository:** https://github.com/Shusaura272/cse122-2551271201
+- **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex29/
 
 ## Ảnh chụp giao diện
+
 ![Bài 29: Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)](../docs/ex29-preview.png)
