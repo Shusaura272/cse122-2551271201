@@ -42,3 +42,10 @@ Sau đó mở trình duyệt tại `http://localhost:3000/ex26/` hoặc mở tr�
 ## Ảnh chụp giao diện
 
 ![Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)](../docs/ex26-preview.jpg)
+
+## Kiểm thử & Xác minh
+
+- [x] Giao diện khớp đặc tả màu sắc, bố cục và kích thước của đề bài.
+- [x] Responsive ổn định trên màn hình di động (`375px`), không tràn ngang.
+- [x] Hỗ trợ Dark Mode (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
+- [x] Đầy đủ thẻ ngữ nghĩa (`<h1>`, ARIA, `alt`), sạch lỗi cú pháp CSS/JS.
