@@ -21,20 +21,20 @@ body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
 }
 
-main.company-page {
+.company-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.company-card {
+.company-card {
     width: 820px;
     max-width: 100%;
     background-color: var(--color-surface);
@@ -45,29 +45,29 @@ article.company-card {
     animation: fadeInUp 0.6s ease-out both;
 }
 
-article.company-card:hover {
+.company-card:hover {
     box-shadow: var(--shadow-card-hover);
 }
 
-header.company-header {
+.company-header {
     text-align: center;
     margin-bottom: 24px;
 }
 
-header.company-header h1 {
+.company-header h1 {
     color: var(--color-primary);
     font-size: 32px;
     font-weight: bold;
     letter-spacing: 0.4px;
 }
 
-section.two-col-layout {
+.two-col-layout {
     display: flex;
     align-items: flex-start;
     gap: 36px;
 }
 
-figure.photo-col {
+.photo-col {
     flex: 0 0 220px;
     display: flex;
     justify-content: center;
@@ -76,7 +76,7 @@ figure.photo-col {
     overflow: hidden;
 }
 
-figure.photo-col img {
+.photo-col img {
     display: block;
     width: 100%;
     height: auto;
@@ -84,16 +84,16 @@ figure.photo-col img {
     transition: transform 0.35s ease;
 }
 
-figure.photo-col:hover img {
+.photo-col:hover img {
     transform: scale(1.04);
 }
 
-div.info-col {
+.info-col {
     flex: 1;
     min-width: 0;
 }
 
-h2.section-badge {
+.section-badge {
     display: block;
     background-color: var(--color-badge-bg);
     color: var(--color-text);
@@ -104,38 +104,38 @@ h2.section-badge {
     border-radius: 3px;
 }
 
-div.info-col ul {
+.info-col ul {
     margin-left: 26px;
     margin-bottom: 20px;
     font-size: 18px;
     line-height: 1.75;
 }
 
-div.info-col li {
+.info-col li {
     margin-bottom: 4px;
 }
 
-ul.list-square {
+.list-square {
     list-style-type: square;
 }
 
-ul.list-circle {
+.list-circle {
     list-style-type: circle;
 }
 
-footer.company-footer {
+.company-footer {
     margin-top: 18px;
     text-align: center;
 }
 
-footer.company-footer a.copyright-link {
+.company-footer .copyright-link {
     color: var(--color-link);
     text-decoration: underline;
     font-size: 17px;
     transition: color 0.25s ease;
 }
 
-footer.company-footer a.copyright-link:hover {
+.company-footer .copyright-link:hover {
     color: var(--color-link-hover);
 }
 
@@ -155,31 +155,31 @@ footer.company-footer a.copyright-link:hover {
         padding: 20px 12px;
     }
 
-    article.company-card {
+    .company-card {
         padding: 24px 20px 28px;
     }
 
-    header.company-header h1 {
+    .company-header h1 {
         font-size: 25px;
         margin-bottom: 18px;
     }
 
-    section.two-col-layout {
+    .two-col-layout {
         flex-direction: column;
         align-items: center;
         gap: 20px;
     }
 
-    figure.photo-col {
+    .photo-col {
         flex: 0 0 auto;
         width: 180px;
     }
 
-    div.info-col {
+    .info-col {
         width: 100%;
     }
 
-    div.info-col ul {
+    .info-col ul {
         font-size: 16.5px;
     }
 }
@@ -197,9 +197,9 @@ footer.company-footer a.copyright-link:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    article.company-card,
-    figure.photo-col img,
-    footer.company-footer a.copyright-link {
+    .company-card,
+    .photo-col img,
+    .company-footer .copyright-link {
         animation: none;
         transition: none;
     }
