@@ -20,7 +20,7 @@ body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -36,44 +36,44 @@ body {
     white-space: nowrap;
 }
 
-main.menu-page {
+.menu-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.menu-card {
+.menu-card {
     width: 900px;
     max-width: 100%;
     animation: fadeInUp 0.6s ease-out both;
 }
 
-header.menu-header {
+.menu-header {
     text-align: center;
     margin-bottom: 24px;
 }
 
-header.menu-header h1 {
+.menu-header h1 {
     color: var(--color-primary);
     font-size: 34px;
     font-weight: bold;
     letter-spacing: 0.4px;
 }
 
-section.two-col-layout {
+.two-col-layout {
     display: flex;
     align-items: flex-start;
     gap: 32px;
 }
 
-figure.photo-col {
+.photo-col {
     flex: 0 0 210px;
     border-radius: 12px;
     overflow: hidden;
     margin-top: 12px;
 }
 
-figure.photo-col img {
+.photo-col img {
     display: block;
     width: 100%;
     height: auto;
@@ -81,11 +81,11 @@ figure.photo-col img {
     transition: transform 0.35s ease;
 }
 
-figure.photo-col:hover img {
+.photo-col:hover img {
     transform: scale(1.04);
 }
 
-div.table-col {
+.table-col {
     flex: 1;
     min-width: 0;
 }
@@ -156,24 +156,24 @@ table.dish-table tbody tr:last-child td {
         padding: 24px 12px;
     }
 
-    header.menu-header h1 {
+    .menu-header h1 {
         font-size: 27px;
         margin-bottom: 18px;
     }
 
-    section.two-col-layout {
+    .two-col-layout {
         flex-direction: column;
         align-items: center;
         gap: 20px;
     }
 
-    figure.photo-col {
+    .photo-col {
         flex: 0 0 auto;
         width: 170px;
         margin-top: 0;
     }
 
-    div.table-col {
+    .table-col {
         width: 100%;
     }
 
@@ -202,8 +202,8 @@ table.dish-table tbody tr:last-child td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    article.menu-card,
-    figure.photo-col img,
+    .menu-card,
+    .photo-col img,
     table.dish-table tbody tr {
         animation: none;
         transition: none;
