@@ -19,20 +19,20 @@
 body {
     font-family: "Times New Roman", Cambria, serif;
     background: linear-gradient(180deg, var(--color-sky), var(--color-ocean));
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
 }
 
-main.heritage-page {
+.heritage-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.heritage-article {
+.heritage-article {
     width: 860px;
     max-width: 100%;
     background-color: var(--color-card-bg);
@@ -43,22 +43,22 @@ article.heritage-article {
     animation: fadeInUp 0.6s ease-out both;
 }
 
-article.heritage-article:hover {
+.heritage-article:hover {
     box-shadow: var(--shadow-card-hover);
 }
 
-header.heritage-header {
+.heritage-header {
     margin-bottom: 20px;
 }
 
-header.heritage-header h1 {
+.heritage-header h1 {
     text-align: center;
     color: var(--color-deep-blue);
     font-size: 30px;
     font-weight: bold;
 }
 
-p.lead-box {
+.lead-box {
     background-color: var(--color-deep-blue);
     color: var(--color-white);
     font-style: italic;
@@ -69,13 +69,13 @@ p.lead-box {
     margin-bottom: 22px;
 }
 
-section.heritage-body::after {
+.heritage-body::after {
     content: "";
     display: block;
     clear: both;
 }
 
-figure.heritage-figure {
+.heritage-figure {
     float: right;
     width: 320px;
     margin: 2px 0 14px 22px;
@@ -85,22 +85,22 @@ figure.heritage-figure {
     transition: box-shadow 0.3s ease;
 }
 
-figure.heritage-figure:hover {
+.heritage-figure:hover {
     box-shadow: 0 10px 24px rgba(4, 40, 62, 0.42);
 }
 
-figure.heritage-figure img {
+.heritage-figure img {
     display: block;
     width: 100%;
     height: auto;
     transition: transform 0.35s ease;
 }
 
-figure.heritage-figure:hover img {
+.heritage-figure:hover img {
     transform: scale(1.04);
 }
 
-section.heritage-body p {
+.heritage-body p {
     text-align: justify;
     font-size: 18px;
     line-height: 1.75;
@@ -108,11 +108,11 @@ section.heritage-body p {
     margin-bottom: 16px;
 }
 
-section.heritage-body p:last-of-type {
+.heritage-body p:last-of-type {
     margin-bottom: 0;
 }
 
-section.heritage-body p::first-letter {
+.heritage-body p::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
@@ -133,21 +133,21 @@ section.heritage-body p::first-letter {
 }
 
 @media (max-width: 760px) {
-    article.heritage-article {
+    .heritage-article {
         padding: 24px 22px 28px;
     }
 
-    header.heritage-header h1 {
+    .heritage-header h1 {
         font-size: 25px;
     }
 
-    figure.heritage-figure {
+    .heritage-figure {
         width: 250px;
         margin: 2px 0 12px 16px;
     }
 
-    p.lead-box,
-    section.heritage-body p {
+    .lead-box,
+    .heritage-body p {
         font-size: 16.5px;
     }
 }
@@ -157,23 +157,23 @@ section.heritage-body p::first-letter {
         padding: 20px 12px;
     }
 
-    article.heritage-article {
+    .heritage-article {
         padding: 20px 16px 24px;
     }
 
-    header.heritage-header h1 {
+    .heritage-header h1 {
         font-size: 21px;
     }
 
-    figure.heritage-figure {
+    .heritage-figure {
         float: none;
         width: 100%;
         max-width: 360px;
         margin: 0 auto 18px;
     }
 
-    p.lead-box,
-    section.heritage-body p {
+    .lead-box,
+    .heritage-body p {
         font-size: 16px;
     }
 }
@@ -187,15 +187,15 @@ section.heritage-body p::first-letter {
         --color-body-text: #e2e8f0;
     }
 
-    p.lead-box {
+    .lead-box {
         background-color: #0c4a6e;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    article.heritage-article,
-    figure.heritage-figure,
-    figure.heritage-figure img {
+    .heritage-article,
+    .heritage-figure,
+    .heritage-figure img {
         animation: none;
         transition: none;
     }
