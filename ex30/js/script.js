@@ -11,7 +11,7 @@ const activateLink = (selectedLink) => {
     activeClasses.forEach((cls) => link.classList.toggle(cls, isCurrent));
     inactiveClasses.forEach((cls) => link.classList.toggle(cls, !isCurrent));
     if (isCurrent) {
-      link.setAttribute('aria-current', 'page');
+      link.setAttribute('aria-current', 'location');
     } else {
       link.removeAttribute('aria-current');
     }
@@ -20,7 +20,6 @@ const activateLink = (selectedLink) => {
 
 sidebarLinks.forEach((link) => {
   link.addEventListener('click', (event) => {
-    event.preventDefault();
     activateLink(link);
   });
 });
