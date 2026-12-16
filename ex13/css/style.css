@@ -20,29 +20,30 @@
 body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
 }
 
-main.clock-page {
+.clock-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.clock-container {
+.clock-container {
     width: 100%;
     max-width: 620px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 28px;
+  animation: fadeInUp 0.55s ease-out both;
 }
 
-section.clock-display {
+.clock-display {
     width: 100%;
     background-color: var(--color-clock-bg);
     border-radius: var(--radius-frame);
@@ -54,7 +55,7 @@ section.clock-display {
     box-shadow: var(--shadow-clock);
 }
 
-section.clock-display img {
+.clock-display img {
     display: block;
     width: var(--digit-width);
     height: var(--digit-height);
@@ -63,11 +64,11 @@ section.clock-display img {
     user-select: none;
 }
 
-section.clock-display img.clock-colon {
+.clock-display .clock-colon {
     width: 44px;
 }
 
-section.greeting-card {
+.greeting-card {
     width: 86%;
     max-width: 520px;
     background-color: var(--color-card-bg);
@@ -77,7 +78,7 @@ section.greeting-card {
     box-shadow: var(--shadow-card);
 }
 
-p.greeting-text {
+.greeting-text {
     color: var(--color-greeting);
     font-size: 42px;
     font-weight: normal;
@@ -85,12 +86,8 @@ p.greeting-text {
     letter-spacing: 0.4px;
 }
 
-/* Entrance and blinking colon animations */
-article.clock-container {
-    animation: fadeInUp 0.55s ease-out both;
-}
 
-img.clock-colon {
+.clock-colon {
     animation: colonBlink 1s steps(2, start) infinite;
 }
 
@@ -121,21 +118,21 @@ img.clock-colon {
         --digit-height: 63px;
     }
 
-    section.clock-display {
+    .clock-display {
         padding: 20px 14px;
         gap: 4px;
     }
 
-    section.clock-display img.clock-colon {
+    .clock-display .clock-colon {
         width: 32px;
     }
 
-    section.greeting-card {
+    .greeting-card {
         width: 92%;
         padding: 16px 20px;
     }
 
-    p.greeting-text {
+    .greeting-text {
         font-size: 32px;
     }
 }
@@ -150,16 +147,16 @@ img.clock-colon {
         padding: 20px 10px;
     }
 
-    section.clock-display {
+    .clock-display {
         padding: 16px 10px;
         gap: 2px;
     }
 
-    section.clock-display img.clock-colon {
+    .clock-display .clock-colon {
         width: 24px;
     }
 
-    p.greeting-text {
+    .greeting-text {
         font-size: 26px;
     }
 }
@@ -174,15 +171,16 @@ img.clock-colon {
         --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
 
-    section.clock-display {
+    .clock-display {
         border: 1px solid #1e293b;
     }
 }
 
 /* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
-    article.clock-container,
-    img.clock-colon {
+    .clock-container,
+    .clock-colon {
         animation: none;
     }
 }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
