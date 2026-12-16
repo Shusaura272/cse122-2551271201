@@ -1,257 +1,177 @@
 /* Centralized CSS custom properties */
 :root {
-    --color-primary: #0f766e;
-    --color-primary-dark: #0d625b;
-    --color-secondary-bg: #e2e8f0;
-    --color-secondary-hover: #cbd5e1;
-    --color-label: #334155;
-    --color-border: #cbd5e1;
-    --color-surface: #FFFFFF;
-    --color-page-bg: #F1F5F9;
-    --color-text: #0f172a;
-    --shadow-card: 0 14px 36px rgba(15, 23, 42, 0.12);
-    --shadow-card-hover: 0 18px 44px rgba(15, 118, 110, 0.16);
+  --color-primary: #0f766e;
+  --color-primary-dark: #0d625b;
+  --color-secondary-bg: #e2e8f0;
+  --color-secondary-hover: #cbd5e1;
+  --color-label: #334155;
+  --color-border: #cbd5e1;
+  --color-surface: #FFFFFF;
+  --color-page-bg: #F1F5F9;
+  --color-text: #0f172a;
+  --shadow-card: 0 14px 36px rgba(15, 23, 42, 0.12);
+  --shadow-card-hover: 0 18px 44px rgba(15, 118, 110, 0.16);
 }
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
 body {
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    background-color: var(--color-page-bg);
-    color: var(--color-text);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 32px 16px;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
 }
-
-main.contact-page {
-    width: 100%;
-    display: flex;
-    justify-content: center;
+.contact-page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
-
-article.contact-card {
-    width: 780px;
-    max-width: 100%;
-    background-color: var(--color-surface);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: var(--shadow-card);
-    transition: box-shadow 0.3s ease;
-    animation: fadeInUp 0.6s ease-out both;
+.contact-card {
+  width: 780px;
+  max-width: 100%;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.3s ease;
+  animation: fadeInUp 0.6s ease-out both;
 }
-
-article.contact-card:hover {
-    box-shadow: var(--shadow-card-hover);
+.contact-card:hover { box-shadow: var(--shadow-card-hover); }
+.form-header {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  padding: 24px 30px;
 }
-
-header.form-header {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-    padding: 24px 30px;
+.form-header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 6px;
 }
-
-header.form-header h1 {
-    font-size: 24px;
-    font-weight: bold;
-    margin-bottom: 6px;
+.form-header p { font-size: 14px; opacity: 0.92; }
+.contact-form {
+  padding: 26px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
-
-header.form-header p {
-    font-size: 14px;
-    opacity: 0.92;
-}
-
-form.contact-form {
-    padding: 26px 30px 30px;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-}
-
 .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
 }
-
 fieldset.two-col-grid {
-    border: none;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px 20px;
+  border: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 20px;
 }
-
-p.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
-
-p.form-group label {
-    color: var(--color-label);
-    font-size: 13.5px;
-    font-weight: bold;
+.form-group label {
+  color: var(--color-label);
+  font-size: 13.5px;
+  font-weight: bold;
 }
-
-p.form-group input,
-p.form-group select,
-p.form-group textarea {
-    width: 100%;
-    font-family: inherit;
-    font-size: 14.5px;
-    color: var(--color-text);
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 6px;
-    padding: 10px 12px;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
-
-p.form-group textarea {
-    resize: vertical;
-    line-height: 1.6;
+.form-group textarea { resize: vertical; line-height: 1.6; }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
 }
-
-p.form-group input:focus,
-p.form-group select:focus,
-p.form-group textarea:focus {
-    outline: none;
-    border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
-}
-
 label.consent-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 14px;
-    color: var(--color-label);
-    cursor: pointer;
-    user-select: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-label);
+  cursor: pointer;
+  user-select: none;
 }
-
 label.consent-label input[type="checkbox"] {
-    width: 17px;
-    height: 17px;
-    accent-color: var(--color-primary);
-    cursor: pointer;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
 }
-
-div.form-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 4px;
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
 }
-
-button.btn {
-    font-family: inherit;
-    font-size: 14.5px;
-    font-weight: 600;
-    padding: 10px 24px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease;
+.btn {
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
-
-button.btn-primary {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-button.btn-primary:hover {
-    background-color: var(--color-primary-dark);
-    transform: translateY(-1px);
-}
-
-button.btn-secondary {
-    background-color: var(--color-secondary-bg);
-    color: var(--color-label);
-}
-
-button.btn-secondary:hover {
-    background-color: var(--color-secondary-hover);
-    transform: translateY(-1px);
-}
-
+.btn-primary { background-color: var(--color-primary); color: #FFFFFF; }
+.btn-primary:hover { background-color: var(--color-primary-dark); transform: translateY(-1px); }
+.btn-secondary { background-color: var(--color-secondary-bg); color: var(--color-label); }
+.btn-secondary:hover { background-color: var(--color-secondary-hover); transform: translateY(-1px); }
 @keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
-
 @media (max-width: 600px) {
-    body {
-        padding: 18px 10px;
-    }
-
-    header.form-header {
-        padding: 20px 18px;
-    }
-
-    header.form-header h1 {
-        font-size: 20px;
-    }
-
-    form.contact-form {
-        padding: 20px 18px 24px;
-    }
-
-    fieldset.two-col-grid {
-        grid-template-columns: 1fr;
-    }
-
-    div.form-actions {
-        flex-direction: column;
-    }
-
-    button.btn {
-        width: 100%;
-    }
+  body { padding: 18px 10px; }
+  .form-header { padding: 20px 18px; }
+  .form-header h1 { font-size: 20px; }
+  .contact-form { padding: 20px 18px 24px; }
+  fieldset.two-col-grid { grid-template-columns: 1fr; }
+  .form-actions { flex-direction: column; }
+  .btn { width: 100%; }
 }
-
 @media (prefers-color-scheme: dark) {
-    :root {
-        --color-page-bg: #0f172a;
-        --color-surface: #1e293b;
-        --color-text: #f1f5f9;
-        --color-label: #cbd5e1;
-        --color-border: #475569;
-        --color-secondary-bg: #334155;
-        --color-secondary-hover: #475569;
-        --color-primary: #14b8a6;
-        --color-primary-dark: #0d9488;
-    }
-
-    header.form-header,
-    button.btn-primary {
-        background-color: #0f766e;
-    }
+  :root {
+      --color-page-bg: #0f172a;
+      --color-surface: #1e293b;
+      --color-text: #f1f5f9;
+      --color-label: #cbd5e1;
+      --color-border: #475569;
+      --color-secondary-bg: #334155;
+      --color-secondary-hover: #475569;
+      --color-primary: #14b8a6;
+      --color-primary-dark: #0d9488;
+  }
+  .form-header,
+  .btn-primary { background-color: #0f766e; }
 }
-
 @media (prefers-reduced-motion: reduce) {
-    article.contact-card,
-    p.form-group input,
-    p.form-group select,
-    p.form-group textarea,
-    button.btn {
-        animation: none;
-        transition: none;
-    }
+  .contact-card,
+  .form-group input,
+  .form-group select,
+  .form-group textarea,
+  .btn { animation: none; transition: none; }
 }
