@@ -26,29 +26,30 @@
 body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
     background-color: var(--color-page-bg);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 28px 16px;
 }
 
-main.calculator-page {
+.calculator-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-section.calculator {
+.calculator {
     width: 320px;
     max-width: 100%;
     background-color: var(--color-shell-bg);
     border-radius: 16px;
     padding: 18px;
     box-shadow: var(--shadow-shell);
+  animation: fadeInUp 0.5s ease-out both;
 }
 
-div.display {
+.display {
     background-color: var(--color-screen-bg);
     color: var(--color-screen-text);
     font-family: "Consolas", "Courier New", monospace;
@@ -63,7 +64,7 @@ div.display {
     overflow: hidden;
 }
 
-div.expression {
+.expression {
     font-size: 14px;
     line-height: 1.4;
     color: var(--color-screen-sub);
@@ -73,7 +74,7 @@ div.expression {
     scrollbar-width: none;
 }
 
-div.expression::-webkit-scrollbar {
+.expression::-webkit-scrollbar {
     display: none;
 }
 
@@ -97,13 +98,13 @@ output.result.is-error {
     color: #fca5a5;
 }
 
-div.keypad {
+.keypad {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
 }
 
-button.key {
+.key {
     height: 52px;
     border: none;
     border-radius: 9px;
@@ -116,56 +117,53 @@ button.key {
     transition: background-color 0.15s ease, transform 0.1s ease, filter 0.15s ease;
 }
 
-button.key:active {
+.key:active {
     transform: scale(0.96);
 }
 
-button.key--number {
+.key--number {
     background-color: var(--color-key-number-bg);
     color: var(--color-key-number-text);
 }
 
-button.key--number:hover {
+.key--number:hover {
     background-color: var(--color-key-number-hover);
 }
 
-button.key--zero {
+.key--zero {
     grid-column: span 2;
 }
 
-button.key--operator {
+.key--operator {
     background-color: var(--color-key-op-bg);
 }
 
-button.key--operator:hover {
+.key--operator:hover {
     background-color: var(--color-key-op-hover);
 }
 
-button.key--clear {
+.key--clear {
     background-color: var(--color-key-clear-bg);
 }
 
-button.key--clear:hover {
+.key--clear:hover {
     background-color: var(--color-key-clear-hover);
 }
 
-button.key--equals {
+.key--equals {
     background-color: var(--color-key-equals-bg);
 }
 
-button.key--equals:hover {
+.key--equals:hover {
     background-color: var(--color-key-equals-hover);
 }
 
 /* Keyboard focus accessibility and entrance animation */
-button.key:focus-visible {
+.key:focus-visible {
     outline: 3px solid var(--color-screen-text);
     outline-offset: 2px;
 }
 
-section.calculator {
-    animation: fadeInUp 0.5s ease-out both;
-}
 
 @keyframes fadeInUp {
     from {
@@ -184,15 +182,15 @@ section.calculator {
         padding: 16px 10px;
     }
 
-    section.calculator {
+    .calculator {
         padding: 14px;
     }
 
-    div.keypad {
+    .keypad {
         gap: 8px;
     }
 
-    button.key {
+    .key {
         height: 46px;
         font-size: 16px;
     }
@@ -209,16 +207,17 @@ section.calculator {
         --shadow-shell: 0 24px 56px rgba(0, 0, 0, 0.72);
     }
 
-    section.calculator {
+    .calculator {
         border: 1px solid #1f2937;
     }
 }
 
 /* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
-    section.calculator,
-    button.key {
+    .calculator,
+    .key {
         animation: none;
         transition: none;
     }
 }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
