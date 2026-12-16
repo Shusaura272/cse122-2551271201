@@ -19,20 +19,20 @@ body {
     font-family: "Times New Roman", Cambria, serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
 }
 
-main.city-page {
+.city-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.city-article {
+.city-article {
     width: 880px;
     max-width: 100%;
     background-color: var(--color-surface);
@@ -43,16 +43,16 @@ article.city-article {
     animation: fadeInUp 0.6s ease-out both;
 }
 
-article.city-article:hover {
+.city-article:hover {
     box-shadow: var(--shadow-card-hover);
 }
 
-header.city-header {
+.city-header {
     text-align: center;
     margin-bottom: 20px;
 }
 
-header.city-header h1 {
+.city-header h1 {
     color: var(--color-primary);
     font-size: 32px;
     font-weight: bold;
@@ -61,14 +61,14 @@ header.city-header h1 {
     letter-spacing: 0.6px;
 }
 
-header.city-header span.city-subtitle {
+.city-header .city-subtitle {
     display: block;
     font-size: 20px;
     letter-spacing: 0.5px;
     margin-top: 2px;
 }
 
-figure.city-banner {
+.city-banner {
     width: 100%;
     margin: 0 auto 22px;
     border-radius: 8px;
@@ -76,7 +76,7 @@ figure.city-banner {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
 }
 
-figure.city-banner img {
+.city-banner img {
     display: block;
     width: 100%;
     max-height: 280px;
@@ -84,18 +84,18 @@ figure.city-banner img {
     transition: transform 0.4s ease;
 }
 
-figure.city-banner:hover img {
+.city-banner:hover img {
     transform: scale(1.02);
 }
 
-p.city-paragraph {
+.city-paragraph {
     text-align: justify;
     font-size: 18px;
     line-height: 1.75;
     color: var(--color-text);
 }
 
-p.city-paragraph::first-letter {
+.city-paragraph::first-letter {
     float: left;
     font-size: 3.4em;
     font-weight: bold;
@@ -104,18 +104,18 @@ p.city-paragraph::first-letter {
     padding: 6px 8px 0 0;
 }
 
-p.city-paragraph::after {
+.city-paragraph::after {
     content: "";
     display: block;
     clear: both;
 }
 
-section.city-content strong {
+.city-content strong {
     font-weight: bold;
     color: var(--color-text);
 }
 
-h2.section-bar {
+.section-bar {
     background-color: var(--color-primary);
     color: #FFFFFF;
     text-align: right;
@@ -138,19 +138,19 @@ h2.section-bar {
 }
 
 @media (max-width: 720px) {
-    article.city-article {
+    .city-article {
         padding: 24px 22px 28px;
     }
 
-    header.city-header h1 {
+    .city-header h1 {
         font-size: 27px;
     }
 
-    header.city-header span.city-subtitle {
+    .city-header .city-subtitle {
         font-size: 18px;
     }
 
-    p.city-paragraph {
+    .city-paragraph {
         font-size: 16.5px;
     }
 }
@@ -160,28 +160,28 @@ h2.section-bar {
         padding: 18px 10px;
     }
 
-    article.city-article {
+    .city-article {
         padding: 18px 16px 22px;
     }
 
-    header.city-header h1 {
+    .city-header h1 {
         font-size: 23px;
     }
 
-    header.city-header span.city-subtitle {
+    .city-header .city-subtitle {
         font-size: 16px;
     }
 
-    figure.city-banner img {
+    .city-banner img {
         max-height: 220px;
     }
 
-    p.city-paragraph {
+    .city-paragraph {
         font-size: 15.5px;
         line-height: 1.7;
     }
 
-    h2.section-bar {
+    .section-bar {
         font-size: 15px;
         padding: 6px 12px;
     }
@@ -198,8 +198,8 @@ h2.section-bar {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    article.city-article,
-    figure.city-banner img {
+    .city-article,
+    .city-banner img {
         animation: none;
         transition: none;
     }
