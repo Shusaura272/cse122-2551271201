@@ -42,3 +42,10 @@ Sau đó mở trình duyệt tại `http://localhost:3000/ex22/` hoặc mở tr�
 ## Ảnh chụp giao diện
 
 ![Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS](../docs/ex22-preview.png)
+
+## Kiểm thử & Xác minh
+
+- [x] Giao diện khớp đặc tả màu sắc, bố cục và kích thước của đề bài.
+- [x] Responsive ổn định trên màn hình di động (`375px`), không tràn ngang.
+- [x] Hỗ trợ Dark Mode (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
+- [x] Đầy đủ thẻ ngữ nghĩa (`<h1>`, ARIA, `alt`), sạch lỗi cú pháp CSS/JS.
