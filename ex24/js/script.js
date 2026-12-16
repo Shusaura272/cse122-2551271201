@@ -14,7 +14,6 @@ const selectPlan = (selectedBtn) => {
 
 planButtons.forEach((btn) => {
   btn.addEventListener('click', (event) => {
-    event.preventDefault();
     selectPlan(btn);
   });
 });

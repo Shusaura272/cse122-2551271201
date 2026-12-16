@@ -29,23 +29,27 @@ body {
   justify-content: center;
   padding: 40px 20px;
 }
-main.pricing-page { width: 100%; margin: auto 0; display: flex; justify-content: center; }
-div.pricing-container { width: 100%; max-width: 980px; animation: fadeInUp 0.55s ease-out both; }
-header.pricing-header { text-align: center; margin-bottom: 36px; }
-header.pricing-header h1 {
+.pricing-page { width: 100%; margin: auto 0; display: flex; justify-content: center; }
+.pricing-container {
+  width: 100%;
+  max-width: 980px;
+  animation: fadeInUp 0.55s ease-out both;
+}
+.pricing-header { text-align: center; margin-bottom: 36px; }
+.pricing-header h1 {
   font-size: 30px;
   font-weight: 700;
   color: var(--color-heading);
   margin-bottom: 8px;
 }
-p.pricing-subtitle { font-size: 14.5px; color: var(--color-muted); }
-section.pricing-grid {
+.pricing-subtitle { font-size: 14.5px; color: var(--color-muted); }
+.pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
   align-items: stretch;
 }
-article.plan {
+.plan {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: 14px;
@@ -57,10 +61,14 @@ article.plan {
   box-shadow: var(--shadow-card);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-article.plan:hover { transform: translateY(-4px); }
-article.plan.hot { border: 2px solid var(--color-indigo); transform: translateY(-10px); box-shadow: var(--shadow-hot); }
-article.plan.hot:hover { transform: translateY(-14px); }
-span.plan-badge {
+.plan:hover { transform: translateY(-4px); }
+.plan.hot {
+  border: 2px solid var(--color-indigo);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hot);
+}
+.plan.hot:hover { transform: translateY(-14px); }
+.plan-badge {
   display: inline-block;
   background-color: var(--color-badge-bg);
   color: var(--color-indigo);
@@ -71,27 +79,27 @@ span.plan-badge {
   border-radius: 999px;
   margin-bottom: 12px;
 }
-h2.plan-name {
+.plan-name {
   font-size: 18px;
   font-weight: 700;
   color: var(--color-heading);
   margin-bottom: 8px;
 }
-p.plan-price {
+.plan-price {
   display: flex;
   align-items: baseline;
   justify-content: center;
   gap: 4px;
   margin-bottom: 20px;
 }
-strong.price-amount {
+.price-amount {
   font-size: 36px;
   font-weight: 800;
   color: var(--color-heading);
   line-height: 1.1;
 }
-span.price-unit { font-size: 13.5px; color: var(--color-muted); }
-ul.plan-features {
+.price-unit { font-size: 13.5px; color: var(--color-muted); }
+.plan-features {
   list-style: none;
   flex: 1;
   width: 100%;
@@ -102,7 +110,7 @@ ul.plan-features {
   font-size: 14px;
   color: var(--color-text);
 }
-a.plan-btn {
+.plan-btn {
   display: block;
   width: 100%;
   padding: 11px 16px;
@@ -115,26 +123,26 @@ a.plan-btn {
   font-weight: 600;
   transition: background-color 0.2s ease, transform 0.15s ease;
 }
-a.plan-btn:hover { background-color: var(--color-btn-hover); }
-a.plan-btn:active { transform: scale(0.98); }
-a.plan-btn--primary { background-color: var(--color-indigo); color: #ffffff; }
-a.plan-btn--primary:hover { background-color: var(--color-indigo-hover); }
-a.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offset: 2px; }
+.plan-btn:hover { background-color: var(--color-btn-hover); }
+.plan-btn:active { transform: scale(0.98); }
+.plan-btn--primary { background-color: var(--color-indigo); color: #ffffff; }
+.plan-btn--primary:hover { background-color: var(--color-indigo-hover); }
+.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offset: 2px; }
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
 }
 @media (max-width: 768px) {
   body { padding: 24px 14px; }
-  header.pricing-header { margin-bottom: 24px; }
-  header.pricing-header h1 { font-size: 24px; }
-  section.pricing-grid {
+  .pricing-header { margin-bottom: 24px; }
+  .pricing-header h1 { font-size: 24px; }
+  .pricing-grid {
     grid-template-columns: 1fr;
     gap: 18px;
     max-width: 420px;
     margin: 0 auto;
   }
-  article.plan.hot, article.plan.hot:hover, article.plan:hover { transform: none; }
+  .plan.hot, .plan.hot:hover, .plan:hover { transform: none; }
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -153,12 +161,12 @@ a.plan-btn:focus-visible { outline: 3px solid var(--color-indigo); outline-offse
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  div.pricing-container, article.plan, a.plan-btn { animation: none; transition: none; }
+  .pricing-container, .plan, .plan-btn { animation: none; transition: none; }
 }
 ::selection { background-color: #4f46e5; color: #ffffff; }
 @media print {
  body { background: #ffffff; color: #000000; }
 }
 @media (prefers-contrast: more) {
-  a.plan-btn { outline-width: 3px; }
+  .plan-btn { outline-width: 3px; }
 }
