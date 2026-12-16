@@ -20,20 +20,20 @@ body {
     font-family: "Segoe UI", Tahoma, Arial, sans-serif;
     background-color: var(--color-page-bg);
     color: var(--color-text);
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
 }
 
-main.promo-page {
+.promo-page {
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-article.promo-flyer {
+.promo-flyer {
     width: 900px;
     max-width: 100%;
     background-color: var(--color-surface);
@@ -44,11 +44,11 @@ article.promo-flyer {
     animation: fadeInUp 0.6s ease-out both;
 }
 
-article.promo-flyer:hover {
+.promo-flyer:hover {
     box-shadow: var(--shadow-flyer-hover);
 }
 
-header.promo-header h1 {
+.promo-header h1 {
     background-color: var(--color-primary);
     color: #FFFFFF;
     text-align: center;
@@ -58,7 +58,7 @@ header.promo-header h1 {
     letter-spacing: 0.3px;
 }
 
-header.promo-header p.promo-subtitle {
+.promo-header .promo-subtitle {
     background-color: var(--color-secondary);
     color: var(--color-primary);
     text-align: center;
@@ -69,32 +69,32 @@ header.promo-header p.promo-subtitle {
     letter-spacing: 0.6px;
 }
 
-section.promo-body {
+.promo-body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: 24px 28px 30px;
 }
 
-div.col-upper-right {
+.col-upper-right {
     grid-column: 2;
     border-left: 1px solid var(--color-divider);
     padding-left: 24px;
     padding-bottom: 14px;
 }
 
-div.col-upper-right::after {
+.col-upper-right::after {
     content: "";
     display: block;
     clear: both;
 }
 
-div.col-lower-left {
+.col-lower-left {
     grid-column: 1;
     padding-right: 20px;
     padding-top: 10px;
 }
 
-figure.product-photo {
+.product-photo {
     float: right;
     width: 145px;
     margin: 0 0 10px 14px;
@@ -103,45 +103,45 @@ figure.product-photo {
     box-shadow: 0 4px 12px rgba(200, 16, 46, 0.18);
 }
 
-figure.product-photo img {
+.product-photo img {
     display: block;
     width: 100%;
     height: auto;
     transition: transform 0.35s ease;
 }
 
-figure.product-photo:hover img {
+.product-photo:hover img {
     transform: scale(1.04);
 }
 
-h2.section-heading {
+.section-heading {
     color: var(--color-primary);
     font-size: 15.5px;
     font-weight: bold;
     margin-bottom: 8px;
 }
 
-div.col-upper-right h2.section-heading:not(:first-of-type) {
+.col-upper-right .section-heading:not(:first-of-type) {
     margin-top: 14px;
 }
 
-span.bullet-box {
+.bullet-box {
     font-weight: normal;
     margin-right: 4px;
 }
 
-ul.info-list {
+.info-list {
     margin-left: 20px;
     font-size: 14px;
     line-height: 1.65;
     color: var(--color-text);
 }
 
-ul.info-list li {
+.info-list li {
     margin-bottom: 6px;
 }
 
-ul.info-list li:last-child {
+.info-list li:last-child {
     margin-bottom: 0;
 }
 
@@ -157,17 +157,17 @@ ul.info-list li:last-child {
 }
 
 @media (max-width: 760px) {
-    header.promo-header h1 {
+    .promo-header h1 {
         font-size: 22px;
     }
 
-    section.promo-body {
+    .promo-body {
         grid-template-columns: 1fr;
         padding: 22px 20px 26px;
         gap: 20px;
     }
 
-    div.col-upper-right {
+    .col-upper-right {
         grid-column: 1;
         border-left: none;
         padding-left: 0;
@@ -175,7 +175,7 @@ ul.info-list li:last-child {
         border-bottom: 1px solid var(--color-divider);
     }
 
-    div.col-lower-left {
+    .col-lower-left {
         grid-column: 1;
         padding-right: 0;
         padding-top: 0;
@@ -187,16 +187,16 @@ ul.info-list li:last-child {
         padding: 18px 10px;
     }
 
-    header.promo-header h1 {
+    .promo-header h1 {
         font-size: 19px;
         padding: 12px 14px;
     }
 
-    header.promo-header p.promo-subtitle {
+    .promo-header .promo-subtitle {
         font-size: 14px;
     }
 
-    figure.product-photo {
+    .product-photo {
         float: none;
         width: 145px;
         margin: 0 auto 16px;
@@ -215,8 +215,8 @@ ul.info-list li:last-child {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    article.promo-flyer,
-    figure.product-photo img {
+    .promo-flyer,
+    .product-photo img {
         animation: none;
         transition: none;
     }
