@@ -1,11 +1,11 @@
 "use strict";
 
 document.addEventListener("DOMContentLoaded", () => {
-    const clubForm = document.getElementById("club-form");
-    const fullNameInput = document.getElementById("full-name");
-    const studentIdInput = document.getElementById("student-id");
-    const classNameSelect = document.getElementById("class-name");
-    const resultAlert = document.getElementById("result-alert");
+    const clubForm = document.getElementById("frmClb");
+    const fullNameInput = document.getElementById("hoTen");
+    const studentIdInput = document.getElementById("maSv");
+    const classNameSelect = document.getElementById("lop");
+    const resultAlert = document.getElementById("ketQua");
 
     /**
      * Hides and clears the registration confirmation alert box.
@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
      * @returns {string}
      */
     function getSelectedSkill() {
-        const checkedRadio = clubForm.querySelector('input[name="skill"]:checked');
+        const checkedRadio = clubForm.querySelector('input[name="kn"]:checked');
         return checkedRadio ? checkedRadio.value : "HTML5 / CSS3";
     }
 
