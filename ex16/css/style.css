@@ -102,7 +102,7 @@ li.todo-item {
  text-align: left;
  cursor: pointer;
 }
-.todo-check {
+.o-kiem {
  flex: 0 0 22px;
  width: 22px;
  height: 22px;
@@ -112,7 +112,7 @@ li.todo-item {
  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 .todo-text {    }
-li.todo-item.done .todo-check { background-color: var(--color-primary); border-color: var(--color-primary); }
+li.todo-item.done .o-kiem { background-color: var(--color-primary); border-color: var(--color-primary); }
 li.todo-item.done .todo-text { text-decoration: line-through; color: var(--color-done-text); }
 .btn-delete {
  flex-shrink: 0;
@@ -183,5 +183,5 @@ li.todo-empty {
  }
 }
 @media (prefers-reduced-motion: reduce) {
- .todo-app, input.todo-input, .btn-add, .todo-check, .todo-text, .btn-delete { animation: none; transition: none; }
+ .todo-app, input.todo-input, .btn-add, .o-kiem, .todo-text, .btn-delete { animation: none; transition: none; }
 }

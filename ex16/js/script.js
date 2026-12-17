@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
         toggleBtn.setAttribute("aria-pressed", String(todo.done));
 
         const checkBox = document.createElement("span");
-        checkBox.className = "todo-check";
+        checkBox.className = "o-kiem";
         checkBox.setAttribute("aria-hidden", "true");
 
         const textSpan = document.createElement("span");
