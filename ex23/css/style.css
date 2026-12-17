@@ -74,7 +74,7 @@ body {
     box-shadow: var(--shadow-tile);
     cursor: pointer;
     touch-action: manipulation;
-    background-color: #cbd5e1;
+    background-color: var(--color-tile-bg, #cbd5e1);
     transition: box-shadow 0.35s ease;
 }
 
