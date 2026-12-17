@@ -36,3 +36,5 @@ Mở trình duyệt tại `http://localhost:3000/ex07/` hoặc mở trực tiế
 - **Email:** 2551271201@e.tlu.edu.vn
 - **Repository:** https://github.com/Shusaura272/cse122-2551271201
 - **Demo trực tuyến:** https://shusaura272.github.io/cse122-2551271201/ex07/
+
+> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
