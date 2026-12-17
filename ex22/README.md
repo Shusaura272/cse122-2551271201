@@ -43,6 +43,16 @@ Sau đó mở trình duyệt tại `http://localhost:3000/ex22/` hoặc mở tr�
 
 ![Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS](../docs/ex22-preview.png)
 
+## Bảng biến màu
+
+| Biến | Sáng (`:root`) | Tối (`body.toi`) |
+|---|---|---|
+| `--nen` | `#ffffff` | `#0f172a` |
+| `--chu` | `#0f172a` | `#e2e8f0` |
+| `--the` | `#f1f5f9` | `#1e293b` |
+| `--vien` | `#e2e8f0` | `#334155` |
+| `--nhan` | `#2563eb` | `#60a5fa` |
+
 ## Kiểm thử & Xác minh
 
 - [x] Giao diện khớp đặc tả màu sắc, bố cục và kích thước của đề bài.

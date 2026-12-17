@@ -1,55 +1,55 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ứng dụng chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables, nút gạt Toggle Switch 64x32px, transition mượt và JavaScript.">
-    <title>Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables (--nen, --chu, --the, --vien, --nhan), body.toi, nút gạt 64x32px và JavaScript.">
   <meta name="theme-color" content="#2563eb">
   <meta name="color-scheme" content="light dark">
+  <title>Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="theme-page">
-        <section class="theme-container" aria-labelledby="theme-heading">
-            <header class="top-bar">
-                <h1 id="theme-heading">Chế độ Tối / Sáng</h1>
+  <main class="theme-page">
+    <section class="theme-container" aria-labelledby="theme-heading">
+      <header class="thanh-dau">
+        <h1 id="theme-heading">Chế độ Tối / Sáng</h1>
 
-                <button
-                    type="button"
-                    class="toggle-switch"
-                    id="theme-toggle"
-                    role="switch"
-                    aria-checked="false"
-                    aria-label="Chuyển đổi giữa chế độ Sáng và chế độ Tối"
-                >
-                    <span class="toggle-thumb" aria-hidden="true"></span>
-                </button>
-            </header>
+        <button
+          type="button"
+          class="cong-gat"
+          id="theme-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Chuyển đổi giữa chế độ Sáng và chế độ Tối"
+        >
+          <span class="toggle-thumb" aria-hidden="true"></span>
+        </button>
+      </header>
 
-            <div class="feature-list">
-                <article class="feature-card">
-                    <h2>Biến CSS (CSS Variables)</h2>
-                    <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.dark-theme</code>.</p>
-                </article>
+      <div class="feature-list">
+        <article class="the">
+          <h2>Biến CSS (CSS Variables)</h2>
+          <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> (<code>--nen</code>, <code>--chu</code>, <code>--the</code>, <code>--vien</code>, <code>--nhan</code>) và ghi đè bằng <code>body.toi</code>.</p>
+        </article>
 
-                <article class="feature-card">
-                    <h2>Chuyển đổi bằng JavaScript</h2>
-                    <p>Nút gạt thêm/bỏ class <code>.dark-theme</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
-                </article>
+        <article class="the">
+          <h2>Chuyển đổi bằng JavaScript</h2>
+          <p>Nút gạt <code>.cong-gat</code> thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+        </article>
 
-                <article class="feature-card">
-                    <h2>Chuyển màu mượt</h2>
-                    <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
-                </article>
-            </div>
+        <article class="the">
+          <h2>Chuyển màu mượt</h2>
+          <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+        </article>
+      </div>
 
-            <footer class="status-bar">
-                <p class="status-text" id="theme-status" aria-live="polite">Đây là giao diện ở chế độ SÁNG (đang bật).</p>
-            </footer>
-        </section>
-    </main>
+      <footer class="status-bar">
+        <p class="status-text" id="theme-status" aria-live="polite">Đây là giao diện ở chế độ SÁNG (đang bật).</p>
+      </footer>
+    </section>
+  </main>
 
-    <script src="js/script.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
