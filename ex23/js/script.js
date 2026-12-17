@@ -1,21 +1,27 @@
 'use strict';
 
-// Keyboard arrow navigation across the 6 hover-zoom gallery tiles
-const tiles = Array.from(document.querySelectorAll('figure.photo-tile'));
+// Keyboard navigation across the 3-column hover-zoom gallery grid
+const tiles = Array.from(document.querySelectorAll('.photo-tile'));
+const GRID_COLUMNS = 3;
 
 const moveFocus = (currentIndex, step) => {
   const nextIndex = (currentIndex + step + tiles.length) % tiles.length;
   tiles[nextIndex].focus();
 };
 
+const keySteps = {
+  ArrowRight: 1,
+  ArrowLeft: -1,
+  ArrowDown: GRID_COLUMNS,
+  ArrowUp: -GRID_COLUMNS
+};
+
 tiles.forEach((tile, index) => {
   tile.addEventListener('keydown', (event) => {
-    if (event.key === 'ArrowRight') {
+    const step = keySteps[event.key];
+    if (step !== undefined) {
       event.preventDefault();
-      moveFocus(index, 1);
-    } else if (event.key === 'ArrowLeft') {
-      event.preventDefault();
-      moveFocus(index, -1);
+      moveFocus(index, step);
     }
   });
 });
