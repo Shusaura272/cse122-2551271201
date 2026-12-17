@@ -42,3 +42,5 @@ Mở trình duyệt tại `http://localhost:3000/ex14/` hoặc mở trực tiế
 ## Ảnh chụp giao diện
 
 ![Bài 14: 6 Kỳ quan thiên nhiên Việt Nam](../docs/ex14-preview.jpg)
+
+> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
