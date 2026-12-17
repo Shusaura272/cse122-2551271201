@@ -42,3 +42,5 @@ Mở trình duyệt tại `http://localhost:3000/ex13/` hoặc mở trực tiế
 ## Ảnh chụp giao diện
 
 ![Bài 13: Đồng hồ số điện tử thời gian thực](../docs/ex13-preview.png)
+
+> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
