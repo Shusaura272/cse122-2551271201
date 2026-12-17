@@ -50,3 +50,5 @@ Sau đó mở trình duyệt tại `http://localhost:3000/ex23/` hoặc mở tr�
 - [x] Responsive ổn định trên màn hình di động (`375px`), không tràn ngang.
 - [x] Hỗ trợ Dark Mode (`prefers-color-scheme: dark`) và `prefers-reduced-motion`.
 - [x] Đầy đủ thẻ ngữ nghĩa (`<h1>`, ARIA, `alt`), sạch lỗi cú pháp CSS/JS.
+
+> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
