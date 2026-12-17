@@ -42,3 +42,5 @@ Mở trình duyệt tại `http://localhost:3000/ex12/` hoặc mở trực tiế
 ## Ảnh chụp giao diện
 
 ![Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm](../docs/ex12-preview.png)
+
+> **Cập nhật đối chiếu đặc tả (17/12/2026):** Đã rà soát toàn bộ tên tệp, tên lớp/ID, bảng màu và khả năng tương thích trình duyệt.
