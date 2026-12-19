@@ -92,3 +92,10 @@ td,
 th {
   font-variant-numeric: tabular-nums;
 }
+
+/* Responsive card padding on small mobile screens */
+@media (max-width: 575.98px) {
+  .card-body {
+    padding: 1rem;
+  }
+}
