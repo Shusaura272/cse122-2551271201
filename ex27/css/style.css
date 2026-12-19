@@ -95,3 +95,10 @@ button,
 summary {
   touch-action: manipulation;
 }
+
+/* Responsive card image height on small mobile screens */
+@media (max-width: 575.98px) {
+  .card-img-top {
+    height: 160px;
+  }
+}
