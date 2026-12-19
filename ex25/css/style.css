@@ -11,7 +11,8 @@ html {
 }
 
 .card-img-top {
-    height: var(--card-image-height);
+    height: 180px;
+    height: var(--card-image-height, 180px);
     object-fit: cover;
     transition: transform 0.35s ease;
 }
@@ -35,6 +36,16 @@ html {
 .navbar-toggler:focus-visible {
     outline: 3px solid #93c5fd;
     outline-offset: 2px;
+}
+
+/* Responsive breakpoint polish */
+@media (max-width: 767.98px) {
+    .hero-banner {
+        padding: 1.25rem;
+    }
+    .hero-banner h1 {
+        font-size: 1.65rem;
+    }
 }
 
 /* Dark mode support */
