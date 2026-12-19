@@ -19,7 +19,7 @@ const activateLink = (selectedLink) => {
 };
 
 sidebarLinks.forEach((link) => {
-  link.addEventListener('click', (event) => {
+  link.addEventListener('click', () => {
     activateLink(link);
   });
 });
