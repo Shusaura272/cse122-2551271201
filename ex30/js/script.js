@@ -18,6 +18,10 @@ const activateLink = (selectedLink) => {
   });
 };
 
+if (sidebarLinks.length > 0) {
+  activateLink(sidebarLinks[0]);
+}
+
 sidebarLinks.forEach((link) => {
   link.addEventListener('click', () => {
     activateLink(link);
