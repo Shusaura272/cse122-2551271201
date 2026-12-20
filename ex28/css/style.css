@@ -15,19 +15,17 @@ html {
 }
 
 .container {
-  max-width: 900px;
-  max-width: var(--container-max);
+  max-width: var(--container-max, 900px);
 }
 
 .carousel-item img {
-  height: 360px;
-  height: var(--slide-height);
+  height: var(--slide-height, 360px);
   object-fit: cover;
 }
 
-@media (max-width: 576px) {
+@media (min-width: 576px) {
   .tab-content.bg-body {
-    padding: 1rem;
+    padding: 1.5rem;
   }
 }
 
