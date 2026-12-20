@@ -26,8 +26,8 @@ html {
 }
 
 @media (max-width: 576px) {
-  .carousel-item img {
-    height: 240px;
+  .tab-content.bg-body {
+    padding: 1rem;
   }
 }
 
