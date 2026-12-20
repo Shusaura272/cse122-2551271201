@@ -15,8 +15,7 @@ html {
 }
 
 .card-img-top {
-  height: 175px;
-  height: var(--card-img-height);
+  height: var(--card-img-height, 175px);
   object-fit: cover;
 }
 
@@ -35,9 +34,9 @@ html {
   outline-offset: 2px;
 }
 
-@media (max-width: 575.98px) {
+@media (min-width: 576px) {
   .card-body {
-    padding: 1rem;
+    padding: 1.25rem;
   }
 }
 
