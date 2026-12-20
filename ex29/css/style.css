@@ -14,8 +14,7 @@ html {
 }
 
 .container {
-  max-width: 960px;
-  max-width: var(--container-max);
+  max-width: var(--container-max, 960px);
 }
 
 .table {
@@ -32,9 +31,9 @@ th {
   outline-offset: 2px;
 }
 
-@media (max-width: 575.98px) {
+@media (min-width: 576px) {
   .card-body {
-    padding: 1rem;
+    padding: 1.5rem;
   }
 }
 
