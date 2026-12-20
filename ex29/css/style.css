@@ -4,98 +4,74 @@ html {
   overflow-wrap: break-word;
 }
 
-/* ==========================================================================
-   Exercise 29 - Student Results Table, Badges & Pagination with Bootstrap 6
-   ========================================================================== */
+:root {
+  --accent-color: #0d6efd;
+  --container-max: 960px;
+  --dark-bg: #12151c;
+  --dark-surface: #1c212c;
+  --dark-border: #2f3747;
+  --dark-text: #e9ecef;
+}
 
 .container {
   max-width: 960px;
+  max-width: var(--container-max);
 }
 
 .table {
   min-width: 600px;
 }
 
-/* Keyboard focus accessibility */
-.page-link:focus-visible {
-  outline: 2px solid #0d6efd;
-  outline-offset: 2px;
-}
-
-/* Automatic dark mode support */
-@media (prefers-color-scheme: dark) {
-  body.bg-1 {
-    background-color: #12151c;
-    color: #e9ecef;
-  }
-
-  .card {
-    background-color: #1c212c;
-    color: #e9ecef;
-    border-color: #2f3747;
-  }
-
-  .table {
-    color: #e9ecef;
-    border-color: #2f3747;
-  }
-
-  .page-link {
-    background-color: #1c212c;
-    color: #dee2e6;
-    border-color: #2f3747;
-  }
-}
-
-/* Respect reduced motion preferences */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms;
-    transition-duration: 0.01ms;
-  }
-}
-
-/* Text selection highlight */
-::selection {
-  background-color: #0d6efd;
-  color: #ffffff;
-}
-
-/* Print stylesheet optimization */
-@media print {
-  body {
-    background: #ffffff;
-    color: #000000;
-  }
-}
-
-/* High-contrast mode support */
-@media (prefers-contrast: more) {
-  a {
-    outline-width: 3px;
-  }
-}
-
-/* Defensive typography and touch responsiveness */
-:root {
-}
-
-/* Eliminate 300ms tap delay on mobile touch devices */
-a {
-  touch-action: manipulation;
-}
-
-/* Align numeric columns and KPI figures cleanly */
 td,
 th {
   font-variant-numeric: tabular-nums;
 }
 
-/* Responsive card padding on small mobile screens */
+.page-link:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
 @media (max-width: 575.98px) {
   .card-body {
     padding: 1rem;
   }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+  .card,
+  .page-link {
+    background-color: var(--dark-surface);
+    color: var(--dark-text);
+    border-color: var(--dark-border);
+  }
+  .table {
+    color: var(--dark-text);
+    border-color: var(--dark-border);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+::selection {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+@media print {
+  body { background: #ffffff; color: #000000; }
+}
+
+@media (prefers-contrast: more) {
+  a { outline-width: 3px; }
+}
+
+a {
+  touch-action: manipulation;
 }
