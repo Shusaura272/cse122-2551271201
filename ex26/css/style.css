@@ -4,101 +4,80 @@ html {
   overflow-wrap: break-word;
 }
 
-/* Custom CSS complementing Bootstrap 6 Form components */
+:root {
+  --card-max-width: 720px;
+  --accent-color: #198754;
+  --focus-ring: rgba(25, 135, 84, 0.35);
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-border: #334155;
+  --dark-input-border: #475569;
+  --dark-text: #f1f5f9;
+  --dark-muted: #94a3b8;
+}
+
 .club-card {
-    max-width: 720px;
-    border-radius: 12px;
-    overflow: hidden;
-    animation: fadeInUp 0.5s ease-out both;
+  max-width: 720px;
+  max-width: var(--card-max-width);
+  border-radius: 12px;
+  overflow: hidden;
+  animation: fadeInUp 0.5s ease-out both;
 }
 
 .club-card .btn-solid:focus-visible,
 .club-card .form-control:focus-visible {
-    outline: 3px solid rgba(25, 135, 84, 0.35);
-    outline-offset: 2px;
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
 @keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-/* Dark mode support */
-@media (prefers-color-scheme: dark) {
-    body.bg-1 {
-        background-color: #0f172a;
-        color: #e2e8f0;
-    }
-
-    .club-card {
-        background-color: #1e293b;
-        border-color: #334155;
-        color: #f1f5f9;
-    }
-
-    .club-card .form-control {
-        background-color: #0f172a;
-        border-color: #475569;
-        color: #f8fafc;
-    }
-
-    .club-card .form-control::placeholder {
-        color: #94a3b8;
-    }
-}
-
-/* Respect reduced motion preference */
-@media (prefers-reduced-motion: reduce) {
-    .club-card {
-        animation: none;
-    }
-}
-
-/* Text selection highlight */
-::selection {
-  background-color: #198754;
-  color: #ffffff;
-}
-
-/* Print stylesheet optimization */
-@media print {
-  body {
-    background: #ffffff;
-    color: #000000;
-  }
-}
-
-/* High-contrast mode support */
-@media (prefers-contrast: more) {
-  button,
-  input,
-  select,
-  textarea {
-    outline-width: 3px;
-  }
-}
-
-/* Defensive typography and touch responsiveness */
-:root {
-}
-
-/* Eliminate 300ms tap delay on mobile touch devices */
-button,
-input,
-select,
-textarea {
-  touch-action: manipulation;
-}
-
-/* Responsive layout adjustments on mobile */
 @media (max-width: 767.98px) {
   .club-card .card-body {
     padding: 1rem;
   }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+  .club-card {
+    background-color: var(--dark-surface);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+  .club-card .form-control {
+    background-color: var(--dark-bg);
+    border-color: var(--dark-input-border);
+    color: var(--dark-text);
+  }
+  .club-card .form-control::placeholder {
+    color: var(--dark-muted);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .club-card { animation: none; }
+}
+
+::selection {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+@media print {
+  body { background: #ffffff; color: #000000; }
+}
+
+@media (prefers-contrast: more) {
+  button, input, select, textarea { outline-width: 3px; }
+}
+
+button, input, select, textarea {
+  touch-action: manipulation;
 }

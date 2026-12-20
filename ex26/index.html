@@ -20,7 +20,7 @@
         Đăng ký Câu lạc bộ Lập trình Web
       </header>
       <div class="card-body p-7">
-        <form id="frmClb" class="row g-5" data-bs-validate>
+        <form id="frmClb" class="row g-5" data-bs-validate novalidate>
           <div class="md:col-6 form-field">
             <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
             <input type="text" id="hoTen" name="fullName" class="form-control" placeholder="Nguyễn Văn A" autocomplete="name" required>
@@ -42,8 +42,8 @@
               <option value="64HTTT1">64HTTT1</option>
             </select>
           </div>
-          <div class="col-12 form-group">
-            <span class="form-label fw-semibold d-block mb-3">Kỹ năng yêu thích</span>
+          <div class="col-12 form-group" role="radiogroup" aria-labelledby="skill-group-label">
+            <span id="skill-group-label" class="form-label fw-semibold d-block mb-3">Kỹ năng yêu thích</span>
             <div class="d-flex flex-wrap gap-7">
               <div class="form-field">
                 <input type="radio" id="skill-html" name="kn" value="HTML5 / CSS3" class="radio" checked>
