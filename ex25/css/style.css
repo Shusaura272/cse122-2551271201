@@ -11,7 +11,6 @@ html {
 }
 
 .card-img-top {
-    height: 180px;
     height: var(--card-image-height, 180px);
     object-fit: cover;
     transition: transform 0.35s ease;
@@ -39,12 +38,9 @@ html {
 }
 
 /* Responsive breakpoint polish */
-@media (max-width: 767.98px) {
+@media (min-width: 768px) {
     .hero-banner {
-        padding: 1.25rem;
-    }
-    .hero-banner h1 {
-        font-size: 1.65rem;
+        padding: 2rem;
     }
 }
 
